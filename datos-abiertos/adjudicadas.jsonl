@@ -4001,3 +4001,14 @@
 {"codigo": "4993-93-L126", "fecha": "2026-11-26", "oferentes": 2, "tipo": "L1", "clases": ["231216", "231815", "261116", "481015", "561015", "561017", "561116"], "organismo": "MUNICIPALIDAD DE CHOLCHOL", "region": "Región de la Araucanía"}
 {"codigo": "1057536-152-LP26", "fecha": "2026-11-24", "oferentes": 3, "tipo": "LP", "clases": ["251017"], "organismo": "SERVICIO SALUD DEL RELONCAVI", "region": "Región de los Lagos"}
 {"codigo": "1057539-117-LR26", "fecha": "2026-11-26", "oferentes": 1, "tipo": "LR", "clases": ["422949"], "organismo": "HOSPITAL PUERTO MONTT SERVICIO DE SALUD DEL RELONCAVI", "region": "Región de los Lagos"}
+{"codigo": "1148-100-O124", "fecha": "2025-08-06", "oferentes": 1, "tipo": "O1", "clases": ["102000"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de la Araucanía"}
+{"codigo": "1148-27-O124", "fecha": "2025-07-23", "oferentes": 3, "tipo": "O1", "clases": ["101000"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de la Araucanía"}
+{"codigo": "1148-42-O124", "fecha": "2025-06-19", "oferentes": 4, "tipo": "O1", "clases": ["101000"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de la Araucanía"}
+{"codigo": "1148-39-O124", "fecha": "2025-07-23", "oferentes": 3, "tipo": "O1", "clases": ["101000"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de la Araucanía"}
+{"codigo": "1148-40-O124", "fecha": "2025-07-12", "oferentes": 6, "tipo": "O1", "clases": ["101000"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de la Araucanía"}
+{"codigo": "1057536-142-LE26", "fecha": "2026-11-27", "oferentes": 9, "tipo": "LE", "clases": ["801115"], "organismo": "SERVICIO SALUD DEL RELONCAVI", "region": "Región de los Lagos"}
+{"codigo": "3603-43-LE26", "fecha": "2026-11-27", "oferentes": 19, "tipo": "LE", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE MULCHEN", "region": "Región del Biobío"}
+{"codigo": "2309-33-LE26", "fecha": "2026-11-28", "oferentes": 1, "tipo": "LE", "clases": ["721317"], "organismo": "ILUSTRE MUNICIPALIDAD DE MOLINA ", "region": "Región del Maule"}
+{"codigo": "2309-32-LE26", "fecha": "2026-11-28", "oferentes": 4, "tipo": "LE", "clases": ["721317"], "organismo": "ILUSTRE MUNICIPALIDAD DE MOLINA ", "region": "Región del Maule"}
+{"codigo": "1057420-41-LP26", "fecha": "2026-11-27", "oferentes": 5, "tipo": "LP", "clases": ["801116"], "organismo": "SERVICIO DE SALUD BIO BIO HOSPITAL DE HU", "region": "Región del Biobío"}
+{"codigo": "2555-16-LE26", "fecha": "2026-11-27", "oferentes": 3, "tipo": "LE", "clases": ["531015", "531018"], "organismo": "CORP NACIONAL FORESTAL", "region": "Región de Coquimbo"}

@@ -4012,3 +4012,6 @@
 {"codigo": "2309-32-LE26", "fecha": "2026-11-28", "oferentes": 4, "tipo": "LE", "clases": ["721317"], "organismo": "ILUSTRE MUNICIPALIDAD DE MOLINA ", "region": "Región del Maule"}
 {"codigo": "1057420-41-LP26", "fecha": "2026-11-27", "oferentes": 5, "tipo": "LP", "clases": ["801116"], "organismo": "SERVICIO DE SALUD BIO BIO HOSPITAL DE HU", "region": "Región del Biobío"}
 {"codigo": "2555-16-LE26", "fecha": "2026-11-27", "oferentes": 3, "tipo": "LE", "clases": ["531015", "531018"], "organismo": "CORP NACIONAL FORESTAL", "region": "Región de Coquimbo"}
+{"codigo": "1490609-5-LE26", "fecha": "2026-11-27", "oferentes": 14, "tipo": "LE", "clases": ["401018", "432121", "521615"], "organismo": "SERVICIO DE BIODIVERSIDAD Y ÁREAS PROTEGIDAS", "region": "Región de la Araucanía"}
+{"codigo": "514848-38-L126", "fecha": "2026-11-27", "oferentes": 1, "tipo": "L1", "clases": ["861116"], "organismo": "I MUNICIPALIDAD DE LAUTARO", "region": "Región de la Araucanía"}
+{"codigo": "2288-34-LE26", "fecha": "2026-11-28", "oferentes": 2, "tipo": "LE", "clases": ["601410"], "organismo": "I MUNICIPALIDAD DE CANELA", "region": "Región de Coquimbo"}

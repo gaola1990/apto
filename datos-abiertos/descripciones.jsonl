@@ -43927,3 +43927,549 @@
 {"cat": "851222", "prod": "85122201", "t": "Exámenes médicos Resonancia Nuclear Magnética CON anestesia (Ingresar valor total neto - indicar si el valor es exento de impuesto)"}
 {"cat": "851222", "prod": "85122201", "t": "Exámenes médicos Resonancia Nuclear Magnética SIN anestesia (Ingresar valor total neto - indicar si el valor es exento de impuesto)"}
 {"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Mejoramiento de áreas de alimentación mediante recambio de revestimientos, puertas, iluminación, artefactos sanitarios y accesorios, instalación de mampara y lámina antiestallido, garantizando seguridad, salubridad y continuidad operativa del servicio."}
+{"cat": "251817", "prod": "25181701", "t": "Remolques para contenedores La obra consiste en retirar dos contenedores marítimos refrigerados (reefer) de 40 pies desde el Regimiento Logístico del Ejército N°1 Bellavista, Av. El Guanaco N°2650, trasladarlos e instalarlos en su posición definitiva dentro del CESFAM Symon"}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi 1"}
+{"cat": "422818", "prod": "42281805", "t": "Registros indicadores de esterilización INTEGRADOR CLASE V SEGUN ANEXO ECONOMICO N°1"}
+{"cat": "423115", "prod": "42311505", "t": "Vendas o vendajes para uso general SE SOLICITA VENDA ESMARCH EN DIFERENTE MEDIDA SEGUN ANEXO ECONOMICO N°1"}
+{"cat": "141116", "prod": "14111608", "t": "Cupón de regalo ADQUISICIÓN DE 309 GIFT CARD DESTINADAS EN SOBRE CONTENEDOR CON MOTIVO NAVIDEÑO O COLORES ACORDE A LA FESTIVIDAD, CON INFORMACION PERSONALIZADA, IMPRESA NOMBRE COMPLETO, Y MONTO TOTAL ABONADO"}
+{"cat": "801417", "prod": "80141705", "t": "Subasta SERVICIOS DE MARTILLERO PUBLICO"}
+{"cat": "432014", "prod": "43201404", "t": "Tarjetas de interfaz de red TARJETA DE DESARROLLO ESP32 DE 38 PINES CON WIFI\nY BLUETOOTH"}
+{"cat": "432014", "prod": "43201404", "t": "Tarjetas de interfaz de red TARJETA DE DESARROLLO ESP32 DE 30 PINES CON\nWIFE Y BLUETOOTH"}
+{"cat": "432014", "prod": "43201404", "t": "Tarjetas de interfaz de red TARJETA DE DESARROLLO ESP32 TTGO T-DISPLAY LCD\n1.14 PULGADAS"}
+{"cat": "432014", "prod": "43201404", "t": "Tarjetas de interfaz de red TARJETA DE DESARROLLO ESP32-CAM  BASE DE\nPROGRAMACION"}
+{"cat": "432014", "prod": "43201404", "t": "Tarjetas de interfaz de red TARJETA DE DESARROLLO ESP32-S3 CON PANTALLA\nTÁCTIL 7\" WIFI Y BLUETOOTH"}
+{"cat": "432014", "prod": "43201404", "t": "Tarjetas de interfaz de red TARJETA DE DESARROLLO ESP32-SE CON PANTALLA\nLCD 240 X 280 WIFI Y BLUETOOTH"}
+{"cat": "422945", "prod": "42294516", "t": "Soportes oculares o accesorios OCULUS META QUEST3 S 128 GB  THE WALKING DEAD\nSAINTS  SINNERS O SIMILAR "}
+{"cat": "451115", "prod": "45111501", "t": "Atriles de pie CR-SCAN FERRET SE CREALITY  ESCANER 3 D O SIMILAR "}
+{"cat": "432121", "prod": "43212105", "t": "Impresoras de láser IMPRESORA 3 D  A2L COMBO MULTICOLOR  BAMBU\nLAB o SIMILAR"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos SERVICIO DE PRODUCCION DE EVENTOS ANIVERSARIO DE LOCALIDAD RURAL EL CLARO 2026"}
+{"cat": "301216", "prod": "30121601", "t": "Asfalto MEZCLA ASFALTICA PREDOSIFICADA BOLSA 20 KG"}
+{"cat": "421815", "prod": "42181502", "t": "Transiluminadores de examen médico ADQUISICIÓN DE INSUMOS MÉDICOS PARA DEPTO.DE SALUD MUNICIPALIDAD DE CURARREHUE."}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario LICITACIÓN PÚBLICA POR: \"ADQUISICIÓN DE TARJETAS DE VESTUARIO PARA ALUMNOS DE PRO-RETENCIÓN COMUNA DE OLIVAR AÑO 2026\". SEGÚN ESPECIFICACIONES TÉCNICAS INDICADAS EN DOCUMENTOS ADJUNTOS A ESTE PROCESO DE LICITACIÓN."}
+{"cat": "261116", "prod": "26111601", "t": "Generadores diesel GENERADOR DIESEL DE 100 O 110 KVA"}
+{"cat": "401421", "prod": "40142121", "t": "Carretes de manguera “COMPRA DE MANGUERAS PARA MOTOBOMBAS, PROGRAMA PRESUPUESTO PARTICIPATIVOS DE VILLA ALEMANA” , DE ACUERDO A DOCUMENTACIÓN TECNICA Y FORMATO ECONOMICO ADJUDICADO."}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos ADQUISICIÓN DE 2000 JUGUETES PARA LOS NIÑOS Y NIÑAS DE PALMILLA, NAVIDAD 2026.\r\nSEGUN BASES ADMINISTRATIVAS\r\n"}
+{"cat": "781801", "prod": "78180104", "t": "Reparación de tren delantero o trasero SUMINISTRO DE\r\nREPARACIÓN Y CAMBIO DE\r\nNEUMÁTICOS AÑO 2027 – PARA\r\nVEHÍCULOS DE LA UNIDAD DE\r\nMOVILIZACIÓN DE LA ILUSTRE\r\nMUNICIPALIDAD DE CHANCO”, SEGUN BASES"}
+{"cat": "811121", "prod": "81112101", "t": "Proveedores de servicio de Internet (ISP) "}
+{"cat": "391115", "prod": "39111514", "t": "Luces de árboles SERVICIO DE ARRIENDO DE ORNAMENTACIÓN NAVIDEÑA CON CINTAS LED PARA LA COMUNA DE CARTAGENA 2026"}
+{"cat": "501015", "prod": "50101538", "t": "Verduras frescas Convenio suministros frutas y verduras para el año 2027"}
+{"cat": "781118", "prod": "78111802", "t": "Servicios de autobuses regulares, recorridos fijos o servicios programados 1 Bus a lo menos 40 pasajeros (según comprobante permiso circulación) Este recorrido se requiere de lunes a viernes, en días hábiles."}
+{"cat": "781118", "prod": "78111802", "t": "Servicios de autobuses regulares, recorridos fijos o servicios programados 1 minibus o furgón 10+1 pasajeros (según comprobante permiso circulación) Este recorrido se requiere según lo indicado en bases técnicas."}
+{"cat": "432117", "prod": "43211706", "t": "Teclados Teclado tipo Qwerty con cable "}
+{"cat": "432117", "prod": "43211708", "t": "Trackballs y mouse de computador Mouse inalámbrico"}
+{"cat": "432117", "prod": "43211706", "t": "Teclados Kit teclado  mouse inalámbricos"}
+{"cat": "432015", "prod": "43201552", "t": "Adaptadores de telefonía o hardware Adaptador USB Wifi inalámbrico"}
+{"cat": "432015", "prod": "43201552", "t": "Adaptadores de telefonía o hardware Mini HUB USB"}
+{"cat": "261216", "prod": "26121609", "t": "Cable de redes Cable de extensión USB de 2 mts. De macho a hembra"}
+{"cat": "261216", "prod": "26121609", "t": "Cable de redes Cable de red de 2 metros"}
+{"cat": "261216", "prod": "26121609", "t": "Cable de redes Cable de red de 6 metros"}
+{"cat": "441031", "prod": "44103103", "t": "Tóner Tóner tipo 85 A"}
+{"cat": "441031", "prod": "44103109", "t": "Tambores para impresora, fax o fotocopiadora Tambor tipo DR-3460"}
+{"cat": "441031", "prod": "44103109", "t": "Tambores para impresora, fax o fotocopiadora Tambor tipo DR-1060"}
+{"cat": "441031", "prod": "44103109", "t": "Tambores para impresora, fax o fotocopiadora Tambor tipo DR-411"}
+{"cat": "441219", "prod": "44121904", "t": "Rellenos de tinta Tintas tipo BT5001 YELLOY"}
+{"cat": "441219", "prod": "44121904", "t": "Rellenos de tinta Tintas tipo HP 662 Negro XL "}
+{"cat": "441219", "prod": "44121904", "t": "Rellenos de tinta Tintas tipo HP 662 color XL "}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia VALOR UNITARIO NETO EN PESOS. SERVICIO DE TRASLADO (VALOR FIJO), AMBULANCIA BASICA (M1). VER DETALLES EN BASES DE LICITACION."}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia VALOR UNITARIO NETO EN PESOS. TIEMPO DE ESPERA (POR FRACCION DE 30 MIN ADICIONAL), AMBULANCIA BASICA (M1). VER DETALLES EN BASES DE LICITACION."}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia VALOR UNITARIO NETO EN PESOS. SERVICIO DE TRASLADO (VALOR FIJO), AMBULANCIA AVANZADA (M2). VER DETALLES EN BASES DE LICITACION."}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia VALOR UNITARIO NETO EN PESOS. TIEMPO DE ESPERA (POR FRACCION DE 30 MIN ADICIONAL), AMBULANCIA AVANZADA (M2). VER DETALLES EN BASES DE LICITACION."}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia VALOR UNITARIO NETO EN PESOS. SERVICIO DE TRASLADO (VALOR FIJO), AMBULANCIA AVANZADA (M3). VER DETALLES EN BASES DE LICITACION."}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia VALOR UNITARIO NETO EN PESOS. TIEMPO DE ESPERA (POR FRACCION DE 30 MIN ADICIONAL), AMBULANCIA AVANZADA (M3). VER DETALLES EN BASES DE LICITACION."}
+{"cat": "432121", "prod": "43212110", "t": "Impresoras multifunción o multifuncionales ITEM N°1: EQUIPAMIENTO TECNOLÓGICO PARA INNOVACIÓN Y FABRICACIÓN DIGITAL"}
+{"cat": "411139", "prod": "41113909", "t": "Aparatos para muestras de sondeo del suelo ITEM N°2: INSTRUMENTACIÓN Y EQUIPAMIENTO PARA ANÁLISIS DE SUELO Y AGUA"}
+{"cat": "391214", "prod": "39121429", "t": "Conector de fibra óptica ITEM N°3: EQUIPOS Y HERRAMIENTAS PARA FUSIÓN Y CORTE DE FIBRA ÓPTICA"}
+{"cat": "302015", "prod": "30201502", "t": "Invernaderos ITEM N°4: INFRAESTRUCTURA PARA PRODUCCIÓN AGRÍCOLA"}
+{"cat": "211015", "prod": "21101501", "t": "Arados ITEM N°5: EQUIPAMIENTO, MAQUINARIA E IMPLEMENTOS PARA PRODUCCIÓN Y MONITOREO AGROPECUARIO"}
+{"cat": "461716", "prod": "46171619", "t": "Sistemas de control de acceso o de seguridad ITEM N°6: SISTEMAS DE CONTROL DE ACCESO PEATONAL"}
+{"cat": "421816", "prod": "42181608", "t": "Accesorios de instrumental de medición de la tensión arterial ITEM N°7: EQUIPAMIENTO CLÍNICO PARA MEDICIÓN DE PRESIÓN ARTERIAL"}
+{"cat": "411115", "prod": "41111502", "t": "Básculas de laboratorio ITEM N°8: EQUIPAMIENTO DE PESAJE PARA LABORATORIO"}
+{"cat": "411116", "prod": "41111606", "t": "Telurómetros ITEM N°9: INSTRUMENTACIÓN PARA MEDICIÓN DE RESISTENCIA DE PUESTA A TIERRA"}
+{"cat": "411136", "prod": "41113630", "t": "Multímetros ITEM N°10: INSTRUMENTACIÓN PARA MEDICIÓN DE PARÁMETROS ELÉCTRICOS"}
+{"cat": "411136", "prod": "41113601", "t": "Amperímetros ITEM N°11: INSTRUMENTACIÓN PARA MEDICIÓN DE CORRIENTE ELÉCTRICA"}
+{"cat": "411136", "prod": "41113647", "t": "Calibrador o simulador de frecuencia ITEM N°12: INSTRUMENTACIÓN PARA CALIBRACIÓN DE LAZOS DE CONTROL INDUSTRIAL"}
+{"cat": "411049", "prod": "41104925", "t": "Dispositivos de filtrado de laboratorio o accesorios ITEM N°13: SISTEMAS DE EXTRACCIÓN DE GASES Y VAPORES DE LABORATORIO"}
+{"cat": "411131", "prod": "41113116", "t": "Tubos detectores de gas ITEM N°14: EQUIPAMIENTO PARA DETECCIÓN DE FUGAS DE GAS"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias ITEM N°15: SOFTWARE TÉCNICO PARA SIMULACIÓN Y AUTOMATIZACIÓN INDUSTRIAL"}
+{"cat": "531016", "prod": "53101601", "t": "Camisas de niño adquisición de poleras para talleres de\r\nalumnos liceo Bip. Ema Espinoza Correa de\r\nLautaro."}
+{"cat": "601411", "prod": "60141108", "t": "Juegos clásicos LINEA 1: TWISTER"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 2: AJEDREZ"}
+{"cat": "601411", "prod": "60141114", "t": "Juegos de memoria LINEA 3:BRAIN BOX IMAGENES"}
+{"cat": "601026", "prod": "60102611", "t": "Juegos de lógica LINEA 4: CARTAS POKEMON"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 5: CRANIUM"}
+{"cat": "601410", "prod": "60141007", "t": "Juguetes para montar LINEA 6: CRAZY TOWER"}
+{"cat": "601410", "prod": "60141007", "t": "Juguetes para montar LINEA 7: CUBOS CONECTABLES DIDACTICO"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 8: EXPLODING KITTENS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 9: JUEGO CARTAS Y GESTOS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 10: JUEGO CONSTRUYENDO VINCULOS"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 11: JUEGO DE CARTAS MATCH"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 12: JUEGO DE MESA \"LO SABES\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 13:JUEGO DE MESA \"CARCAJADAS\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 14:  JUEGO DE MESA \"COLORETTO\""}
+{"cat": "601411", "prod": "60141114", "t": "Juegos de memoria LINEA 15:J UEGO DE MESA \"CORTEX\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 16:  JUEGO DE MESA \"CUENTERO\""}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 17: JUEGO DE MESA \"LA TORRE ENCANTADA\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 18: JUEGO DE MESA \"PELUSAS\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 19: JUEGO DE MESA \"PIENSA RAPIDO\""}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 20: JUEGO DE MESA \"POLILLA TRAMPOSA\""}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 21: JUEGO DE MESA \"THE MIND EXTREME\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 22: JUEGO DE MESA \"TOPICS\""}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 23: JUEGO DE MESA \"TRIVIALISTA\" HASBRO"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 24: JUEGO DE MESA \"UNANIMO\""}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 25: JUEGO DE MESA \"YO SOY TU PELI\""}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 26: JUEGO DE MESA AVENTUREROS AL TREN EL PRIMER VIAJE"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 27: JUEGO DE MESA DE TALLES A TALLA"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 28: JUEGO DE MESA HIPPOS"}
+{"cat": "601026", "prod": "60102611", "t": "Juegos de lógica LINEA 29: JUEGO DE MESA THE MIND"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 30: JUEGO DE MESA: PISTAS CRUZADAS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 31: JUEGO MESA CONCEPT"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 32: JUEGO MONSTRUO DE COLORES"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 33: JUEGO POP UP (CAUSA EFECTO)"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 34: PICTIONARY"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 35: SCRABBLE"}
+{"cat": "601410", "prod": "60141007", "t": "Juguetes para montar LINEA 36: SET DE VENTOSAS DIDACTICAS"}
+{"cat": "601410", "prod": "60141007", "t": "Juguetes para montar LINEA 37: SET LEGOS BLOQUES DE CONSTRUCCION"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 38: SIN PALABRAS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 39: TIMELINE CHILE "}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 40: TUBOS CONECTORES DIDACTICOS"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 41 TWISTER JUNIOR"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 42: YOGI JUEGO DE CARTAS"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 43: JUEGO DE MESA CÚMULO"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 44: DACTIC: CREA ORACIONES"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 45: DACTIC: LENGUAJE FIGURADO"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 46: DACTIC: LUGARES DEL MUNDO"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 47: DACTIC: JUEGO DE MESA DESAFÍOS"}
+{"cat": "601031", "prod": "60103104", "t": "Juegos de construcción de formas geométricas LINEA 48: PUZLE PALITOS DE FÓSFOROS"}
+{"cat": "601029", "prod": "60102911", "t": "Kits o juegos de dinero LINEA 49: SET DE DINERO NACIONAL"}
+{"cat": "601031", "prod": "60103104", "t": "Juegos de construcción de formas geométricas LINEA 50: JUEGO COGNITIVO: TANGRAM"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 51: JUEGO COGNITIVO: 10.000 KM DE JUEGO"}
+{"cat": "601013", "prod": "60101310", "t": "Surtidos de adhesivos LINEA 52: STICKER INTERACTIVOS"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos LINEA 53: JUEGO PARED MADERA"}
+{"cat": "601411", "prod": "60141108", "t": "Juegos clásicos LINEA 54: JUEGO BINGO "}
+{"cat": "601411", "prod": "60141108", "t": "Juegos clásicos LINEA 55: NAIPE ESPAÑOL"}
+{"cat": "601411", "prod": "60141108", "t": "Juegos clásicos LINEA 56: NAIPE INLGLES"}
+{"cat": "601411", "prod": "60141108", "t": "Juegos clásicos LINEA 57: SET 10 JUEGOS DE MESA FAMILIAR GAMES"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 58: JUEGO DE MESA EXPLODING KITTENS"}
+{"cat": "601411", "prod": "60141108", "t": "Juegos clásicos LINEA 59: NAIPE INLGLES"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 60: TWISTER"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 61: JUEGO DE MESA DIXIT"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 62: JUEGO DE MESA DIXIT"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 63: JUEGO DE MESA DIXIT"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 64: JUEGO DE MESA DIXIT"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 65: JUEGO MONSTRUO DE COLORES"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 66: JUEGO DE CARTAS CRIANZA SOS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 67: CRANIUM"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 68.JENGA"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 39:JENGA XL  BOLSO"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 70: JENGA"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos LINEA 71: SET FIDGET TOY"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos LINEA 72.  SET FIDGET TOY"}
+{"cat": "601410", "prod": "60141022", "t": "Baldes, palas y otros juguetes para la arena LINEA 73: RELOJES DE ARENA JUEGOS DD 6 TIEMPOS 30S 1 2 3 5 10 MINS"}
+{"cat": "601410", "prod": "60141022", "t": "Baldes, palas y otros juguetes para la arena LINEA 74: RELOJES DE ARENA JUEGOS DD 6 TIEMPOS 30S 1 2 3 5 10 MINS"}
+{"cat": "601245", "prod": "60124515", "t": "Juguetes cognitivos LINEA 75: JUEGO ERIZO MOTRIZ"}
+{"cat": "601414", "prod": "60141404", "t": "Platos de comida de juguete o accesorios LINEA 76: JUEGO DE COCINA (MATERIAL ENSEÑANZA)"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 77: YOGI JUEGO DE CARTAS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 78: JUEGO BINGO ANTISTRESS"}
+{"cat": "601411", "prod": "60141108", "t": "Juegos clásicos linea 79: JUEGO DE CARTAS MATTEL UNO"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 80: CODIGO SECRETO"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 81: JUEGO FANTASMA BLIST"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 82: JUEGO DE MESA \"QUE SOY YO\" /GUESS GAME"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 83: JUEGO RAPIMENTE"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 84: JUEGO DE MEMORIA VISUAL (DOUBBLE)"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 85: JUEGO DE MEMORIA VISUAL (DOUBBLE)"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 86: JUEGO DE MEMORIA VISUAL (DOUBBLE)"}
+{"cat": "601410", "prod": "60141025", "t": "Armas de juguete LINEA 87: SET LEGOS BLOQUES DE CONSTRUCCION"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 88. JUEGO DE MESA \"QUE SOY YO\" /GUESS GAME"}
+{"cat": "601413", "prod": "60141307", "t": "Animales de juguete LINEA 89: DINOSAURIOS JUGUETES"}
+{"cat": "601413", "prod": "60141307", "t": "Animales de juguete LINEA 90:  DINOSAURIOS JUGUETES"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos LINEA 91:  JUEGO PESCA MILAGROSA"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 92: CRAZY TOWER"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 93: SCRABBLE"}
+{"cat": "601411", "prod": "60141108", "t": "Juegos clásicos LINEA 94: JUEGO DE MESA Dominó "}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 95: JUEGO DE MESA Cachipún"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 96: JUEGO DE MESA batalla naval."}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 97: JUEGO DE MESA Ikonikus"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 98: Juego de mesa Unstable Unicorns"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 99: Juego de mesa de cartas Virus"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 100: Juego de mesa Telestrations"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 101: Juego de mesa Story Cubes versión Blister Acciones"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 102:  Juego de mesa Basta 2.0"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 103: Juego de mesa Salvaal pingüino o Save the penguin"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 104. Juego de mesa Monos Locos o Falling Monkeys"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 105 TITERES VARIADOS familia\n"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 106: TITERES VARIADOS granja\n"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 107: TITERES VARIADOS salvajes.\n"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 108: TITERES VARIADOS cuentos\n"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 109: TITERES VARIADOS profesiones\n"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos LINEA 110: Set de bowling de madera con 10 palitroques y dos pelotas de madera, JUEGO SET DE BOWLING DE MADERA"}
+{"cat": "601414", "prod": "60141404", "t": "Platos de comida de juguete o accesorios LINEA 111: SET DE ALIMENTOS DE MADERA"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 112: JUEGO DE MESA DIXIT"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 113: JENGA"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 114: BASTA"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEAS 115: TITERES VARIADOS Animales. \n"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 116: TITERES VARIADOS"}
+{"cat": "521615", "prod": "52161510", "t": "Equipo de música LINEA 117: MELODICA"}
+{"cat": "521615", "prod": "52161510", "t": "Equipo de música LINEA 118: METALOFONO"}
+{"cat": "601315", "prod": "60131505", "t": "Soportes para instrumentos musicales LINEA 119:  REPUESTO BOQUILLA MELODICA"}
+{"cat": "551015", "prod": "55101509", "t": "Libros de texto educativos o vocacionales LINEA 120: LIBRO \"CUANDO ESTOY TRISTE\""}
+{"cat": "551015", "prod": "55101509", "t": "Libros de texto educativos o vocacionales LINEA 121: LIBRO \"EL ÁRBOL DE LOS RECUERDOS\""}
+{"cat": "551015", "prod": "55101509", "t": "Libros de texto educativos o vocacionales LINEA 122: LIBRO \"TE PUEDO PEDIR PERDÓN\""}
+{"cat": "551015", "prod": "55101509", "t": "Libros de texto educativos o vocacionales LINEA 123: LIBRO \"TODOS SOMOS DIFERENTES\""}
+{"cat": "551015", "prod": "55101509", "t": "Libros de texto educativos o vocacionales LINEA 124: LIBRO \"VALORA TU CUERPO\""}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 125. JUEGO DE MESA \"CORTEX\""}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 126: BASTA"}
+{"cat": "601027", "prod": "60102704", "t": "Sets de actividades o juegos de bloques de patrones LINEA 127: CUBOS CONECTABLES DIDACTICO"}
+{"cat": "601411", "prod": "60141114", "t": "Juegos de memoria LINEA 128: JUEGO DE MEMORIA VISUAL (DOUBBLE)"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos LINEA 129: KIT JUGUETES SENSORIAL TERAPÉUTICOS  16 PIEZAS"}
+{"cat": "601410", "prod": "60141007", "t": "Juguetes para montar LINEA 130: RUEDA DE LA FORTUNA RULETA DE JUEGOS Y PREMIOS DIAMETRO 80CM"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA:131  TWISTER"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 132 JUEGO DESATA LOS NUDOS"}
+{"cat": "551015", "prod": "55101509", "t": "Libros de texto educativos o vocacionales LINEA 133: LIBRO EL ARTE DE LAS EMOCIONES CHILENAS"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 134: JUEGO EQUILIBRIO HOODLE BALANCED"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 135: JUEGO EQUILIBRIO TORRE DE MONITOS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 136: STACKED CUPS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 137: JUEGO CEREBRO Y SUS PARTES"}
+{"cat": "601411", "prod": "60141110", "t": "Juegos de estrategia LINEA 138: JENGA XL  BOLSO"}
+{"cat": "801115", "prod": "80111504", "t": "Formación, capacitación y entrenamiento de personal Servicio de relatoría, curso Farmacología clínica aplicada en odontología de atención primaria, programa formación especialistas en nivel de APS (FENAPS) 2026, Según especificaciones técnicas adjuntas."}
+{"cat": "781018", "prod": "78101802", "t": "Servicios de transporte regional o nacional en camión Desmontaje, retiro y traslado de estructura de aserradero desde instalaciones Reserva Nacional Rio Peñuelas,  ubicada en la comuna Valparaíso, Región de Valparaíso a CEF Tanumé  ubicado en Comuna de Pichilemu, Región de OHiggins "}
+{"cat": "111017", "prod": "11101715", "t": "Cobre ANFORA DE COBRE ADULTO"}
+{"cat": "801117", "prod": "80111707", "t": "Personal técnico “CONVENIO COMPLEMENTARIO COMPRA SERVICIOS DE TÉCNICO PARAMÉDICO O TENS PARA CUARTO TURNO DE LA UNIDAD DE DIÁLISIS” Presupuesto Referencial total $1.344.000.- Ofertar Cantidad \"HORAS\" y \"Valores HORA\" en Anexo N°2: Anexo Económico."}
+{"cat": "521315", "prod": "52131501", "t": "Cortinas VALOR UNITARIO GLOBAL. PROVISION E INSTALACION DE CORTINAS ROLLER TELA METALIZADA POR EL EXTERIOR TIPO CALIDAD TECNICA IGUAL O SUPERIOR A LINEA QUANTUM Q-31MM/Q37MM. VER MAS DETALLES DE LO REQUERIDO Y SOLICITADO EN BASES DE LICITACION."}
+{"cat": "701617", "prod": "70161703", "t": "Servicios de administración del ecosistema terrestre MONTO GLOBAL NETO. SERVICIO DE LEVANTAMIENTO DE ARBOLADO URBANO CON RIEGO DE CAIDA EN LA COMUNA DE VITACURA. VER DETALLES DE LO REQUERIDO Y SOLICITADO EN BASES DE LICITACION EN ARCHIVO ADJUNTO."}
+{"cat": "501215", "prod": "50121539", "t": "Pescado fresco ADQUISICION DE UNIDADES DE MERLUZA (25 CM APROX) FRESCO Y SIN CONGELAR NECESARIAS PARA PROGRAMA TU VERANO FELIZ, SPN° 317195 OF N°50 CON BASES ADMINISTRATIVAS Y TECNICAS"}
+{"cat": "501819", "prod": "50181901", "t": "Pan fresco DIDECO, requiere la adquisición de 59.000 unidades de pan hallulla normal, con entrega diaria en Camping Municipal, a contar del 04 de Enero 2027, segun SPN° 317196.-"}
+{"cat": "391210", "prod": "39121011", "t": "Fuentes de alimentación continua FUENTE DE ALIM. 12VDC P/MAS EXT.L2"}
+{"cat": "391210", "prod": "39121011", "t": "Fuentes de alimentación continua FUENTE DE ALIM. 5VDC P/MAS EXT.L2"}
+{"cat": "312313", "prod": "31231310", "t": "Tubería de acero TUBERIA EMT 20 MM"}
+{"cat": "321016", "prod": "32101617", "t": "Tarjetas inteligentes TARJETA ELECTRONICA CONTROL SAP"}
+{"cat": "411119", "prod": "41111926", "t": "Sensores de proximidad DETECTOR PROX MAG 24VCC OTIS 662A00"}
+{"cat": "391210", "prod": "39121013", "t": "Convertidores rotativos eléctricos CONVERTIDOR TENSION 2,5kV 12VCC 0,04A 1W"}
+{"cat": "261118", "prod": "26111801", "t": "Correas en V CORREA V 925X9,5 CON CUERDA KLEVAR"}
+{"cat": "232310", "prod": "23231002", "t": "Punta de herramienta con cuchilla de carburo FRESA CARBURO 20mm 4 FILOS"}
+{"cat": "232310", "prod": "23231002", "t": "Punta de herramienta con cuchilla de carburo FRESA CARBURO 20mm 8 FILOS"}
+{"cat": "401420", "prod": "40142007", "t": "Mangueras especiales MANGUERA ALTA PRESION 3/8\" COMET"}
+{"cat": "261118", "prod": "26111801", "t": "Correas en V CORREA V A51 CLASICA"}
+{"cat": "321215", "prod": "32121503", "t": "Condensadores ajustables de parada automática COND. 100, NF 250V K CE REC.LATERAL"}
+{"cat": "301032", "prod": "30103201", "t": "Enrejado de acero MALLA GALVANIZADA TIPO RG 5020 1X2 MT"}
+{"cat": "271117", "prod": "27111704", "t": "Enchufes ENCHUFE H VOLANTE 10A BTICINO S5492TG5"}
+{"cat": "441030", "prod": "44103004", "t": "Fusibles FUSIBLE 2A 400V R/SP 8X32 LEGRAND 12302"}
+{"cat": "432115", "prod": "43211512", "t": "Servidores centrales INTERFAZ SERVIDOR D/GRABACIONES NVR R740"}
+{"cat": "311625", "prod": "31162505", "t": "Soportes de montaje magnético SENSOR MAG 65mm 2-1/2\" EXTRA FUERTE"}
+{"cat": "301315", "prod": "30131502", "t": "Bloques de hormigón ADQUISICIÓN DE 12 CAJONES RECTANGULARES PREFABRICADOS DE HORMIGÓN ARMADO PARA LA REHABILITACIÓN PROVISORIA DE CAMINOS VECINALES AFECTADOS POR LA EMERGENCIA"}
+{"cat": "421417", "prod": "42141705", "t": "Almohadillas, cojines o almohadas para posicionar el enfermo COJIN LUMBAR"}
+{"cat": "521215", "prod": "52121508", "t": "Mantas o frazadas FRAZADA SHERPA"}
+{"cat": "521215", "prod": "52121505", "t": "Almohadas COJÍN DE CUELLO"}
+{"cat": "561015", "prod": "56101508", "t": "Colchones o sets de cama COLCHON 1 PLAZA"}
+{"cat": "561015", "prod": "56101508", "t": "Colchones o sets de cama COLCHON 1,5 PLAZA"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias Licencia Software de análisis estructural 3D y diseños Bentley RAM ELEMENTS- suscripción por 12 meses."}
+{"cat": "461716", "prod": "46171604", "t": "Sistemas de alarma S25-26/DEPARTAMENTO DE VIVIENDA/CONTRATACION SERVICIO DE ALARMA PARA INMUEBLE SEDE VILLA EL SALITRE ,. DE ACUERDO A ESPECIFICACIONES TÉCNICAS ADJUNTAS,OFERENTE DEBE INGRESAR A PORTAL MERCADO PÚBLICO VALOR TOTAL NETO EXPRESADO EN PESOS CHILENOS."}
+{"cat": "432121", "prod": "43212107", "t": "Trazadoras de gráficos Contratar servicio de mantenimiento preventivo semestral, durante 1 año de plotter de impresión HP DesignJet T210. Y mantenciones y/o reparaciones correctivas del mismo plotter de impresión"}
+{"cat": "831015", "prod": "83101504", "t": "Distribución de agua SERVICIOS DE ENTREGA DE AGUA POTABLE EN ALJIBES EN FAVOR DEL SISTEMA SANITARIO RURAL (S.S.R.) COOPERATIVA DE AGUA POTABLE RURAL RUCAPEQUÉN DE LA COMUNA DE CHILLÁN VIEJO."}
+{"cat": "421516", "prod": "42151681", "t": "Sets de anestesia odontológica o accesorios Jacquettte 31-32\n10-500-252-1639-00"}
+{"cat": "421516", "prod": "42151681", "t": "Sets de anestesia odontológica o accesorios Elevador recto fino\n10-600-320-224-00"}
+{"cat": "421516", "prod": "42151618", "t": "Elevadores dentales Elevador curvo fino izquierdo y derecho"}
+{"cat": "421516", "prod": "42151618", "t": "Elevadores dentales Elevador recto medio 10-600-320-984-00"}
+{"cat": "421516", "prod": "42151681", "t": "Sets de anestesia odontológica o accesorios Tijera de encía curva 10-600-320-445-00"}
+{"cat": "421516", "prod": "42151681", "t": "Sets de anestesia odontológica o accesorios Vaselina sólida. Frasco de 50 gr.\n10-100-211-821-00\n"}
+{"cat": "411224", "prod": "41122407", "t": "Bisturíes de laboratorio Mango de bisturí\n10-600-340-462-00\n"}
+{"cat": "531315", "prod": "53131503", "t": "Cepillos de dientes Cepillo de dientes para adultos\n10-500-252-432-00"}
+{"cat": "421516", "prod": "42151627", "t": "Espejos o mangos de espejos dentales Cuchareta de alvéolo doble, curva\n10-600-320-081-05"}
+{"cat": "422917", "prod": "42291706", "t": "Fresas quirúrgicas o sus accesorios Fresa redonda diamante de alta velocidad azul 012\n10-500-252-293-12"}
+{"cat": "422917", "prod": "42291706", "t": "Fresas quirúrgicas o sus accesorios Fresa redonda diamante de alta velocidad azul 016\n10-500-252-293-13\n"}
+{"cat": "311915", "prod": "31191507", "t": "Cintas abrasivas Huincha lija de poliéster\n10-500-252-1010-00\n"}
+{"cat": "421516", "prod": "42151602", "t": "Bandas para matriz dental Banda matriz 3/16 5 mm x 3 mts.\n10-500-252-402-02"}
+{"cat": "481019", "prod": "48101903", "t": "Vasos de servicio Vasos dappen\n10-500-252-1560-00"}
+{"cat": "421516", "prod": "42151681", "t": "Sets de anestesia odontológica o accesorios Ácido ortofósforico\n10-500-252-020-00"}
+{"cat": "421521", "prod": "42152103", "t": "Adhesivos de cubetas de impresión dental Composite/Restaurador universal similar a 3M Filtek Z350 XT Body Tono A2\n10-500-252-507-22"}
+{"cat": "422917", "prod": "42291706", "t": "Fresas quirúrgicas o sus accesorios Fresa Diamante Aguja Larga 0.14 Grano Fino\n10-500-252-355-01"}
+{"cat": "422917", "prod": "42291706", "t": "Fresas quirúrgicas o sus accesorios Fresa Diamante Aguja Corta\n10-500-252-1567-00"}
+{"cat": "421525", "prod": "42152503", "t": "Suministros de dique dental Goma dique Non latex\n10-500-252-350-00"}
+{"cat": "111116", "prod": "11111610", "t": "Piedra pómez Piedra Pomez de grano fino - extrafino\n10-500-252-972-03"}
+{"cat": "421426", "prod": "42142608", "t": "Jeringas médicas sin agujas Punta de jeringa triple\n10-600-320-098-00"}
+{"cat": "421518", "prod": "42151805", "t": "Discos de acabado o pulido Set de discos de goma para pulido de composite tipo twist disc\n10-500-252-391-00"}
+{"cat": "421516", "prod": "42151639", "t": "Espátulas dentales Espatula para composite similar a Hu-Friedy TNCIGF13 (Plana-plana, sin condensador en extremo).\n10-600-320-943-00"}
+{"cat": "421516", "prod": "42151659", "t": "Kit de extracción de fragmentos dentales Tiranervio/Extractor pulpar color MORADO (Calibre 20\n10-500-252-553-02"}
+{"cat": "421516", "prod": "42151659", "t": "Kit de extracción de fragmentos dentales Tiranervio/Extractor pulpar color BLANCO (Calibre 25)\n10-500-252-553-03"}
+{"cat": "421516", "prod": "42151659", "t": "Kit de extracción de fragmentos dentales Tiranervio/Extractor pulpar color AMARILLO (Calibre 30). \n10-500-252-047-00\n"}
+{"cat": "421516", "prod": "42151659", "t": "Kit de extracción de fragmentos dentales Tiranervio/Extractor pulpar color ROJO (Calibre 35).\n10-500-252-553-00\n"}
+{"cat": "422945", "prod": "42294514", "t": "Sondas para borrador hemostático Hemostatico dental.\n10-500-252-371-00\n"}
+{"cat": "511718", "prod": "51171811", "t": "Combinatoria de fructosa, dextrosa y ácido fosfórico Ácido poliglicólico 3-0 (Absorbible)\n10-200-224-918-00"}
+{"cat": "421516", "prod": "42151681", "t": "Sets de anestesia odontológica o accesorios Microaplicadores/microbrush super/ultra finos\n10-500-252-1065-00"}
+{"cat": "421516", "prod": "42151681", "t": "Sets de anestesia odontológica o accesorios Microaplicadores/microbrush finos\n10-500-252-1513-00"}
+{"cat": "422936", "prod": "42293603", "t": "Sondas quirúrgicas Sonda de caries curva\n10-600-320-850-00"}
+{"cat": "421516", "prod": "42151627", "t": "Espejos o mangos de espejos dentales Mango espejo\n10-500-252-160-00"}
+{"cat": "421516", "prod": "42151627", "t": "Espejos o mangos de espejos dentales Espejo intraoral\n10-600-320-232-00"}
+{"cat": "271121", "prod": "27112112", "t": "Pinzas de ranura y lengüeta Pinza biangulada\n10-600-320-703-00"}
+{"cat": "421815", "prod": "42181515", "t": "Bandejas de examen Bandeja de examen\n10-600-340-981-00"}
+{"cat": "422316", "prod": "42231608", "t": "Sets de catéteres y agujas de jejunostomía Set de cuñas interdentales de madera rosadas\n10-500-252-461-01"}
+{"cat": "422917", "prod": "42291706", "t": "Fresas quirúrgicas o sus accesorios Fresa de diamante balón 023 aro rojo terminación en punta\n10-500-252-1630-00"}
+{"cat": "421315", "prod": "42131509", "t": "Batas de hospital CUADRO CLINICO DESECHABLE UNIVERSAL"}
+{"cat": "421815", "prod": "42181508", "t": "Paños limpiadores para el equipo de diagnóstico PAÑO QUIRURGICO SMS CON ADHESIVO DE 38 X 66 CMS"}
+{"cat": "421315", "prod": "42131504", "t": "Batas para pacientes BATA QUIRURGICA TALLA XXL"}
+{"cat": "421321", "prod": "42132107", "t": "Mantas de hospital COBERTOR DE ARCO\r\nEN C"}
+{"cat": "241315", "prod": "24131504", "t": "Contenedores refrigerados CAJA DE TRANSPORTE DE MEDICAMENTOS REFRIGERADOS"}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado FREEZER VERTICAL 200 A 600 LITROS CON CONTROL DE TEMPERATURA"}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado FRIGOBAR"}
+{"cat": "561117", "prod": "56111703", "t": "Mueble de almacenaje no modular GONDOLA MUEBLE GANCHERA"}
+{"cat": "471218", "prod": "47121805", "t": "Limpiadoras de presión o de vapor LIMPIADORA - ASPIRADORA DE VAPOR SATURADO"}
+{"cat": "561217", "prod": "56121703", "t": "Gabinetes MUEBLE GABINETE DE 3 PUERTAS"}
+{"cat": "561115", "prod": "56111503", "t": "Muebles modulares de oficina ejecutiva MESÓN DE RECEPCIÓN O ATENCIÓN"}
+{"cat": "441220", "prod": "44122009", "t": "Ficheros giratorios o de tarjetas profesionales MUEBLE DE FARMACIA CON GAVETAS"}
+{"cat": "241115", "prod": "24111505", "t": "Contenedores a granel intermedios flexibles PORTARROLLOS DE BOLSAS"}
+{"cat": "111116", "prod": "11111611", "t": "Grava CONVENIO DE SUMINISTROS POR EL PERIODO DE 12 MESES PARA EL SERVICIO DE EXTRACCIÓN DE ÁRIDOS EN LA RUTA Y-625, ENTRE LOS KM 9 AL KM 30"}
+{"cat": "511027", "prod": "51102710", "t": "Antisépticos basados en alcohol o acetona Adquisición de alcohol desnaturalizado"}
+{"cat": "531316", "prod": "53131609", "t": "Protector solar Adquisición de bloqueador solar"}
+{"cat": "511916", "prod": "51191602", "t": "Electrolitos de cloruro de sodio Adquisición de suero fisiológico"}
+{"cat": "423123", "prod": "42312312", "t": "Bandejas de cuidado o limpieza cutáneos Adquisición de kit de curación con pinzas"}
+{"cat": "423115", "prod": "42311532", "t": "Apósitos secos Adquisición de apósitos"}
+{"cat": "421322", "prod": "42132205", "t": "Guantes quirúrgicos Adquisición de guantes quirúrgicos"}
+{"cat": "421426", "prod": "42142609", "t": "Jeringas médicas con aguja Adquisición de jeringas desechables"}
+{"cat": "423115", "prod": "42311503", "t": "Rodillos de vendas Adquisición de cintas tape y vendas"}
+{"cat": "422215", "prod": "42221504", "t": "Catéteres intravenosos periféricos para uso general Adquisición de catéter"}
+{"cat": "421418", "prod": "42141802", "t": "Electrodos de electroterapia o accesorios Adquisición de electrodos autoadhesivos"}
+{"cat": "422216", "prod": "42221609", "t": "Juegos de administración de tubos arteriales o intravenosos Adquisición de insumos médicos"}
+{"cat": "411158", "prod": "41115830", "t": "Analizadores de glucosa Adquisición de lancetas para glucómetro"}
+{"cat": "422951", "prod": "42295119", "t": "Láser quirúrgicos o accesorios ADQUISICIÓN DE 01 LASER CO2 CON EVACUADOR DE HUMO"}
+{"cat": "411158", "prod": "41115822", "t": "Accesorios o suministros de analizadores microbiológicos TEST RAPIDO DETECCION DE INFLUENZA HUMANA\r\nRapidez: Proporciona resultados en tan solo 10 - 15 minutos, permitiendo un\r\ndiagnóstico rápido.\r\n• Facilidad de uso: Instrucciones claras y sencillas para realizar la prueba\r\nde manera efectiva.\r\n"}
+{"cat": "411158", "prod": "41115822", "t": "Accesorios o suministros de analizadores microbiológicos TEST RAPIDO DETECCION DE ADENOVIRUS;\r\nRapidez: Proporciona resultados en tan solo 10 - 15 minutos, permitiendo un\r\ndiagnóstico rápido.\r\n• Facilidad de uso: Instrucciones claras y sencillas para realizar la prueba de manera efectiva.\r\n "}
+{"cat": "411158", "prod": "41115822", "t": "Accesorios o suministros de analizadores microbiológicos TEST RAPIDO DETECCION DE ROTAVIRUS;\r\nRapidez: Proporciona resultados en tan solo 10- 15 minutos, permitiendo un\r\ndiagnóstico rápido.\r\n• Facilidad de uso: Instrucciones claras y sencillas para realizar la prueba de manera efectiva.\r\n"}
+{"cat": "411158", "prod": "41115822", "t": "Accesorios o suministros de analizadores microbiológicos TEST RAPIDO DETECCION DE VRS;\r\nRapidez: Proporciona resultados en tan solo 10- 15 minutos, permitiendo un diagnóstico rápido.\r\n• Facilidad de uso: Instrucciones claras y sencillas para realizar la prueba de manera efectiva.\r\n"}
+{"cat": "411158", "prod": "41115822", "t": "Accesorios o suministros de analizadores microbiológicos TEST RAPIDO DETECCION HE – PY;\r\nTest de diagnóstico rápido, formato papel para detección de helicobacter pylori en muestra de mucosa gástrica, primera lectura a los 5 minutos, resultado final en 1 hora, alta sensibilidad y especificidad."}
+{"cat": "411158", "prod": "41115822", "t": "Accesorios o suministros de analizadores microbiológicos TEST DE DROGAS DE ABUSO EN ORINA (ANFETAMINA, COCAINA, MARIHUANA, MORFINA Y BENZODIACEPINAS)"}
+{"cat": "781801", "prod": "78180102", "t": "Reparación de Transmisión Cambio e Instalación de Aire Acondicionado, en Camión Mercedes Benz Atego 1726 48, diésel, según Bases adjuntas"}
+{"cat": "781801", "prod": "78180102", "t": "Reparación de Transmisión Reparación de 6 Vehículos Municipales, según Bases adjuntas"}
+{"cat": "781801", "prod": "78180102", "t": "Reparación de Transmisión Mantención preventiva correspondiente a los 60.000 kilómetros, para vehículo Hyundai Palisade LX2 2.2 CRDI AT AWD P, según Bases adjuntas"}
+{"cat": "781801", "prod": "78180102", "t": "Reparación de Transmisión Mantenimiento preventivo de 2 Vehículos Municipales, según Bases adjuntas"}
+{"cat": "781801", "prod": "78180102", "t": "Reparación de Transmisión Mantenimiento preventivo de 2 Vehículos Municipales, según Bases adjuntas"}
+{"cat": "432115", "prod": "43211508", "t": "Computadores personales COMPUTADOR, DE ACUERDO A BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS ADJUNTOS"}
+{"cat": "432117", "prod": "43211708", "t": "Trackballs y mouse de computador KIT TECLADO Y MOUSE, DE ACUERDO A BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS ADJUNTOS"}
+{"cat": "432115", "prod": "43211508", "t": "Computadores personales MONITORES, DE ACUERDO A BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS ADJUNTOS"}
+{"cat": "502017", "prod": "50201709", "t": "Café instantáneo CAJA NAVIDEÑA QUE CONTENGA LOS PRODUCTOS QUE SE ADJUNTAN.\r\nENTREGA EN EL CENTRO DE SALUD FAMILIAR DE LA COMUNA DE YERBAS BUENAS, EN EL MES DE DICIEMBRE DE 2026, FECHA A COORDINAR CON EL ADJUDICADO."}
+{"cat": "201117", "prod": "20111709", "t": "Kits de accesorios o herramientas de perforación de pozos adquisición de MATERIALES Y/O HERRAMIENTAS de acuerdo a especificaciones Técnicas y Convenio Mandato. ofertar por el total de la línea"}
+{"cat": "471015", "prod": "47101514", "t": "Equipo de depuración de agua adquisición de INSTRUMENTOS de acuerdo a especificaciones Técnicas y Convenio Mandato. ofertar por el total de la línea"}
+{"cat": "401517", "prod": "40151721", "t": "Piezas de repuesto de la bomba de agua adquisición de EQUIPAMIENTOS de acuerdo a especificaciones Técnicas y Convenio Mandato. ofertar por el total de la línea"}
+{"cat": "721016", "prod": "72101601", "t": "Instalación o reparación de techos REPOSICIÓN DE CUBIERTA JARDÍN INFANTIL Y SALA CUNA DESPERTAR, COMUNA DE NUEVA IMPERIAL, REGIÓN DE LA ARAUCANIA"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados Servicio de transporte escolar, ida y vuelta en jornada mañana y tarde, de lunes a viernes, para 18 niños/as desde sus domicilios hacia el Jardín Cuncunita, en la ciudad de Valdivia (radio urbano). Monto disponible: $1.600.000"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados Servicio de transporte escolar, ida y vuelta en jornada mañana y tarde, de lunes a viernes, para 18 niños/as desde sus domicilios hacia el Jardín Aneley, en la ciudad de Valdivia \r\n(radio urbano). Monto disponible: $1.900.000"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados Servicio de transporte escolar, ida y vuelta en jornada mañana y tarde, de lunes a viernes, para 18 niños/as desde sus domicilios hacia el Jardín Blanca Nieves, en la comuna de La Unión (radio urbano). Monto disponible: $1.600.000"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados Servicio de transporte escolar, ida y vuelta en jornada mañana y tarde, de lunes a viernes, para 18 niños/as desde sus domicilios hacia el Jardín Girasol, en la comuna de Los Lagos (radio urbano). Monto disponible: $1.800.000"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados Servicio de transporte escolar, ida y vuelta en jornada mañana y tarde, de lunes a viernes, para 18 niños/as desde sus domicilios hacia el Jardín Paillaquito, en la comuna de Paillaco (radio urbano). Monto disponible: $1.700.000"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados Servicio de transporte escolar, ida y vuelta en jornada mañana y tarde, de lunes a viernes, para 18 niños/as desde sus domicilios hacia el Jardín Trinidad, en la comuna de San José de La Mariquina (radio urbano). Monto disponible: $1.600.000"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados Servicio de transporte escolar, ida y vuelta en jornada mañana y tarde, de lunes a viernes, para 18 niños/as desde sus domicilios hacia el Jardín Fuente de Luz, en la comuna de Panguipulli (radio urbano). Monto disponible: $2.000.000"}
+{"cat": "461716", "prod": "46171610", "t": "Cámaras de seguridad Cámaras corporales de acuerdo a Bases Técnicas."}
+{"cat": "261117", "prod": "26111704", "t": "Cargadores de baterías Estaciones de carga de acuerdo a Bases Técnicas."}
+{"cat": "141116", "prod": "14111608", "t": "Cupón de regalo ADQUISICIÓN DE TARJETAS GIFT CARD – ALIMENTOS PARA FAMILIAS EN NECESIDAD MANIFIESTA, DE LA COMUNA DE CONCHALÍ, SEGÚN BASES ADJUNTAS.\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU10000034182)CONTACTO AUX 24V 10A 2NC 2NA 45mm\r\nUSO DESIGNADO: PARA CONTACTOR EATON DIL ER31-G Y DIL ER22.\r\nSE ADJUNTAN EETT.\r\n\r\n\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000034181)CONTACTO AUX 24V 10A 4C NC 45mm\r\nPARA CONTACTOR EATON DIL ER31-G Y DIL ER22.\r\nSE ADJUNTAN EETT.\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000035192)CONTACTO AUX A9A26924 SCHNEIDER\r\nNUMERO DE SERIE DEL EQUIPO: A9A26924\r\nCARACTERISTICAS ADICIONALES: CONTACTO AUXILIAR ACTI9 IOF 1NA/NF PARA\r\nDISYUNTOR IC60 240-415VCA, 24-130VDC\r\nVER ADJUNTO\r\n\r\n\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000034184)CONTACTOR 24VDC 10A 3P 3NA 45X60mm\r\nCARACTERISTICAS ADICIONALES: COMPACTO, PARA USO DE CONTROL DE MOTORES Y\r\nCARGAS PEQUEÑAS, CON BOBINA DE CORRIENTE ALTERNA.\r\nMARCAS SUGERIDAS: EATON DILER 31-G /VER ADJUNTO\r\nUTILIZADO POR EQUIPOS DE ESTA"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000034485)CONTACTOR 3P 65 A 220 V AC 3RT1044-1AN24\r\nNOMBRE FABRICANTE: SIEMENS\r\nNUMERO DE PARTE: 3RT1044-1AN24\r\nEQUIPO DEL QUE ES PARTE: ASCENSOR HIDRAULICO MCP7 THYSSEN\r\nSE ADJUNTAN EETT.\r\n\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000034147)CONTACTOR 7A 3P 24VDC EATON DILM710\r\nCARACTERISTICAS ADICIONALES: 3-POLAR; NO X3; CONTACTOS AUXILIARES: NO;\r\n24VCC; 7A.-\r\nSE ADJUNTA EETT.\r\n\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000029751)CONTACTOR AUX 3P 63A 110VCA 2NC + 2NA\r\nEQUIPO DEL QUE ES PARTE: ASCENSOR THYSSENKRUPP ROBINS\r\nCARACTERISTICAS ADICIONALES: 3P 63A 110V CORRIENTE ALTERNA CON AUXILIARES 2NC + 2 NA UTILIZADO POR MANTENIMIENTO\r\nSE ADJUNTAN EEETT.\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000030744)CONTACTOR CONTROL 24VCC 9A WEG CWCAO\r\nNUMERO DE PARTE: CWCAO\r\nSE ADJUNTAN EETT.\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000034097)CONTACTOR MINI 380V 10A 50HZ 3P 2NA+2NC\r\nCARACTERISTICAS ADICIONALES: COMPACTO, PARA USO DE CONTROL DE MOTORES Y\r\nCARGAS PEQUEÑAS, CON BOBINA DE CORRIENTE ALTERNA. VOLTAJE COIL 220V VAC\r\nMARCAS SUGERIDAS: EATON DILER 22\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000029870)CONTACTOR TRIFASICO 3P 25A 380V\r\nNOMBRE FABRICANTE: THYSSENKRUPP ROBINS\r\nEQUIPO DEL QUE ES PARTE: ESCALERA MECANICA AVANTE\r\nCARACTERISTICAS ADICIONALES: 3P 25A 380V 380VAC 25A \r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005435)CONTACTOR 3P 9A 48VAC NANC LC1D09E7\r\nNOMBRE FABRICANTE:SCHNEIDER\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005336)CONTACTOR 3P 45A 90/150VCC K2\r\nTBC 25-30-10 K2\r\nSE ADJUNTAN EETT.\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000029639)CONTACTOR 220VAC 9A 3P 1NA\r\nCANTIDAD Y TIPO CONTACTO: 1NA\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005384)CONTACTOR 220VAC 25A 3P 3NA\r\nCORRIENTE (A): 25A\r\nTEMPERATURA OPERACION: -5 A 60°C\r\nUSO DESIGNADO: CCLL VÍA L5\r\nMARCAS SUGERIDAS: SCHNEIDER TELEMECANIQUE LC1-D25 10 M7"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005348)CONTACTOR 18A 220VCA TELEMECAN LC1D1810\r\nNOMBRE FABRICANTE: SCHNEIDER TELEMECANIQUE\r\nNUMERO DE PARTE: LC1-D1810\r\nCARACTERISTICAS ADICIONALES: 3P 18A 220VCA\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000034635)CONTACTO HAN D MACHO AU 18AWG 9150006102\r\nNOMBRE FABRICANTE: HARTING\r\nCODIGO DESIGNACION: 9150006102\r\nEQUIPO DEL QUE ES PARTE: CONECTOR HAN 72DD-HMC-F-C\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000025056)CONTACTO FIJO JEUMONT 5685676\r\nNOMBRE FABRICANTE: JEUMONT ELECTRIC\r\nNUMERO DE PARTE: 5685676000A\r\nEQUIPO DEL QUE ES PARTE: RUPTOR AUXILIAR\r\nCARACTERISTICAS ADICIONALES: DTR0000071705-A ATS\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000034634)CONTACTO HAN D HEMBR AU 18AWG 9152006222\r\nCANTIDAD DE EMPAQUE DE FÁBRICA:100; SUBCATEGORÍA: POWER CONNECTORS\r\nRANGO DE CALIBRADOR DE ALAMBRES: 18AWG;ALIAS DE LAS PIEZAS N.º:\r\n9152006222; PESO DE LA UNIDAD: 630 MG\r\nSE ADJUNTAN EETT.\r\n\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000032966)CONTACTOR MINI 24VCC 16A 4P 2NA+2NF\r\nNUMERO DE PARTE: X08.012.431\r\nMODELO DEL EQUIPO: ASCENSOR SYNERGY\r\nCARACTERISTICAS ADICIONALES: JUEGO DE CONTACTORES DE FUERZA PARA ASCENSORES"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005263)CONTACTO AUX MGERIN 29450\r\nNUMERO DE PARTE: 29450\r\nCARACTERISTICAS ADICIONALES: SAF LINEA\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000029689)CONTACTO MOV P/INTERR TRACCION 750VCC\r\nORIGEN: GRAN BRETAÑA, Nº DE PARTE: 40DC14799\r\nTENSIÓN NOMINAL DE SERVICIO: 750 VCC 900V 1800VDC CIRCUIT BREAKERS\r\nUNIDAD MACIZA EN COBRE CON CONTACTO PLATEADO\r\nMARCAS SUGERIDAS:NDC HAWKER SIDDELEY\r\nS"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005262)CONTACTO AUX TELEMECAN GV3A03\r\nNOMBRE FABRICANTE: SCHNEIDER TELEMECANIQUE\r\nNUMERO DE PARTE: GV3A03\r\nEQUIPO DEL QUE ES PARTE: INTERRUPTOR GV3M40\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000030817)CONTACTOR 110V SCHINDLER LC1D32F7\r\nORIGEN: GRAN BRETAÑA\r\nNº DE PARTE: 40DC14799\r\nTENSIÓN NOMINAL DE SERVICIO: 750 VCC 900V 1800VDC CIRCUIT BREAKERS\r\nSE ADJUNTAN EETT.\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000034727)CONTACTOR EATON DILER40-G 12VDC\r\n10;FRECUENCIA (HZ): 50; DIMENSIONES: 45 X 60 MM\r\nSE ADJUNTAN EETT.\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005351)CONTACTOR 750VCC 800A 2P\r\nCARACTERISTICAS ADICIONALES: CBFC 75/800\r\nMARCAS SUGERIDAS: UNELEC"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005160)CONTACTO AUXILIAR 6A 250V P/SIST.VENTIL.\r\nMARCA LEGRAND"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000030154)CONTACTOR SCHNEIDER LC1D258U7\t\r\nCARACTERISTICAS ADICIONALES: CON 4 CONTACTOS DE POTENCIA 2NA DE POTENCIA + \r\nSE ADJUNTAN EETT.\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU10000005421\tCONTACTOR 220-500V 20/30A 3P 2NO+1NC\r\nUSO DESIGNADO: TABLEROS DE CONTROL PLANTAS DE BOMBAS\r\nCARACTERISTICAS ADICIONALES: BOBINA 24V K16-A21S\r\nMARCAS SUGERIDAS: BENEDIK JAGER\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000034559)INTERRUPTOR SEGURIDAD C2-U1Z R BERSTEIN\r\nPESO BRUTO: 25 G: 25 G\r\nVÍDA ÚTIL MECÁNICA MÍNIMA: 3.000.000 CICLOS\r\nSE ADJUNTAN EETT.\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005362)CONTACTOR 750Vcc 1000A 2P BOBINA 230Vac\r\nVOLTAJE V: 750Vcc\r\nCORRIENTE A: 1000A\r\nCANTIDAD POLO: 2P\r\nCARACTERISTICAS ADICIONALES: TENSION COMANDO BOBINA 230Vac CON 2 BLOQUES 3 \r\nMARCAS SUGERIDAS: LENOIR ELECTRIC"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000005363)CONTACTOR 750Vcc 5000A 2P BOBINA 230Vac\r\nCARACTERISTICAS ADICIONALES: TENSION COMANDO BOBINA 230Vac CON 2 BLOQUES 3 CONTACTOS NORMALES CERRADOS 2P 750Vcc TROLE CBS 985000 2.0 TS 750 VCD\r\nMARCAS SUGERIDAS: LENOIR ELECTRIC"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000029866)CONTACTOR 110VCA 63A 4P 2NC 2NA\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000029637)CONTACTOR 3P 24VAC 20A MITSUBISHI SN12\r\nCARACTERISTICAS ADICIONALES: 3P 24VAC 20A PLATAFORMA CIBES MITSUBISHI\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000023246)CONTACTOR TELEMECAN LC1D3210\r\nCARACTERISTICAS ADICIONALES: M7 3 POLOS 32A 220/230V AC3\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000028713)CONTACTO OTIS F0156CK3 P/ASCENSOR GEN2\r\nCARACTERISTICAS ADICIONALES: SCHMERSAL AZ14-1KDL WWWW.SCHMERSAL.\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000036470)CONTACTOR 24VDC + CONTACTO AUX WEG\r\nMARCA SUGERIDA: WEG\r\nCARACTERISTICAS ADICIONALES: CONJUNTO CONTACTOR BOBINA 24VDC (WEG\r\nCWC016.2P/2R) + BLOCK AUX. (WEG BFC4-22)\r\nSE ADJUNTAN EETT.\r\n\r\n\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000003939)BOB.24V P/CONTACTOR LC1D18\r\nSCHNEIDER LXD-1B7\r\nPara bomba eléctrica prensa de 50 toneladas\r\n\r\n"}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000029081)CONTACTO P/ASCENSOR SCHMERSAL M1S66011KY\r\nEQUIPO DEL QUE ES PARTE: FRENO ASCENSOR EXPERT XXI\r\nSE ADJUNTAN EETT."}
+{"cat": "391215", "prod": "39121529", "t": "Contactores (SKU 10000003919)CONTACTO AUX 10A 220 VAC 1NC CA701\r\nNOMBRE FABRICANTE: ASEA BROWN BOVERI\r\nNUMERO DE PARTE: CA7-01\r\nCARACTERISTICAS ADICIONALES: 10A 220 VAC 1NC (NORMAL CERRADO) TRAFO RENCA"}
+{"cat": "511019", "prod": "51101907", "t": "Pirimetamina MEDICAMENTOS VETERINARIOS "}
+{"cat": "721016", "prod": "72101607", "t": "Instalación o reparación de paredes Contratacion del servicio de mantencion y reparacion de pintura para escuelas de la Comuna de San Clemente SC 1126 DAEM:Escuela de Paso Pehuenche, Ramadillas, San Clemente y Cheque de la Peña, segun bases administrativas y anexos adjuntos."}
+{"cat": "721016", "prod": "72101607", "t": "Instalación o reparación de paredes Contratacion del servicio de mantencion y reparacion de pintura para escuelas de la Comuna de San Clemente SC 1126 DAEM:Escuela Aurora, Bajo Perquin, Bramadero, El Colorado, Enrique Correa G, Los Almendros, Los Montes y Paso Nevado, segun bases administra"}
+{"cat": "811121", "prod": "81112101", "t": "Proveedores de servicio de Internet (ISP) la Delegación Presidencial Provincial de Parinacota para la consecución de las labores referidas en el párrafo precedente requiere\r\nla contratación del “SERVICIO DE TELEFONÍA FIJA E INTERNET PARA EL NUEVO COMPLEJO FRONTERIZO CHUNGARÁ” por un\r\nperiodo de 1"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Según bases técnicas y anexos técnicos adjuntos."}
+{"cat": "422951", "prod": "42295126", "t": "Equipo quirúrgico de fragmatome retinal vítreo o accesorios para cirugía oftálmica CAMARA RETINAL NO MIDRIATICA SIMILAR A CANON CR-2AF"}
+{"cat": "801315", "prod": "80131501", "t": "Arriendo de viviendas ARRIENDO DE INMUEBLE PARA SER UTILIZADO COMO OFICINA, BODEGA, SALA REUNIONES Y CLINICA OFTALMOLOGICA PARA EL DEPARTAMENTO  SALUD, SEGUN BASES TECNICAS Y ADMINISTRATIVAS ADJUNTAS"}
+{"cat": "561015", "prod": "56101522", "t": "Sillón Berger reclinable de acompañamiento. \r\nSegún lo solicitado en las bases"}
+{"cat": "492215", "prod": "49221506", "t": "Colchonetas COLCHONETAS de Material Antideslizante. Medidas 100 cm x 50 cm.\r\nEspesor 5 cm. De acuerdo a Especificaciones tecnicas adjuntas.\r\n"}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia ROLLO BANDA ELÁSTICA ROJO. Banda elástica 5cm x 50 mts rollo.\r\nResistencia color rojo. De acuerdo a Especificaciones tecnicas adjuntas."}
+{"cat": "492016", "prod": "49201601", "t": "Pesas MANCUERNAS 1KG. mancuernas hexagonales.  Recubiertas de vinilo. Peso 1 Kg. De acuerdo a Especificaciones tecnicas adjuntas."}
+{"cat": "492016", "prod": "49201601", "t": "Pesas MANCUERNAS 2KG. mancuernas hexagonales. Recubiertas de vinilo\r\nPeso 2 Kg. De acuerdo a Especificaciones tecnicas adjuntas.\r\n"}
+{"cat": "492016", "prod": "49201601", "t": "Pesas SET DE MANCUERNAS 30 KG. Peso de los discos: 4 x 1.25\r\nkg, 4 x 1.5 kg, 4 x 2 kg y 4 discos de 2.5 kg. Alto de barra para pesa rusa: 21.5 cm Material de las barras conectoras: Metal + Hule Espuma Largo de barra zeta conectora: 59 cm\r\nLargo de mangas de man"}
+{"cat": "492016", "prod": "49201601", "t": "Pesas RUEDA ABDOMINAL. Soporte 120 kg.  Material Plástico resistente. Mango antideslizante. De acuerdo a Especificaciones tecnicas adjuntas."}
+{"cat": "491615", "prod": "49161505", "t": "Balones de fútbol BALONES FITBALL PILATES. Pelota/Balón 75 cm diámetro. BALONES TERAPÉUTICOS CERTIFICADOS. 5 lisos y 5 con textura.  De acuerdo a Especificaciones tecnicas adjuntas.\r\n"}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia SET DE REHABILITACIÓN. 3 Balones mini erizo\r\nde 6.5 cm.\r\nBalones mini erizo de\r\n7.5 cm.\r\n3 Balones mini erizo\r\nde 9 cm.\r\n2 Balones mini erizo\r\noval de 11.5 cm.\r\n2 Balones Lacrosse de\r\n6 cm.\r\n1 Balón Lacrosse Pro\r\nde 12 cm.\r\n2 Balones Spiky\r\nDiamond de 16 "}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia SET BASTONES DE EJERCICIO. Medida 100 x 2,5 cm.\r\nMaterial PVC. Extremos con tapa de plástico. De acuerdo a Especificaciones tecnicas adjuntas.\r\n"}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia SET 10 CONOS DE COORDINACIÓN. Diseño ligero y\r\nresistente. Diversos colores Material duradero. Compacto y con bolsa de almacenamiento. De acuerdo a Especificaciones tecnicas adjuntas."}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia SET 12 AROS DE COORDINACIÓN. Fabricación de PVCС.\r\n40 cm de diámetro. Diseño rígido en PVC  que evita deformaciones al ejecutar desplazamientos y saltos sobre el equipo de gimnasia. De acuerdo a Especificaciones tecnicas adjuntas."}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia ESCALERAS DE COORDINACIÓN. Escalera de entrenamiento con 12\r\npeldaños para mejorar velocidad y coordinación. Fabricada en plástico resistente para asegurar durabilidad y resistencia.\r\nAjustable y largo de 5 m para adaptarse a diferentes rutinas de entrena"}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia COJINES DE EQUILIBRIO . Diámetro de 33 cm que\r\npermite realizar\r\nejercicios de apoyo y\r\nequilibrio en espacios\r\nreducidos de\r\nentrenamiento.\r\nFabricado en material\r\nde goma que genera\r\nfricción con las\r\nsuperficies para evitar\r\ndesplazamientos\r\ndurante el"}
+{"cat": "492015", "prod": "49201503", "t": "Bicicletas estáticas PEDALERA Para rehabilitación y ejercicio cardiovascular de  baja intensidad. Material: Acero y plástico. Peso máximo soportado:  100kg. Portátil.\r\nCon ajuste de\r\nintensidad.\r\nTiene base\r\nantideslizante.\r\nPeso del aparato: 2kg.\r\n28cm de altura x 41cm\r\nde a"}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia STEPS DE EJERCICIOS  Material de alta\r\nresistencia: PP Plástico\r\npara durabilidad y uso\r\ndiario.\r\nAltura ajustable en 2\r\nniveles: de 11 cm a 15\r\ncm para personalizar\r\nentrenamientos.\r\nSuperficie\r\nantideslizante para\r\nmayor seguridad en tus\r\nrutinas.\r\nPeso"}
+{"cat": "492016", "prod": "49201601", "t": "Pesas PAR TOBILLERAS MUÑECAS PESAS DE EJERCICIO 0,5KG.  Cada tobillera pesa 0,5kg, total\r\n1kg\r\n- Tamaño aproximado:\r\n10cmx27cm. Color: Azul.\r\n- Cubiertas de tela muy\r\nresistente.\r\n- Ajuste con hebillas y dos tiras\r\nde velcro.\r\n"}
+{"cat": "241124", "prod": "24112404", "t": "Caja MUEBLE BAÚL Capacidad de\r\nalmacenamiento de 270\r\nlitros para una amplia\r\nvariedad de objetos. Dimensiones de 109 x\r\n51 x 54 cm para un\r\najuste óptimo. Fabricado en\r\npolipropileno y acero\r\npara mayor durabilidad.\r\n"}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia CUERDAS DE SALTO 300 cm diversidad de colores, de material resistente, color negro. De acuerdo a Especificaciones tecnicas adjuntas.\r\n"}
+{"cat": "491615", "prod": "49161505", "t": "Balones de fútbol BALON DE FUTBOL, equivalente a la marca mitre. Son de\r\ncalidad alta para multicancha de cemento, ideales para lugares como los que se realizan talleres de fútbol o recreos activos."}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia BASTONES TREKKING Medidas mínima 60 cms, medida máxima 1,35 mts. Peso 250 grs Colores: Negro, Rojo, Plateado, Azul Material: Aluminio Sistema Antishock Modo de uso: absorbe golpes"}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia MINI EQUILIBRIO, MINI BOSU  Cojín de equilibrio y propiocepción\r\nde 2 superficies con texturas\r\ndiferentes para distintos tipos de\r\nejercicios funcionales de 34\r\ncentímetros de diámetro"}
+{"cat": "492015", "prod": "49201503", "t": "Bicicletas estáticas TROTADORA MANUALPlegable.\r\nPeso máximo soportado:\r\n120kg.\r\nInclinación: 2 niveles\r\nPlegable para fácil\r\nalmacenamiento.\r\nIncluye ruedas de\r\ntransporte.\r\nPermite caminar, trotar y\r\ncorrer.\r\nConsola LCD.\r\nInformación en pantalla:\r\ntiempo, velocidad,\r\ndistan"}
+{"cat": "492015", "prod": "49201503", "t": "Bicicletas estáticas BICICLEТА ESCALADORA Ruedas de transporte en la parte\r\ndelantera que facilitan\r\nsignificativamente el movimiento\r\nde la elíptica.\r\n- Consola que LCD de fácil lectura\r\nque permite obtener información\r\nimportante sobre el tiempo, la\r\ndistancia, la velocidad"}
+{"cat": "492015", "prod": "49201503", "t": "Bicicletas estáticas REMADORA Estructura de acero\r\nresistente: Soporta hasta\r\n120 kg, asegurando\r\nestabilidad y durabilidad.\r\nResistencia magnética\r\najustable: 8 niveles para\r\nadaptar la intensidad del\r\nentrenamiento.\r\nPantalla LCD multifunción:\r\nMuestra tiempo, calorías\r\nque"}
+{"cat": "492015", "prod": "49201503", "t": "Bicicletas estáticas MAQUINA FUNCIONAL Peso máximo del usuario:\r\n150 kg.\r\nColor de la estructura:\r\nNegro.\r\nSistema de poleas con\r\ncables reforzados que\r\npermite realizar ejercicios\r\nde pecho y espalda con\r\nmovimiento constante.\r\nBanco para ejercicios\r\nincorporado que permite\r"}
+{"cat": "492015", "prod": "49201503", "t": "Bicicletas estáticas BANCO DE ABDOMINALES Permite realizar\r\nentrenamientos\r\nmultifuncionales.\r\nFácil de transportar,\r\nplegable y de peso ligero.\r\nDiseñada con un marco de\r\nacero de alta calidad.\r\nAltura ajustable\r\nAsiento de cuero\r\nMango de espuma\r\nCarga máxima 190 KG."}
+{"cat": "492016", "prod": "49201609", "t": "Bandas de resistencia SET DE CAJONES DE MADERA 5 NIVELES. Altura total: 1.1 mt.\r\nLargo: 1.2 mt.\r\nAncho en la altura: 35 cm.\r\nAncho en la parte baja: 70\r\ncm\r\nPeso: 40 kg.\r\nMateriales: madera.\r\nDiseño: desarmable por\r\ncada escalón.\r\n"}
+{"cat": "521615", "prod": "52161512", "t": "Parlantes PARLANTE CON MICROFONO. Potencia de salida de 120 W para un sonido potente y envolvente.\r\nAutonomía de batería de\r\nhasta 3 h para uso\r\nprolongado.\r\nParlante activo en formato\r\ncaja,\r\nCon función karaoke que\r\npermite disfrutar de tus\r\ncanciones favoritas.\r"}
+{"cat": "561017", "prod": "56101703", "t": "Escritorios ESCRITORIO 3 CAJONES. Contiene 3 cajones\r\nCubierta reforzada de 24\r\nmm\r\nmedidas: 120 x 60 x 75 cm.\r\ncolores: Peral / cerezo"}
+{"cat": "421828", "prod": "42182803", "t": "Básculas de mesa o de cama de paciente para uso general TALLIMETRO DE PARED RETRÁCTILRango de Medición:0-\r\n220 cm\r\nDivisión: 1 mm\r\nDimensiones: 125 x 125 x\r\n173 mm\r\nPeso neto: 202 g\r\nFunciones: Montaje en la\r\npared. Equivalente a la marca auca"}
+{"cat": "421828", "prod": "42182803", "t": "Básculas de mesa o de cama de paciente para uso general BALANZA DIGITAL CAPACIDAD: 150 KК\r\nDIVISIÓN (g): 100 g\r\nALIMENTACIÓN: BATERÍA\r\nDIMENSIONES (AxAxP)\r\n310 x 37 x 310 mm\r\nPESO NETO: 2 Kg\r\nFUNCIONES:\r\nDESCONEXIÓN\r\nAUTOMÁTICA. TIP ON\r\n(FUNCIÓN DE CONEXIÓN\r\nAUTOMÁTICA AL TACTО)\r\nCONMUTACIÓN Kg/lbs/sts.\r\nBajar"}
+{"cat": "441220", "prod": "44122001", "t": "Archivadores de fichas ARCHIVADOR Formato: Oficio, lomo\r\nancho.\r\nColor: Burdeo.\r\nDiseño: Tapa dura con\r\nprotección metálica en los\r\ncantos de las tapas.\r\nTamaño: 35x28.5 cm\r\nMecanismo: Palanca.\r\nSujetador: Plástico.\r\n"}
+{"cat": "441220", "prod": "44122001", "t": "Archivadores de fichas PIZARRA 200 CM X 100 CM. Dimensiones: 100 x\r\n2.5x200 cm.\r\nMaterial: aluminio y\r\nmelamina.\r\nCon colgador incorporado"}
+{"cat": "441220", "prod": "44122001", "t": "Archivadores de fichas SET PLUMONES DE\r\nPIZARRA\r\nVARIEDAD DE\r\nCOLORES, EQUIVALENTE A LA MARCA ARTEL"}
+{"cat": "451116", "prod": "45111604", "t": "Proyectores de diapositivas PROYECTOR PORTÁTILVoltaje: 220V.\r\nConexiones de\r\nentrada:AUX*1,\r\nHDMI*1, Usb 1.\r\nConexiones de salida:\r\nHDMI.\r\nConsumo energético de\r\n36W.\r\nResolución nativa:\r\n1280px x 720px.\r\nSoporta resoluciones 4K\r\nUHD.\r\nTecnología de\r\nproyección LED.\r\nRelación de con"}
+{"cat": "451116", "prod": "45111604", "t": "Proyectores de diapositivas TELÓN PARA PRESENTACIONES 200 X 150 CM. Medida diagonal de la\r\npantalla: 100\"\r\nFormato de la pantalla:\r\n4:3.\r\nEs retráctil.\r\nTiene trípode."}
+{"cat": "531216", "prod": "53121603", "t": "Mochilas BOLSO DE EMERGENCIA Y RESCATE EQUIPADO. Color rojo con franjas\r\nreflectantes amarillas.\r\nDiseño de alta visibilidad.\r\nMaterial resistente y\r\nresistente al agua\r\nDivisión multicapa para\r\nmejor organización.\r\nIncluye 3 estuches\r\ninternos con velcro\r\nCuenta "}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi SERVICIO DE TRASLADO DE PERSONAS PARA EL TRIBUNAL DE JUICIO ORAL EN LO PENAL DE PUENTE ALTO"}
+{"cat": "432115", "prod": "43211503", "t": "Notebook, laptop o computador portátil excepto Tablet PC Se requiere adquirir totalidad de insumos señalados en las bases técnicas"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias SOPHOS Central Extended Support for Windows o similar (Sophos Endpoint for Legacy Platforms)"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias SOPHOS Intercept X Advanced for Server with XDR o similar"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias SOPHOS Intercept X Advanced with XDR – Workstations o Similar"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Pregabalina 75 mg y/o 75 mg LP COMPRIMIDOS O CAPSULAS"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Clonixinato de lisina 100 mg/2 ml ampolla"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Sales de rehidratación oral 90 mEq sodio/l"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Doxiciclina 100 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Claritromicina 500 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Ibuprofeno 100 mg/5 ml suspensión oral"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Divalproato sódico 500 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Fluticasona 125 mcg inhalador"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Ketoconazol 2% shampoo 100 ml"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Urea 10% crema 20 g"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Permetrina 1% shampoo 60 ml"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Lamotrigina 100 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Hidroxizina 20 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Cloranfenicol 0,5% colirio 10 ml"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Cloranfenicol 1% ungüento oftálmico 5 g"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Amoxicilina + ác. clavulánico 400/57 mg/5 ml suspensión"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Levodopa 200 mg + benserazida 50 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Diclofenaco 15 mg/ml gotas"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Escitalopram 10 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Nistatina 100.000 UI/ml suspensión oral"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Oseltamivir 12 mg/ml suspensión oral"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Pomada azufrada 6%"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Vigabatrina 500 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Vildagliptina 50 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Atorvastatina 80 mg comprimidos"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Levocetirizina 5 mg/ml gotas"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias Metronidazol 0,75% gel"}
+{"cat": "432226", "prod": "43222611", "t": "Unidades de servicio de datos o canales de red MEJORAMIENTO Y CAMBIO RED DE DATOS DE LA ILUSTRE MUNICIPALIDAD DE CURACO DE VELEZ"}
+{"cat": "431915", "prod": "43191510", "t": "Comunicaciones bilaterales por radio ADQUISICION, IMPLEMENTACION Y NORMALIZACION DE RADIOCOMUNICACIONES VHF"}
+{"cat": "241017", "prod": "24101722", "t": "Cadenas transportadoras SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "801019", "prod": "80101901", "t": "Otras evaluaciones (Gestión y diseño institucional) COMPRA DE SERVICIOS PARA EL PROCESO DE EVALUACION EXTERNA DE PROCESO DE ACREDITACION DE PRESTADORES DE SALUD SEGÚN MANUAL Y PAUTA DE COTEJO DE ATENCION CERRADA, HOSPITAL DE SALAMANCA"}
+{"cat": "432018", "prod": "43201803", "t": "Discos duros DISCO DURO INTERNO TOSHIBA N300 PARA NAS 10TB O SIMILAR "}
+{"cat": "271132", "prod": "27113203", "t": "Kit de herramienta para computadores MONITOR SAMSUNG ODYSSEY G5 34\" ULTRA WQHD\nCURVO 165HZ 1MS HDR10 O SIMILAR "}
+{"cat": "271132", "prod": "27113203", "t": "Kit de herramienta para computadores UPS ENERSAFE ESOL T-E DE 3KVA O SIMILAR "}
+{"cat": "432115", "prod": "43211501", "t": "Servidores TS-873A-8G-US, NAS/ISCSI IP-SAN. AMD RYZEN V1500B\nQUAD-CORE O SIMILAR "}
+{"cat": "801117", "prod": "80111707", "t": "Personal técnico Técnico de Enfermería de Nivel Superior (TENS) con experiencia en Unidad de Endoscopía, para el Hospital de La Serena, modalidad compra de servicios."}
+{"cat": "432115", "prod": "43211507", "t": "Computadores de escritorio ÍTEM N° 2.1 COMPUTADORES ALL IN ONE, SEGÚN REQUERIMIENTOS TÉCNICOS MÍNIMOS INDICADOS EN LAS BASES ADMINISTRATIVAS Y TÉCNICAS EN ARCHIVOS ADJUNTOS."}
+{"cat": "432121", "prod": "43212105", "t": "Impresoras de láser ÍTEM N° 2.2 IMPRESORAS LASER MONOCROMATICA, SEGÚN REQUERIMIENTOS TÉCNICOS MÍNIMOS INDICADOS EN LAS BASES ADMINISTRATIVAS Y TÉCNICAS EN ARCHIVOS ADJUNTOS."}
+{"cat": "432121", "prod": "43212104", "t": "Impresoras de chorro de tinta ÍTEM N° 2.3 IMPRESORAS MULTIFUNCIONAL COLOR TINTA, SEGÚN REQUERIMIENTOS TÉCNICOS MÍNIMOS INDICADOS EN LAS BASES ADMINISTRATIVAS Y TÉCNICAS EN ARCHIVOS ADJUNTOS."}
+{"cat": "432121", "prod": "43212110", "t": "Impresoras multifunción o multifuncionales ÍTEM N° 2.4 IMPRESORAS MULTIFUNCIONAL LASER MONOCROMATICA, SEGÚN REQUERIMIENTOS TÉCNICOS MÍNIMOS INDICADOS EN LAS BASES ADMINISTRATIVAS Y TÉCNICAS EN ARCHIVOS ADJUNTOS."}
+{"cat": "432121", "prod": "43212107", "t": "Trazadoras de gráficos ÍTEM N° 2.5 PLOTTER MULTIFUNCIONAL TINTA, SEGÚN REQUERIMIENTOS TÉCNICOS MÍNIMOS INDICADOS EN LAS BASES ADMINISTRATIVAS Y TÉCNICAS EN ARCHIVOS ADJUNTOS."}
+{"cat": "432117", "prod": "43211711", "t": "Escáner ÍTEM N° 2.6 ESCANER DE DOCUMENTOS, SEGÚN REQUERIMIENTOS TÉCNICOS MÍNIMOS INDICADOS EN LAS BASES ADMINISTRATIVAS Y TÉCNICAS EN ARCHIVOS ADJUNTOS."}
+{"cat": "701416", "prod": "70141605", "t": "Servicios integrados de gestión de plagas Desratización, sanitización, desinsectación y control de palomas."}
+{"cat": "561019", "prod": "56101901", "t": "Superficies modulares FABRICACIÓN, SUMINISTRO E INSTALACIÓN DE MUEBLES A MEDIDA PARA EL CENTRO AIDIA"}
+{"cat": "471216", "prod": "47121604", "t": "Aspiradores combinados para húmedos o en seco ASPIRADORA POLVO AGUA , MODELO ECO 60-2 O SIMILAR"}
+{"cat": "471216", "prod": "47121604", "t": "Aspiradores combinados para húmedos o en seco ASPIRADORA POLVO AGUA , MODELO ECO 20 O SIMILAR"}
+{"cat": "471216", "prod": "47121610", "t": "Máquina para lavar suelos HIDROLAVADORA PROFESIONAL DE AGUA FRIA IPC PW-C40 D 1310P4 M-3,1KW/130 BAR O SIMILAR"}
+{"cat": "471215", "prod": "47121501", "t": "Carros para limpieza CARRO ESTRUJADOR AMARILLO 36 LITROS"}
+{"cat": "471215", "prod": "47121501", "t": "Carros para limpieza CARRO PORTA IMPLEMENTOS"}
+{"cat": "471318", "prod": "47131802", "t": "Abrillantadores o acabados de suelos ABRILLANTADORA BAJA RPM, MODELO ECO 17 O SIMILAR"}
+{"cat": "271120", "prod": "27112014", "t": "Segadora de césped CORTADORA PASTO HUSQVARNA LC140P(2020)  O SIMILAR"}
+{"cat": "531027", "prod": "53102705", "t": "Uniformes escolares UNIFORMES BANDA ESCOLAR DALCAHUE"}
+{"cat": "421823", "prod": "42182304", "t": "Sets o kits de pruebas psicodiagnósticas BATERIA ADOS-2 (juego completo) + Software de uso ilimitado"}
+{"cat": "102000", "prod": "102101001", "t": "Licitación Pública de Consultoria Licitación Pública de Consultoria"}
+{"cat": "721023", "prod": "72102303", "t": "Construcción de sistemas de fontanería o gasfitería Conservación de la zona de servicios de la Escuela Las Américas de Pitrufquén, que contempla mejoramiento de pisos, muros, artefactos sanitarios y pintura, además de instalación de equipos de ventilación, según especificaciones técnicas adjuntas."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios SERVICIO DE ASEO, SEGÚN ESPECIFICACIONES TÉCNICAS DESCRITAS EN LITERAL U.- EN BASES DE LICITACIÓN ADJUNTAS."}
+{"cat": "102000", "prod": "102101001", "t": "Licitación Pública de Consultoria Licitación Pública de Consultoria"}
+{"cat": "251015", "prod": "25101507", "t": "Camiones ligeros o vehículos de deporte de utilidad Camioneta para el SAMU"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios SERVICIO DE ASEO Y LIMPIEZA PARA EL AEROPUERTO CHACALLUTA (segun bases técnicas y pauta de evaluación)"}
+{"cat": "251726", "prod": "25172602", "t": "Parachoques para automóviles MANTENCIÓN Y REPARACION AUTOMOTRIZ"}
+{"cat": "391210", "prod": "39121011", "t": "Fuentes de alimentación continua ADQUISICION E INSTALACION DE UPS, DE ACUERDO A ESPECIFICACIONES TECNICAS INDICADAS EN BASES ADMINISTRATIVAS, BASES TECNICAS Y ANEXOS DE LICITACION"}
+{"cat": "511117", "prod": "51111716", "t": "Rituximab 3002190074 VISMODEGIB 150 MG CAPSULA"}
+{"cat": "511117", "prod": "51111716", "t": "Rituximab 3002160131 GUSELKUMAB 100 MG/1 ML SOLUCIÓN INYECTABLE"}
+{"cat": "511117", "prod": "51111716", "t": "Rituximab 3002190079 BRENTUXIMAB 50 MG POLVO PARA SOLUCIÓN INYECATBLE"}
+{"cat": "511117", "prod": "51111716", "t": "Rituximab 3002160118 GLOFITAMAB 2,5MG / 2,5 ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN"}
+{"cat": "511117", "prod": "51111716", "t": "Rituximab 3002160119 GLOFITAMAB 10 MG / 10 ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN"}
+{"cat": "761218", "prod": "76121801", "t": "Servicios de reciclaje SERVICIO INTEGRAL DE RECICLAJE POR 12 MESES"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles SEGUN BASES ADMINISTRATIVAS Y ESPECIFICACIONES TECNICAS ADJUNTAS."}
+{"cat": "422016", "prod": "42201606", "t": "Inyectores de agentes de contraste de resonancia magnética (MRI) médica MEDIOS DE CONTRASTE PARAMAGNÉTICO EN BASE A GADOLINIO (PARA USO INTRAVASCULAR EN EXÁMENES DE RESONANCIA MAGNÉTICA)\r\nFRASCO O  VIAL EN PRESENTACIONES DE 15 ML O 7,5 ML\r\nCON CONCENTRACIONES ESTÁNDAR DE 0,5 A 1 MMOL/ML RESPECTIVAMENTE.\r\n(COD.INT.040501990003"}
+{"cat": "511016", "prod": "51101603", "t": "Metronidazol FLUPENTIXOL DECANOATO 20 MG / 1 ML\r\n(COD. INT. 040400200211)\r\n"}
+{"cat": "511617", "prod": "51161703", "t": "Budesonida BUDESONIDA / GLICOPIRRONIO / FORMOTEROL (160 MCG / 7,2 MCG / 4,8 MCG) AEROSOL INH.                           \r\n(COD. INT. 040400210170)"}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas SODIO BICARBONATO, SOLUCIÓN INYECTABLE 2/3 MOLAR. MATRAZ (COD.INT.040400220054)"}
+{"cat": "511027", "prod": "51102714", "t": "Solución de cloruro sódico para irrigación SODIO CLORURO 0.9% 250 ML TUBO PLASTICO RIGIDO (COD.INT.40400220035)"}
+{"cat": "511027", "prod": "51102714", "t": "Solución de cloruro sódico para irrigación SODIO CLORURO 0.9% 100 ML VIAFLEX O BOLSA COLAPSABLE (COD.INT.040400220020)"}
+{"cat": "511027", "prod": "51102714", "t": "Solución de cloruro sódico para irrigación SODIO CLORURO 0.9% 20 ML. AMPOLLA DE PLASTICO (COD.INT.040400220036)"}
+{"cat": "511916", "prod": "51191601", "t": "Dextrosa GLUCOSA,SOLUCIÓN INYECTABLE 10% 500ML. TUBO PLASTICO RIGIDO CON ETIQUETA AUTOADHESIVA (COD.INT.040400220016)"}
+{"cat": "511916", "prod": "51191601", "t": "Dextrosa GLUCOSA, SOLUCIÓN INYECTABLE 5% 500ML. TUBO PLÁSTICO RÍGIDO CON ETIQUETA AUTOADHESIVA (COD.INT.040400220028)"}
+{"cat": "511916", "prod": "51191602", "t": "Electrolitos de cloruro de sodio SOLUCION RINGER LACTATO ENVASE 3000 ML TUBO PLASTICO RIGIDO CON ETIQUETA AUTOADHESIVA (COD.INT.040400220040)"}
+{"cat": "511916", "prod": "51191602", "t": "Electrolitos de cloruro de sodio SODIO CLORURO 0.9% 500 ML TUBO (COD.INT.040400220033)"}
+{"cat": "511916", "prod": "51191601", "t": "Dextrosa GLUCOSA 5 % 100 ML (BOLSA COLAPSABLE EQUIVALENTE   FREEFLEX O VIAFLEX) \r\n(COD INT.  040400220030)\r\n"}
+{"cat": "511916", "prod": "51191601", "t": "Dextrosa GLUCOSA 5 % 250 ML (BOLSA COLAPSABLE EQUIVALENTE   FREEFLEX O VIAFLEX)  \r\n(COD. INT. 040400220059 )\r\n"}
+{"cat": "511916", "prod": "51191601", "t": "Dextrosa GLUCOSA 5 % 500 ML    (BOLSA COLAPSABLE EQUIVALENTE   FREEFLEX O VIAFLEX)                                                 (COD INT.   040400220031)"}
+{"cat": "901518", "prod": "90151803", "t": "Construcción o creación de stands de feria CONCESIÓN MÓDULO COMERCIAL GIMNASIO MUNICIPAL"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Contratación del servicio de reparaciones y mejoramiento de infraestructura para diversas \r\ndependencias del recinto de Maestranza, conforme a los requerimientos administrativos y técnicos \r\ndescritos en las presentes Bases de Licitación."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles SERVICIOS DE MANTENCIÓN REPARACIÓN Y MEJORAMIENTO DE LA PLANTA FÍSICA."}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia SUMINISTRO DE SERVICIOS DE SEGURIDAD PARA APS"}
+{"cat": "851116", "prod": "85111604", "t": "Servicios de prevención o control de enfermedades cardiovasculares 605050001 TOMA E INFORME DE ECOCARDIOGRAMA"}
+{"cat": "721023", "prod": "72102305", "t": "Servicios de reparación, mantenimiento o reparación de aire acondicionado PROVISIÓN, INSTALACIÓN Y\r\nCERTIFICACIÓN DE SISTEMA\r\nDE CLIMATIZACIÓN Y OBRAS\r\nELÉCTRICAS ASOCIADAS\r\nPARA CESFAM HUAMACHUCO"}
+{"cat": "781318", "prod": "78131804", "t": "Servicios de almacenaje de documentos CONTRATACIÓN DEL SERVICIO DE CUSTODIA, ALMACENAJE, ADMINISTRACIÓN Y DIGITALIZACIÓN DE ARCHIVOS."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos  Sentifit Pierce Tube, 120 KIT \r\n(x 100 unidades)\r\n"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos FOB Gold NG Wide, (KIT POR R1 X 20 ML , R2 1 X 20 ML.)\r\n"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Concentrated System Liquid , BOTELLA (1 litro)\r\n"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Concentrated Washing Solution , BOTELLA (100 ml)\r\n"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reaction Rotors , (KIT POR 10X120 PCS) "}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Sample cups 3 ML.,  (Kit por 6000 unidades) "}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos FOB Gold Screen Diluent, (KIT por  2X20 ml.)"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos FOB Gold Calbrator Set WIDE, KIT (Kit por 1X2 ML CAL, 1x5 ML DIL.)."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos FOB Gold Control Set WIDE, (KIT POR 1X CP 2ml.,1X CN 2 ml)"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles La Municipalidad de Catemu requiere contratar el mejoramiento de espacios públicos Plaza de los migrantes, punta de diamante calle Prat – Eduardo Raggio y paradero de buses Troncal Chagres – San Carlos de acuerdo a bases administrativas y especificaciones"}
+{"cat": "391016", "prod": "39101602", "t": "ampolletas médicas LÁMPARAS QUIRÚRGICAS DE TECHO"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles INSTALACIÓN Y REPOSICIÓN DE SEÑALÉTICAS VIALES Y URBANAS PERQUENCO"}
+{"cat": "102000", "prod": "102101001", "t": "Licitación Pública de Consultoria Licitación Pública de Consultoria"}
+{"cat": "811118", "prod": "81111805", "t": "Mantenimiento y soporte de sistemas propietarios SERVICIO DE APOYO A LA CONTINUIDAD OPERATIVA DE LOS PROCESOS DE ATENCIÓN Y CONCESIÓN DEL PILAR SOLIDARIO Y PGU PARA EL INSTITUTO DE PREVISIÓN SOCIAL"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles “CONSTRUCCIÓN DIVERSAS PÉRGOLAS DE REUNIÓN COMUNITARIA, PAINE”.\r\n\r\n"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles La presente licitación tiene por objeto contratar la ejecución de los trabajos de creación de circulaciones con accesibilidad universal, incorporación de zonas de juegos y de ejercicio y la provisión de mobiliario urbano e instalación de luminarias. "}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo para sucursales, Centros de Atención, Dirección Regional y Oficina móvil del IPS Región del Biobío."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles RENOVACIÓN DE ESTRUCTURAS SANITARIAS DEL LICEO MARÍA CARVAJAL FUENZALIDA PARA UN ENTORNO ESCOLAR SEGURO\r\n\r\n"}
+{"cat": "801116", "prod": "80111606", "t": "Personal médico temporal Servicio de Medicina Oftalmológica en Unidad de Trauma Ocular del Hospital del Salvador, revisar en resol 49 en adjunto especificacion tecnica y economica "}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles EXTENSIÓN DE RED DE A.P. Y ALC. PÚBLICO SECTOR SANTA FILOMENA Y LOS PINOS,COMUNA DE CALBUCO"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles consistente en la construcción de la iluminación y cierre perimetral a la cancha de fútbol existente del Club Deportivo Villa Longaví"}
+{"cat": "422034", "prod": "42203406", "t": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención Contiene 3 insumos asociados a software QFR, los cuales deben ser valorizados indivualmente en formulario 7 (cantidades), y la suma total neto de los 3 insumos, debe ser igual al monto indicado en su ofeta electronica. "}
+{"cat": "422034", "prod": "42203406", "t": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención 303-2916 AGUJA DE PUNCION ARTERIAL 18 G 7 CM X 2 ¾ PARA GUIA 0.032 A 0.038. Libre de látex."}
+{"cat": "422034", "prod": "42203406", "t": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención 303-2932 GUIA ANGIOGRAFICA DIAGNOSTICA CURVA J 0.035 X 150 CM DE LARGO, CON RECUBRIMIENTO PTFE. Libre de látex."}
+{"cat": "422034", "prod": "42203406", "t": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención 303-2933 GUIA ANGIOGRAFICA DIAGNOSTICA CURVA J 0.035 X 260 CM DE LARGO, CON RECUBRIMIENTO PTFE. Libre de látex."}
+{"cat": "422034", "prod": "42203406", "t": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención 303-2941 SET PARA ANGIOPLASTIA CON VALVULA DOBLE CLICK, INCLUIDO TORQUE, ALARGUE DE 30 CM, Y ENDEREZADOR DE GUIA. Libre de látex."}
+{"cat": "422034", "prod": "42203406", "t": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención 303-2942 INSUFLADORES PARA ANGIOPLASTIA CORONARIA, DE DESINFLADO RAPIDO, DE 0 A 30 ATMOSFERAS. Libre de látex.\r\n\r\n"}
+{"cat": "422954", "prod": "42295405", "t": "Introductores, pernos guía, alambres guía o alambres deslizantes para operaciones no endoscópicas o a corazón abierto 303-2969 GUIA ANGIOGRAFICA HIDROFILICA RECTA 0.035   X 260CM. Libre de látex."}
+{"cat": "422954", "prod": "42295405", "t": "Introductores, pernos guía, alambres guía o alambres deslizantes para operaciones no endoscópicas o a corazón abierto 303-3029 JERINGAS INYECTORA COMPATIBLE CON INYECTORA MARCA MEDRAD MARK 7 ARTERION (propiedad del Complejo Asistencial). Libre de látex."}
+{"cat": "421316", "prod": "42131612", "t": "Batas de aislamiento o cobertura para el personal sanitario 303-3136 PULSERA PARA COMPRESION RADIAL. Libre de látex."}
+{"cat": "421316", "prod": "42131612", "t": "Batas de aislamiento o cobertura para el personal sanitario 303-2936 PAQUETE DE ROPA PARA ELECTROFISIOLOGIA ESTERIL. Revisar especificaciones en punto 3 de las bases técnicas."}
+{"cat": "421316", "prod": "42131612", "t": "Batas de aislamiento o cobertura para el personal sanitario 303-2937 PAQUETES IMPLANTE MARCAPASO ESTERIL. Revisar especificaciones en punto 3 de las bases técnicas."}
+{"cat": "422954", "prod": "42295451", "t": "Kits de preparación quirúrgica 303-4058 KIT DE IMSUMOS PARA ELECTROFISIOLOGIA ESTERIL. Revisar especificaciones en punto 3 de las bases técnicas."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Construcción de Resaltos en Zona Rural Comuna de Nancagua"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Construcción Multicancha, sede inclusiva"}
+{"cat": "811121", "prod": "81112106", "t": "Proveedores de aplicaciones Licitación Pública “SERVICIO DE INTEROPERABILIDAD PARA EL FONDO NACIONAL DE SALUD”."}

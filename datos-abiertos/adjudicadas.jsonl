@@ -5184,3 +5184,27 @@
 {"codigo": "1057491-174-LP26", "fecha": "2026-12-01", "oferentes": 1, "tipo": "LP", "clases": ["422117"], "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA", "region": "Región Metropolitana de Santiago"}
 {"codigo": "1202333-86-LE26", "fecha": "2026-11-27", "oferentes": 8, "tipo": "LE", "clases": ["721017"], "organismo": "I MUNICIPALIDAD DE QUINTERO", "region": "Región de Valparaíso"}
 {"codigo": "860729-4-LE26", "fecha": "2026-12-01", "oferentes": 8, "tipo": "LE", "clases": ["931316"], "organismo": "SERVICIO DE SALUD ARAUCO", "region": "Región del Biobío"}
+{"codigo": "2702-74-L126", "fecha": "2026-12-02", "oferentes": 2, "tipo": "L1", "clases": ["841220"], "organismo": "I MUNICIPALIDAD DE TALAGANTE", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2013-13-LE26", "fecha": "2026-11-06", "oferentes": 6, "tipo": "LE", "clases": ["821016"], "organismo": "UNIVERSIDAD ARTURO PRAT", "region": "Región de Tarapacá"}
+{"codigo": "998-43-R126", "fecha": "2026-12-02", "oferentes": 10, "tipo": "LP", "clases": ["761115"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región del Biobío"}
+{"codigo": "761391-169-LE26", "fecha": "2026-12-02", "oferentes": 2, "tipo": "LE", "clases": ["831016"], "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "3179-59-LE26", "fecha": "2026-12-01", "oferentes": 5, "tipo": "LE", "clases": ["241315", "471217", "541116", "561015"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región Metropolitana de Santiago"}
+{"codigo": "889473-45-LE26", "fecha": "2026-11-24", "oferentes": 5, "tipo": "LE", "clases": ["841116"], "organismo": "UNIVERSIDAD DE O'HIGGINS", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "4996-30-LE26", "fecha": "2026-12-01", "oferentes": 2, "tipo": "LE", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE SAN PEDRO DE ATACAMA", "region": "Región de Antofagasta"}
+{"codigo": "5190-19-LP26", "fecha": "2026-12-01", "oferentes": 5, "tipo": "LP", "clases": ["931316"], "organismo": "POLICIA DE INVESTIGACIONES DE CHILE", "region": "Región Metropolitana de Santiago"}
+{"codigo": "3912-17-R126", "fecha": "2026-11-23", "oferentes": 4, "tipo": "LP", "clases": ["721317"], "organismo": "I MUNICIPALIDAD PAIHUANO", "region": "Región de Coquimbo"}
+{"codigo": "5626-10-B226", "fecha": "2026-11-16", "oferentes": 1, "tipo": "B2", "clases": ["432335"], "organismo": "UNIVERSIDAD DE VALPARAISO", "region": "Región de Valparaíso"}
+{"codigo": "3766-19-L126", "fecha": "2026-12-01", "oferentes": 4, "tipo": "L1", "clases": ["422117"], "organismo": "I MUNICIPALIDAD DE PELARCO", "region": "Región del Maule"}
+{"codigo": "2258-245-LP26", "fecha": "2026-12-02", "oferentes": 3, "tipo": "LP", "clases": ["422955"], "organismo": "SERVICIO DE SALUD ANTOFAGASTA HOSPITAL L", "region": "Región de Antofagasta"}
+{"codigo": "1232565-45-L126", "fecha": "2026-11-18", "oferentes": 5, "tipo": "L1", "clases": ["432116"], "organismo": "UNIVERSIDAD DE LA SERENA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1704-62-LR26", "fecha": "2026-12-02", "oferentes": 2, "tipo": "LR", "clases": ["411161"], "organismo": "SERVICIO DE SALUD VINA DEL MAR QUILLOTA", "region": "Región de Valparaíso"}
+{"codigo": "734-72-LE26", "fecha": "2026-12-01", "oferentes": 5, "tipo": "LE", "clases": ["801117"], "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO", "region": "Región Aysén del General Carlos Ibáñez del Campo"}
+{"codigo": "757-114-LE26", "fecha": "2026-12-02", "oferentes": 5, "tipo": "LE", "clases": ["901116"], "organismo": "SUBSECRETARIA DE SALUD PUBLICA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "359-117-LP26", "fecha": "2026-12-01", "oferentes": 1, "tipo": "LP", "clases": ["901118"], "organismo": "Instituto Nacional del Cancer", "region": "Región Metropolitana de Santiago"}
+{"codigo": "3649-30-LE26", "fecha": "2026-12-01", "oferentes": 2, "tipo": "LE", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE QUILLECO", "region": "Región del Biobío"}
+{"codigo": "1488587-44-LP26", "fecha": "2026-11-19", "oferentes": 1, "tipo": "LP", "clases": ["721315"], "organismo": "UNIVERSIDAD DE LA SERENA", "region": "Región de Coquimbo"}
+{"codigo": "1126920-44-LE26", "fecha": "2026-12-02", "oferentes": 2, "tipo": "LE", "clases": ["901215"], "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE COLCHAGUA", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "1280-54-LE26", "fecha": "2026-12-01", "oferentes": 4, "tipo": "LE", "clases": ["302222"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región Aysén del General Carlos Ibáñez del Campo"}
+{"codigo": "2974-90-LE26", "fecha": "2026-12-02", "oferentes": 7, "tipo": "LE", "clases": ["721024"], "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1488587-48-LE26", "fecha": "2026-11-24", "oferentes": 5, "tipo": "LE", "clases": ["721315"], "organismo": "UNIVERSIDAD DE LA SERENA", "region": "Región de Coquimbo"}
+{"codigo": "3416-81-L126", "fecha": "2026-12-01", "oferentes": 2, "tipo": "L1", "clases": ["601314", "721016"], "organismo": "DIVISION LOGISTICA DEL EJERCITO", "region": "Región de Valparaíso"}

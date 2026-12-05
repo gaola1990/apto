@@ -6026,3 +6026,8 @@
 {"codigo": "4829-58-LE26", "fecha": "2026-12-02", "oferentes": 3, "tipo": "LE", "clases": ["101113"], "organismo": "ILUSTRE MUNICIPALIDAD DE ALTO BIOBIO", "region": "Región del Biobío"}
 {"codigo": "619133-118-LE26", "fecha": "2026-12-02", "oferentes": 3, "tipo": "LE", "clases": ["501715"], "organismo": "SERVICIO SALUD SAN FELIPE LOS ANDES HOSP", "region": "Región de Valparaíso"}
 {"codigo": "2735-135-LP26", "fecha": "2026-12-03", "oferentes": 8, "tipo": "LP", "clases": ["941316"], "organismo": "I MUNICIPALIDAD LO BARNECHEA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1895-36-LP26", "fecha": "2026-12-03", "oferentes": 4, "tipo": "LP", "clases": ["251019"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de los Lagos"}
+{"codigo": "2950-55-LE26", "fecha": "2026-12-03", "oferentes": 3, "tipo": "LE", "clases": ["801416"], "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA", "region": "Región de Valparaíso"}
+{"codigo": "29-104-LE26", "fecha": "2026-12-02", "oferentes": 6, "tipo": "LE", "clases": ["911117"], "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2674-60-LE26", "fecha": "2026-12-03", "oferentes": 4, "tipo": "LE", "clases": ["801416", "901016"], "organismo": "ILUSTRE MUNICIPALIDAD DE MELIPILLA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1030-30-LE26", "fecha": "2026-12-02", "oferentes": 4, "tipo": "LE", "clases": ["201116"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de Magallanes y de la Antártica"}

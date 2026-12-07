@@ -6042,3 +6042,10 @@
 {"codigo": "1036-12-LP26", "fecha": "2026-12-04", "oferentes": 9, "tipo": "LP", "clases": ["211021", "211022", "241017", "251817", "271115", "302019", "731615"], "organismo": "CORP NACIONAL FORESTAL", "region": "Región del Biobío"}
 {"codigo": "1271359-148-LE26", "fecha": "2026-12-04", "oferentes": 3, "tipo": "LE", "clases": ["432115", "471317", "601041", "851221"], "organismo": "CORP MUNICIPAL DE DESARROLLO SOCIAL DE LAMPA", "region": "Región Metropolitana de Santiago"}
 {"codigo": "1057491-158-LP26", "fecha": "2026-12-03", "oferentes": 2, "tipo": "LP", "clases": ["421816"], "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "4174-35-LP26", "fecha": "2026-12-02", "oferentes": 1, "tipo": "LP", "clases": ["721317"], "organismo": "Ilustre Municipalidad de Quirihue", "region": "Región del Ñuble"}
+{"codigo": "1057547-334-LE26", "fecha": "2026-11-25", "oferentes": 7, "tipo": "LE", "clases": ["422929"], "organismo": "SERVICIO DE SALUD VALDIVIA HOSPITAL BASE", "region": "Región de Los Ríos"}
+{"codigo": "1057547-429-LE26", "fecha": "2026-11-25", "oferentes": 8, "tipo": "LE", "clases": ["422916"], "organismo": "SERVICIO DE SALUD VALDIVIA HOSPITAL BASE", "region": "Región de Los Ríos"}
+{"codigo": "1057547-404-LP26", "fecha": "2026-11-25", "oferentes": 1, "tipo": "LP", "clases": ["761215"], "organismo": "SERVICIO DE SALUD VALDIVIA HOSPITAL BASE", "region": "Región de Los Ríos"}
+{"codigo": "1057547-418-LE26", "fecha": "2026-11-25", "oferentes": 2, "tipo": "LE", "clases": ["301715", "401417", "481016", "601216"], "organismo": "SERVICIO DE SALUD VALDIVIA HOSPITAL BASE", "region": "Región de Los Ríos"}
+{"codigo": "2416-33-LE26", "fecha": "2026-12-05", "oferentes": 3, "tipo": "LE", "clases": ["931316"], "organismo": "I MUNICIPALIDAD DE CONCEPCION", "region": "Región del Biobío"}
+{"codigo": "2416-38-LP26", "fecha": "2026-12-05", "oferentes": 1, "tipo": "LP", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE CONCEPCION", "region": "Región del Biobío"}

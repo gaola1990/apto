@@ -6350,3 +6350,5 @@
 {"codigo": "1488587-47-LP26", "fecha": "2026-11-27", "oferentes": 2, "tipo": "LP", "clases": ["721315"], "organismo": "UNIVERSIDAD DE LA SERENA", "region": "Región de Coquimbo"}
 {"codigo": "1180922-27-LE26", "fecha": "2026-12-03", "oferentes": 5, "tipo": "LE", "clases": ["241315", "471215", "471217", "521415", "561015"], "organismo": "SERVICIO DE SALUD LOS RIOS", "region": "Región de Los Ríos"}
 {"codigo": "1145-73-R126", "fecha": "2026-12-04", "oferentes": 2, "tipo": "LE", "clases": ["251725"], "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL", "region": "Región Metropolitana de Santiago"}
+{"codigo": "4306-25-LE26", "fecha": "2026-11-26", "oferentes": 3, "tipo": "LE", "clases": ["721019"], "organismo": "I MUNICIPALIDAD DE ERCILLA", "region": "Región de la Araucanía"}
+{"codigo": "5586-151-LE26", "fecha": "2026-12-03", "oferentes": 3, "tipo": "LE", "clases": ["432117"], "organismo": "UNIVERSIDAD DE LA FRONTERA", "region": "Región de la Araucanía"}

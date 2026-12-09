@@ -6352,3 +6352,7 @@
 {"codigo": "1145-73-R126", "fecha": "2026-12-04", "oferentes": 2, "tipo": "LE", "clases": ["251725"], "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL", "region": "Región Metropolitana de Santiago"}
 {"codigo": "4306-25-LE26", "fecha": "2026-11-26", "oferentes": 3, "tipo": "LE", "clases": ["721019"], "organismo": "I MUNICIPALIDAD DE ERCILLA", "region": "Región de la Araucanía"}
 {"codigo": "5586-151-LE26", "fecha": "2026-12-03", "oferentes": 3, "tipo": "LE", "clases": ["432117"], "organismo": "UNIVERSIDAD DE LA FRONTERA", "region": "Región de la Araucanía"}
+{"codigo": "4809-64-LP26", "fecha": "2026-12-04", "oferentes": 1, "tipo": "LP", "clases": ["301017"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de la Araucanía"}
+{"codigo": "1079566-37-LE26", "fecha": "2026-12-08", "oferentes": 4, "tipo": "LE", "clases": ["721016", "721026"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región del Maule"}
+{"codigo": "2667-102-LR26", "fecha": "2026-12-07", "oferentes": 9, "tipo": "LR", "clases": ["721317"], "organismo": "I MUNICIPALIDAD DE VITACURA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1079566-42-LE26", "fecha": "2026-12-07", "oferentes": 3, "tipo": "LE", "clases": ["911116"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región del Maule"}

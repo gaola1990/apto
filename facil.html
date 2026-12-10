@@ -3,59 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://izxhfajflqmfhgligblu.supabase.co; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
-<title>Apto fácil: el Estado quiere comprar lo que usted vende</title>
-<meta name="description" content="Escriba lo que vende y vea qué compras del Estado le sirven. Letra grande, sin registrarse.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://izxhfajflqmfhgligblu.supabase.co https://*.trycloudflare.com http://127.0.0.1:8787; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Apto simple: Radar y Apto en pocos toques</title>
+<meta name="description" content="Radar y Apto en pocos toques y con letra grande: qué compra el Estado y dónde puedes postular.">
 <link rel="icon" type="image/svg+xml" href="icono.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
 <style>
-:root{--tinta:#14201b;--suave:#40524a;--fondo:#fbfaf7;--tarjeta:#fff;--borde:#6b7a72;--verde:#0b5c3b;--verde-claro:#e6f2ec;--ambar:#7a3e00;--ambar-claro:#fdf0dc}
+/* Identidad Apto (los mismos colores de estilos.css), con letra y botones grandes */
+:root{--fondo:#f6f8fb;--tarjeta:#fff;--tinta:#1b2430;--suave:#4a5568;--linea:#c3ccda;--marca:#1d4e9e;--marca-suave:#e6eef9;--ok:#17663f;--ok-suave:#e3f3ea;--alerta:#7a5200;--alerta-suave:#fdf1d2;--rojo:#a23224;--rojo-suave:#f9e4e1}
 *{box-sizing:border-box}
 html{font-size:125%} /* 1rem = 20 px, y crece si la persona agranda la letra en su teléfono */
-body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1rem/1.5 "Atkinson Hyperlegible Next",system-ui,sans-serif}
-main{max-width:34rem;margin:0 auto;padding:1rem 1rem 3rem}
-header{max-width:34rem;margin:0 auto;padding:.8rem 1rem 0;font-weight:700;font-size:1.1rem}
-header a{color:var(--verde);text-decoration:none;display:inline-block;min-height:2.4rem;line-height:2.4rem}
-h1{font-size:1.7rem;line-height:1.2;margin:.6rem 0 .8rem;text-wrap:balance}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1rem/1.5 "Atkinson Hyperlegible Next",system-ui,sans-serif;overflow-wrap:anywhere}
+header{background:var(--tarjeta);border-bottom:1px solid var(--linea)}
+header div,main{max-width:34rem;margin:0 auto;padding:0 .8rem}
+header div{display:flex;align-items:center;justify-content:space-between;min-height:3rem}
+main{padding-top:.5rem;padding-bottom:3rem}
+.logo{color:var(--marca);font-weight:700;font-size:1.6rem;text-decoration:none;display:inline-flex;align-items:center;min-height:2.4rem}
+.logo svg{width:.8em;height:.8em;margin-left:.04em}
+.otra{color:var(--marca);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:2.4rem}
+h1{font-size:1.7rem;line-height:1.15;letter-spacing:-.02em;margin:.8rem 0;text-wrap:balance}
 h1:focus{outline:none}
 h2{font-size:1.15rem;line-height:1.3;margin:1.4rem 0 .4rem}
 p{margin:0 0 .8rem}
 .suave{color:var(--suave)}
 label{display:block;font-weight:700;margin-bottom:.4rem}
-input{width:100%;font:inherit;font-size:1.15rem;min-height:3.4rem;padding:.5rem .8rem;border:2px solid var(--borde);border-radius:.6rem;background:#fff;color:var(--tinta)}
-button,.boton{display:flex;align-items:center;justify-content:center;width:100%;min-height:3.4rem;padding:.6rem 1rem;margin:.7rem 0 0;font:inherit;font-weight:700;text-align:center;text-decoration:none;border:2px solid var(--verde);border-radius:.6rem;background:#fff;color:var(--verde);cursor:pointer}
+select,input[type=text],input[type=email]{width:100%;font:inherit;font-size:1.15rem;min-height:3.4rem;padding:.5rem .8rem;border:2px solid #6b7890;border-radius:.8rem;background:#fff;color:var(--tinta)}
+button,.boton{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:3.4rem;padding:.6rem 1rem;margin:.7rem 0 0;font:inherit;font-weight:700;text-align:center;text-decoration:none;border:2px solid var(--marca);border-radius:1.7rem;background:#fff;color:var(--marca);cursor:pointer}
 button:active,.boton:active{transform:scale(.98)}
-.principal{background:var(--verde);color:#fff}
-.ejemplos button{justify-content:flex-start;text-align:left}
+button:disabled{opacity:.6;cursor:wait}
+.principal{background:var(--marca);color:#fff}
+.puerta{align-items:flex-start;text-align:left;border-radius:1rem;padding:1rem;margin-top:1rem;background:var(--tarjeta)}
+.puerta b{font-size:1.5rem;line-height:1.2}
+.puerta span{color:var(--tinta);font-weight:400}
+.archivo{position:relative}
+.archivo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.archivo:focus-within{outline:3px solid var(--marca);outline-offset:3px}
+.ejemplos button{border-radius:.8rem;align-items:flex-start}
 ul.compras{list-style:none;margin:0;padding:0}
 ul.compras li{margin:0 0 .9rem}
-.compra{display:block;width:100%;text-align:left;background:var(--tarjeta);border:2px solid var(--borde);color:var(--tinta);font-weight:400;padding:.9rem;margin:0}
+.compra{align-items:flex-start;text-align:left;background:var(--tarjeta);border:1px solid var(--linea);border-radius:1rem;color:var(--tinta);font-weight:400;padding:.9rem;margin:0;box-shadow:0 4px 14px rgba(29,78,158,.1)}
 .compra strong{display:block;line-height:1.3}
-.compra span{display:block;margin-top:.35rem}
-.compra .ver{color:var(--verde);font-weight:700;text-decoration:underline}
-.plazo{display:inline-block;font-weight:700;background:var(--verde-claro);color:var(--verde);border-radius:.4rem;padding:.1rem .5rem}
-.plazo.pronto{background:var(--ambar-claro);color:var(--ambar)}
+.compra>span{display:block;margin-top:.35rem}
+.compra .ver{color:var(--marca);font-weight:700;text-decoration:underline}
+.plazo{display:inline-block;font-weight:700;background:var(--ok-suave);color:var(--ok);border-radius:.5rem;padding:.1rem .5rem}
+.plazo.pronto{background:var(--alerta-suave);color:var(--alerta)}
+.prod{background:var(--tarjeta);border:1px solid var(--linea);border-radius:1rem;padding:.8rem;margin-bottom:.7rem}
 dl{margin:0}
 dt{color:var(--suave);margin-top:1rem}
 dd{margin:0;font-weight:700}
-.nota{border-left:4px solid var(--verde);background:var(--verde-claro);padding:.8rem;margin-top:1.2rem}
-.error{color:#8a1010;font-weight:700;margin:.5rem 0 0}
-:focus-visible{outline:3px solid #1b54c4;outline-offset:3px}
+.nota{border-left:4px solid var(--marca);background:var(--marca-suave);color:var(--tinta);padding:.8rem;margin-top:1.2rem}
+.nota.bien{border-color:var(--ok);background:var(--ok-suave)}
+.nota.ojo{border-color:var(--alerta);background:var(--alerta-suave)}
+.nota.mal{border-color:var(--rojo);background:var(--rojo-suave)}
+.error{color:var(--rojo);font-weight:700;margin:.5rem 0 0}
+:focus-visible{outline:3px solid var(--marca);outline-offset:3px}
 [hidden]{display:none}
 </style>
 </head>
 <body>
-<header><a href="index.html">Apto</a></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="oRadar" viewBox="0 0 64 64"><path d="M27.5 6.4 A26 26 0 1 0 57.7 35.6" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="32" cy="32" r="9.5" fill="#1E7F52"/><path d="M48.3 29.7 A16.5 16.5 0 0 0 34.3 15.7" fill="none" stroke="#1E7F52" stroke-width="5.5"/><path d="M57.7 28.4 A26 26 0 0 0 35.6 6.3" fill="none" stroke="#1E7F52" stroke-width="7"/></symbol></svg>
+<header><div><a class="logo" href="facil.html" aria-label="Apto, volver al comienzo">Apt<svg viewBox="0 0 64 64" aria-hidden="true"><use href="#oRadar"/></svg></a><a class="otra" href="index.html">Página completa</a></div></header>
 <main id="pantalla">
-<h1>¿Qué vende usted?</h1>
+<h1>Apto</h1>
 <p>Cargando…</p>
 </main>
-<noscript><p style="padding:1rem">Para usar esta página active JavaScript, o escríbanos por <a href="https://wa.me/56982944893">WhatsApp</a>.</p></noscript>
+<noscript><p style="padding:1rem">Para usar esta página activa JavaScript, o escríbenos por <a href="https://wa.me/56982944893">WhatsApp</a>.</p></noscript>
 <script src="datos.js"></script>
 <script src="buscar.js?v=202611231025"></script>
-<script src="facil.js"></script>
+<script src="facil.js?v=3"></script>
 <script src="visitas.js"></script>
 </body>
 </html>

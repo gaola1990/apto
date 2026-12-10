@@ -52014,3 +52014,671 @@
 {"cat": "511115", "prod": "51111509", "t": "Ifosfamida IFOSFAMIDA 1G PVO O P.LIOF P.SOL.INY FAM; 100000808"}
 {"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles MEJORAMIENTO AREAS VERDES 1 Y 2 CALLE LIENTUR Y PLAZOLETA 1 CALLE MILLA, POBLACION RAYEN ANTU CURANILAHUE"}
 {"cat": "101000", "prod": "101101001", "t": "Licitación Pública de Obra Licitación Pública de Obra"}
+{"cat": "811416", "prod": "81141604", "t": "Servicios de transporte LÍNEA N° 1:\r\nTraslado de profesionales del Programa Red Local de Apoyos y Cuidados, entre dependencias municipales y sectores urbanos/rurales; 08:30–18:00, lunes a viernes, según programación. \r\nPeríodo: Nov. 2026 a sep. 2027."}
+{"cat": "811416", "prod": "81141604", "t": "Servicios de transporte LÍNEA N° 2: Traslado de usuarios del Programa Vínculos Acompañamiento, convocatoria 2025-B, Versión 20, a sesiones grupales y retorno; una jornada por mes, lunes a jueves, horario aproximado 14:00–17:30. Período: Nov. 2026 a mar. 2027."}
+{"cat": "801615", "prod": "80161507", "t": "Servicios Audio Visuales EQUIPAMIENTO TÉCNICO PARA ACTIVIDAD DENOMINADA FIESTA DEL MELÓN Y LA CHACRA 2026, QUINTA DE TILCOCO"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos Materiales didácticos según línea 1: Tramo de 0-1 años."}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos Materiales didácticos según línea 2: Tramo de 1-2 años."}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos Materiales didácticos según línea 3: Tramo de 3 años."}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos Materiales didácticos según línea 4: Tramo de 4 años."}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos Materiales didácticos según línea 5: Tramo de 5-7 años."}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos Materiales didácticos según línea 6: Tramo de 8-10 años."}
+{"cat": "461819", "prod": "46181901", "t": "Protectores de oídos Protectores auditivos infantiles de reducción de ruido."}
+{"cat": "422951", "prod": "42295104", "t": "Equipo electro quirúrgico o electro cauterio o accesorios o productos relacionados Electrobisturi con carro, según especificaciones tecnicas."}
+{"cat": "721023", "prod": "72102303", "t": "Construcción de sistemas de fontanería o gasfitería REPARACION JUEGO DE AGUA PISCINA MUNICIPAL, CONFORME A BASES, ESPECIFICACIONES TÉCNICAS Y PROYECTO ADJUNTO"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles MEJORAMIENTO CONTORNO PISCINA MUNICIPAL, CONFORME A BASES, ESPECIFICACIONES Y PROYECTO ADJUNTO."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte SEGUN BASES"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Puntas de 5000 µL, sueltas, no estériles, compatibles con micropipeta Brand Transferpette, caja de 200 unidades. Referencias: BrandTech 702595, Cole-Parmer EW2455334, o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Columna de extracción IAC para Aflatoxinas totales, capacidad de carga ≥ 100 ng, resistente a soluciones con hasta 10 % de detergente, tipo jeringa de 3 mL, polipropileno, caja de 25 o 50 unidades, vencimiento superior a 12 meses desde la entrega. Referen"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Columna de extracción IAC para Deoxinivalenol (DON), capacidad de carga ≥ 100 ng, tipo jeringa de 3 mL, polipropileno, caja de 25 unidades, vencimiento superior a 12 meses desde la entrega. Referencias: Vicam G1065, Romer 10001974, o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Columna de extracción IAC para Fumonisinas, tipo jeringa de 3 mL, polipropileno, caja de 25 unidades, vencimiento superior a 12 meses desde la entrega. Referencias: Romer 10001971, R-Biopharm RD31, Goldstandard EFFU3145, Meizheng HCM0825B, o equivalente.\r"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Tubo de centrífuga de 50 mL, polipropileno, sin faldón, fondo cónico, tapa rosca sin fuga, graduado, ultralimpio o apto para biología molecular, bolsas de 25 a 50 unidades, sin plataformas de PS. Referencias: Falcon 352070, VWRI89004-364, o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución tampón fosfato salino concentrado PBS 10X, calidad para biología molecular, frasco de 4 L. Referencia: Millipore 6505-4L, o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Vial 1ml, vidrio claro, ultra limpios, certificado para uso en LC-MS, aptos para uso en autosampler Waters, para recuperación total, con tapa y septa PTFE/silicona preperforada, compatible autosampler LC/HPLC o UPLC/MS Waters, caja 100 unidades.  Referenc"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Acetonitrilo grado cromatográfico, apto para UPLC/MS y gradiente, pureza ≥ 99,9 %, filtrado a 0,2 µm, frasco de 4 L. Referencias: Supelco 1000304000, J.T.Baker 901203, o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Metanol grado cromatográfico, apto para HPLC, pureza ≥ 99,9 %, apto para gradiente, alta transmitancia UV, filtrado a 0,2 µm, frasco de 4 L. Referencias: Supelco 1060074000, Fisher A4524, J.T.Baker 909303, o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Frasco de polietileno de alta densidad PEAD/HDPE, capacidad 1,5 L, dimensiones aproximadas 104 × 204 mm, boca ancha de 91 mm, tapa rosca y contratapa. Referencia: Haddad 1T2160BLNA, o equivalente"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Pirrolidenditiocarbamato de amonio (APDC) pureza ≥ 98%, #CAS 5108-96-3, en polvo, calidad p. a. en presentación de 25 g. Referencias: Sigma Aldrich 09935 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Isobutilmetilcetona (MIBK), grado ACS, CAS N.º 108-10-1, pureza mínima 99 %. Solvente para análisis por extracción y preparación de muestras analíticas, calidad p.a, presentación en frascos de 1L. Referencias: Merck 10614611000 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Cloruro de Sodio, NaCl, pureza >99,5%, CAS 7647-14-5, para análisis, cumple especificaciones ACS, ISO, frasco 500 g. Referencias: Supelco 106404500 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Cloruro de potasio (KCl), N°CAS 7447-40-7, grado p.a, ACS, puriss., frasco 500 g Referencias: Supelco 1049360500 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Hidróxido de Sodio, reactivo grado p.a., especificación ACS, frasco 1 Kg. #CAS 1310-73-2. Referencia: Supelco 1064981000 o equivalente"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Ácido nítrico (HNO₃) de pureza superior al 65 %, calidad suprapura, apto para análisis de trazas, presentación en frasco de 1 L. Referencia: Supelco 1004411000 o equivalente técnicamente compatible."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Bureta compacta de 10 ml, división de 0,02 ml límite de error 0,02 ml, clase AS (vaciado rápido), Boro 3.3, DE-M, con llave PTFE, tira Schellbach azul, fácil de desmontar y limpiar, calibrada según DIN EN ISO 385, calibrado en «Ex». Referencias: Brand 139"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Bureta compacta de 25 ml, división de 0,05 ml límite de error 0,03 ml, clase AS (vaciado rápido), Boro 3.3, DE-M, con llave PTFE, tira Schellbach azul, fácil de desmontar y limpiar, calibrada según DIN EN ISO 385, calibrado en «Ex». Referencias: Brand 139"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Matraz Erlenmeyer cuello esmerilado con tapón de vidrio 29/32, capacidad de 250 ml para índice de yodo. Referencias: Duran Schott – DWK W3020 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Matraz Erlenmeyer cuello esmerilado con tapón de vidrio 29/32, capacidad de 500 ml para índice de yodo. Referencia: Glassco W2177 o equivalente"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Formiato de sodio, #CAS 141-53-7, grado p.a. o ACS, frasco 500g. Referencia: Supelco 1064430500 equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Yodato de potasio #CAS 7758-05-6, grado p.a. o ACS, frasco 100 g. Referencia: Merck 1050510100 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Yoduro de potasio (KI), N.º CAS 7681-11-0, grado analítico (p.a.) o equivalente, frasco 250 g. Referencias: Merck 1050430250 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Material de referencia para conductividad, Solución KCl 0.01 N, 1.41 mS/cm nominal, con certificación de trazabilidad y estimación de incertidumbre, presentación en sachet de 30 x 30 mL  Referencia: Supelco 1015530001 o equivalente"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Estándar de conductividad 1413 uS/cm a 25 °C, solución KCl 0.01 mol/l, con certificado de trazabilidad metrológica e incertidumbre, vigencia mayor a 12 meses desde su recepción, Frasco 1 L.  Referencias: HI 7031/1L o equivalente"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Material de referencia certificado CRM NIST 1643f trace elements in water, frasco 250 mL. Referencias: Merck NIST1643F o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución tampón estándar pH 4.00 a 20°C, con certificado de trazabilidad metrológica e incertidumbre estimada, frasco 4000 mL, vigencia mayor a 12 meses desde su recepción, composición ácido cítrico/ hidróxido de sodio/ ácido clorhídrico. Referencias: Sup"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución tampón estándar pH 7.00 a 20 °C, con certificado de trazabilidad metrológica e incertidumbre estimada, frasco 4000ml, vigencia mayor a 12 meses desde su recepción, composición di-sodio hidrogenofosfato/ potasio dihidrogenofosfato. Referencia: Sup"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución tampón estándar pH 5.00 a 20 °C, con certificado de trazabilidad metrológica e incertidumbre estimada, frasco 1000ml, vigencia mayor a 12 meses desde su recepción, composición ácido cítrico/ sodio hidróxido. Referencias: Supelco 1094361000 o equi"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución Patrón de cloruros, material de referencia certificado, trazable SRM NIST, NaCL en agua, 1000 mg/L, frasco de 500 mL. Referencias: Supelco 1046180500, Hach 18349, Hanna HI 4007-03"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución Patrón de sulfato material de referencia certificado, trazable SRM Nist, Na2SO4 en agua, 1000 mg/L, frasco 500 mL. Referencias: Supelco 1046940500 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución estándar de fluoruro, concentración 1000 mg/L, calidad TRACECERT®, material de referencia certificado para cromatografía de iones, presentación en frasco de 100 mL. Referencias: Supelco 77365 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución estándar de calibración de color de 100 unidades Pt-Co, frasco 500 mL. Referencias: Supelco CLR100 o equivalente"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Tiosulfato de sodio en solución acuosa, concentración nominal c(Na₂S₂O₃·5H₂O) = 0,1 mol/L (0,1 N), grado analítico o equivalente, frasco 4 L. Referencias: Supelco 1091474000 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución estándar certificada de Fumonisina B1, concentración 100 µg/mL, presentación en frasco de 2 mL, con certificado de análisis y trazabilidad correspondiente. Referencias: Trilogy TSL-204-2 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Solución estándar certificada de Fumonisina B2, concentración 100 µg/mL, presentación en frasco de 2 mL, con certificado de análisis y trazabilidad correspondiente. Referencias: Trilogy TSL-205-2 o equivalente."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Cepa de referencia de Salmonella Typhimurium, con certificado de análisis impreso y pasaje máximo de 1 a 3 subcultivos. Referencias: ATCC® 14028™ o equivalente"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Cepa de referencia de Klebsiella pneumoniae, con certificado de análisis impreso y pasaje máximo de 1 a 3 subcultivos. Referencias: ATCC® 13883™ o equivalente"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Cepa de referencia de Clostridium perfringes, con certificado de análisis impreso y pasaje máximo de 1 a 3 subcultivos. Referencias: ATCC® 13124™ o equivalente"}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Cepa de referencia de Listeria innocua, con certificado de análisis impreso y pasaje máximo de 1 a 3 subcultivos. Referencias: ATCC® 33090™ o equivalente"}
+{"cat": "701516", "prod": "70151602", "t": "Producción de aceites esenciales Lo que se requiere es aceite de ácido grasos esenciales\nhiperoxigenados con vitamina e, similar a \"corpitol 20ml\""}
+{"cat": "423123", "prod": "42312304", "t": "Productos médicos autolíticos de desbridamiento  Hidrogel para el lavado, descontaminación e\nhidratación de heridas compuesta de agua purificada, 0,1 %\nUndecilenamidopropil betana, 0,1 % Polihexanida, glicerol, agua\npurificada y hidroxietilcelulosa en envase de 350 ml."}
+{"cat": "422918", "prod": "42291802", "t": "Abrazaderas, pinzas o fórceps quirúrgicos, o accesorios Lo que se requiere es cureta dérmica 3 mm, desechable con mango\nergonómico con hoja de acero inoxidable"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 1\tValdivia-Concepción o Concepción-Valdivia (Ambulancia básica)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 2\tValdivia-Concepción o Concepción-Valdivia (Ambulancia Avanzada)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 3\tValdivia-Concepción o Concepción-Valdivia (Ambulancia Avanzada con incubadora)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 4\tValdivia-Temuco o Temuco-Valdivia (Ambulancia básica)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 5\tValdivia-Temuco o Temuco-Valdivia (Ambulancia Avanzada)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 6\tValdivia-Temuco o Temuco-Valdivia (Ambulancia Avanzada con incubadora)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 7\tValdivia-Osorno o Osorno-Valdivia (Ambulancia básica)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 8\tValdivia-Osorno o Osorno-Valdivia (Ambulancia Avanzada)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 9\tValdivia-Osorno o Osorno-Valdivia (Ambulancia Avanzada con incubadora)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 10\tValdivia-Santiago o Santiago-Valdivia (Ambulancia básica)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 11\tValdivia-Santiago o Santiago-Valdivia (Ambulancia Avanzada)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 12\tValdivia-Santiago o Santiago-Valdivia (Ambulancia Avanzada con incubadora)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 13\tValdivia-Puerto Montt o Puerto Montt-Valdivia (Ambulancia básica)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 14\tValdivia-Puerto Montt o Puerto Montt-Valdivia (Ambulancia Avanzada)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 15\tValdivia-Puerto Montt o Puerto Montt-Valdivia (Ambulancia Avanzada con incubadora)"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 16\tTransporte terrestre en ambulancia básica dentro del radio urbano"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 17\tTransporte terrestre en ambulancia intermedia dentro del radio urbano"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 18\tTransporte terrestre en ambulancia avanzada dentro del radio urbano"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 19\tTransporte terrestre en ambulancia intermedia con incubadora dentro del radio urbano"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia 20\tTransporte terrestre en ambulancia avanzada con incubadora dentro del radio urbano"}
+{"cat": "801116", "prod": "80111614", "t": "Servicios temporales de ingeniería SE SOLICITA LA CONTRATACIÓN DEL SERVICIO DE ELABORACIÓN DE PROYECTO DE GAS, PARA EL JARDÍN \nINFANTIL LA TORTUGUITA. \nDirección de despacho: OFICINA REGIONAL, CLARO SOLAR 1148, TEMUCO, REGIÓN DE LA ARAUCANÍA. "}
+{"cat": "311620", "prod": "31162003", "t": "Clavos de acabado ADQUISICION DE MATERIALES Y HERRAMIENTAS PARA  LA CONSTRUCCION DE SS.HH. COMPLEMENTARIOS ESTADIO CHOVELLEN, COMUNA DE PELLUHUE, SEGUN BASES."}
+{"cat": "521415", "prod": "52141504", "t": "Cocinas domésticas Adquisición de herramientas y maquinaria de cocina // Total $2.770.000"}
+{"cat": "531316", "prod": "53131617", "t": "Utensilios de manicura Adquisición de herramientas y accesorios de manicure y pedicure // Total $500.000"}
+{"cat": "601410", "prod": "60141012", "t": "Juguetes inflables Adquisición de juegos inflables // Total $480.000"}
+{"cat": "231216", "prod": "23121614", "t": "Máquinas de coser Adquisición de maquinaria de costura // Total $700.000"}
+{"cat": "432121", "prod": "43212107", "t": "Trazadoras de gráficos Adquisición de maquinaria para papelería // $550.000"}
+{"cat": "432315", "prod": "43231511", "t": "Software de sistema experto Servicio de arriendo de Gabinete Psicotécnico para departamento de tránsito"}
+{"cat": "241016", "prod": "24101601", "t": "Ascensores SERVICIO ESPECIALIZADO DE MODERNIZACIÓN DEL ASCENSOR, UBICADO EN SEDE DE AV. SANTA MARÍA N°0104, COMUNA DE PROVIDENCIA, REGION METROPOLITANA"}
+{"cat": "781801", "prod": "78180103", "t": "Servicios de cambio de fluidos de aceite o de la transmisión OFERTA GLOBAL PARA MANTENCIONES:VEHÍCULO 1: MAZDA CX-9 – PPU SJLL-89//VEHÍCULO 2: PEUGEOT TRAVELLER (VAN) – PPU KRJX-81//VEHÍCULO 3: NISSAN NP300 – PPU KSPY-97"}
+{"cat": "492215", "prod": "49221506", "t": "Colchonetas 15 colchonetas de lona oxord 100*50*5 cm azul /\r\n05 pelotas terapeuticas: carita similie anti estres 6 cm/\r\n10 mancuernas hex vinilo neopreno 1 kl surtido/\r\n12 kit de yoga (ver especificaciones en bases administrativas)"}
+{"cat": "251019", "prod": "25101901", "t": "Tractores agrícolas ADQUISICIÓN DEL VEHÍCULO TRACTOR AGRÍCOLA PARA OPERACIONES DE LA MUNICIPALIDAD DE FRUTILLAR"}
+{"cat": "801117", "prod": "80111701", "t": "Servicios de contratación de personal LA ILUSTRE MUNICIPALIDADDE LA UNION LLAMA A PROCESO DE LICITACION PUBLICA LOS SERVICIOSDE APERTURA, ATENCIÓN, ASEO, SANITIZACIÓN Y MANTENCIÓN DE BAÑOS PÚBLICOS – TEMPORADA ESTIVAL 2026-2027"}
+{"cat": "261121", "prod": "26112105", "t": "Sistemas de frenado eléctrico Servicio de reparación Grúa CM-04002, Marca DRESSER, Modelo 610-T-395-T, Chasis 44467477, Año 1990. Ver detalle en Bases técnicas, hoja 19. Grupo 1"}
+{"cat": "261016", "prod": "26101615", "t": "Alternadores Servicio de reparación para Camioneta CI-12082, Marca Toyota, Modelo Hilux, Chasis MR0FR22G4F0782917, Año 2014. Ver detalle en Bases técnicas, hojas 19. Grupo 2"}
+{"cat": "311716", "prod": "31171605", "t": "Bujes de eje Servicio reparación Mini bus CI-19007, Marca Hyundai, Modelo County, Chasis KMJHG17HPK077949, Año 2020. Ver detalle en Bases técnicas, hojas 19. Grupo 3"}
+{"cat": "261118", "prod": "26111805", "t": "Tensores de correa Servicio reparación Excavadora CI-82036, Marca Komatsu, Modelo PC200, Chasis 2558490, Año 2005, Ver detalle en Bases técnicas, hojas 19 al 20. Grupo 4\r\n"}
+{"cat": "781801", "prod": "78180102", "t": "Reparación de Transmisión Servicio reparación Motoniveladora CI-62015, Marca Komatsu, Modelo GD675, Chasis 11113, Año 2006. Ver detalle en Bases técnicas, hoja 20. Grupo 5\r\n"}
+{"cat": "251717", "prod": "25171702", "t": "Sistemas de frenado para automóviles Servicio reparación Camioneta CI-12095, Marca Toyota, Modelo Hilux, Chasis MR0FB8CD4J0326842, Año 2018. Ver detalle en Bases técnicas, hoja 20. Grupo 6\r\n"}
+{"cat": "781801", "prod": "78180104", "t": "Reparación de tren delantero o trasero Servicio reparación Ambulancia CI-16014, Marca Toyota, Modelo Hilux, Chasis MR0KA8CD9G1490785, Año 2016. Ver detalle en Bases técnicas, hoja 20. Grupo 7\r\n"}
+{"cat": "251717", "prod": "25171702", "t": "Sistemas de frenado para automóviles Servicio reparación Camión Tolva CI-21155, Marca Man, Modelo TGS 33.360, Chasis WMA26SZZXEM637257, Año 2014. Ver detalle en Bases técnicas, hoja 20. Grupo 8\r\n"}
+{"cat": "781801", "prod": "78180102", "t": "Reparación de Transmisión Servicio reparación Camión Tolva CI-21155, Marca Man, Modelo TGS 33.360, Chasis WMA26SZZXEM637257, Año 2014. Ver detalle en Bases técnicas, hojas 20 al 21. Grupo 9\r\n"}
+{"cat": "261017", "prod": "26101743", "t": "Válvulas de motor Servicio reparación Camión Tolva CI-21155, Marca Man, Modelo TGS 33.360, Chasis WMA26SZZXEM637257, Año 2014. Ver detalle en Bases técnicas, hoja 21. Grupo 10\r\n"}
+{"cat": "261121", "prod": "26112105", "t": "Sistemas de frenado eléctrico Servicio reparación camión tolva CI-21166, Marca Man, Modelo TGS 33.400, Chasis WMA26SZZ9JM768805, Año 2018. Ver detalle en Bases técnicas, hoja 21. Grupo 11\r\n"}
+{"cat": "261017", "prod": "26101743", "t": "Válvulas de motor Servicio reparación Camión Tolva CI-21166, Marca Man, Modelo TGS 33.400, Chasis WMA26SZZ9JM768805, Año 2018. Ver detalle en Bases técnicas, hojas 21 y 22. Grupo 12\r\n"}
+{"cat": "781801", "prod": "78180101", "t": "Reparación y pintura carrocerías Servicio reparación Camión Tolva CI-21179, Marca Mercedes Benz, Modelo AROCS 3342, Chasis W1T964216N0513319, Año 2022. Ver detalle en Bases técnicas, hoja 22. Grupo 13\r\n"}
+{"cat": "271216", "prod": "27121602", "t": "Cilindros hidráulicos Servicio reparación Perforadora CI-04031, Marca Sandvik, Modelo RANGER DX500 Chasis 59367, Año 2017. Ver detalle en Bases técnicas, hoja 22. Grupo 14\r\n"}
+{"cat": "261121", "prod": "26112105", "t": "Sistemas de frenado eléctrico Servicio reparación Rodillo CI-91027, Marca JCB, Modelo VM132,\r\nChasis PUNVM132P02151073, Año 2017. Ver detalle en Bases técnicas, hoja 22. Grupo 15\r\n"}
+{"cat": "271216", "prod": "27121601", "t": "Pistones de cilindro Servicio reparación Bulldozer CI-56016, Marca John Deere, Modelo 850J, Chasis 1T0850JXTCD231005, Año 2015. Ver detalle en Bases técnicas, hojas 22 y 23. Grupo 16\r\n"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles Neumático 245/70 R17 para Camioneta CI-12096"}
+{"cat": "251725", "prod": "25172503", "t": "Neumáticos para camiones pesados Neumático 20,5 x 25 PR para Cargador Frontal CI-71029\r\n"}
+{"cat": "251725", "prod": "25172503", "t": "Neumáticos para camiones pesados Neumático Mixto 215/75 R17,5 para Camión CI-25010"}
+{"cat": "251725", "prod": "25172503", "t": "Neumáticos para camiones pesados Neumático Traccional 1200 R24 con cámara y cubre cámara para Camión CI-21180"}
+{"cat": "251725", "prod": "25172503", "t": "Neumáticos para camiones pesados Neumático Direccional 1200 R24 con cámara y cubre cámara para Camión Tolva CI-21180 y Camión Tolva CI-21178"}
+{"cat": "111117", "prod": "11111701", "t": "Arena silícea ADQUISICION DE ARENA SILICE PARA MANTENCION Y MEJORAMIENTO CANCHAS DE PASTO SINTETICO DE LA COMUNA DE PELLUHUE, SEGUN TERMINOS DE REFERENCIA ADJUNTOS."}
+{"cat": "151215", "prod": "15121527", "t": "Aceite de turbina LÍNEA N° 1 ACEITE LUBRICANTE DE MANTENIMIENTO PARA INSTRUMENTOS ROTATORIOS, TURBINAS, CABEZAS Y MOTORES DE AIRE. BIODEGRADABLE, CON AGENTE PROPULSOR , SPRAY CON PUNTA DOSIFICADORA, PRESENTACIÓN LATA 500ML. VENCIMIENTO POSTERIOR A 18 MESES."}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 2 GEL DE ÁCIDO FOSFÓRICO 37% GRABADOR DENTAL. ÁCIDO FOSFÓRICO PARA USO POR PROFESIONALES ODONTOLÓGICOS. ESPECIFICACIONES COLOREADO AZUL O VERDE.\r\nGEL HOMOGÉNEO. VISCOSIDAD CON UN ÍNDICE DE PENETRABILIDAD 300-430. ALTA HIDROSOLUBILIDAD.\r\nENVASE JE"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 3 AGENTE ENLACE UNIVERSAL ADHESIVO FOTOCURADO, MULTIDOSIS, PARA GRABADO TOTAL, AUTOGRABADO Y GRABADO SELECTIVO.  TÉCNICA ADHESIVA DE APLICACIÓN PARA LAS RESTAURACIONES DIRECTAS E INDIRECTAS, SE UNE AL ESMALTE, A LA DENTINA, A LOS COMPOSITES, AL C"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 4 AGUJAS CARPULE PUNTA LANCETA ULTRA AFILADA PARA ADMINISTRAR ANESTÉSICO DENTAL. ESTÉRILES, MONOUSO, DESECHABLE. CON PRECINTO UNITARIO.  30G CORTA X 22MM. CAJA DE 100 UNIDADES. VENCIMIENTO POSTERIOR A 18 MESES"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 5 AGUJAS CARPULE PUNTA LANCETA ULTRA AFILADA PARA ADMINISTRAR ANESTÉSICO DENTAL. ESTÉRILES, MONOUSO, DESECHABLE. CON PRECINTO UNITARIO.  27G LARGA X 41MM. CAJA 100 UNIDADES, VENCIMIENTO POSTERIOR A LOS 18 MESES."}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 6 ANESTESIA DENTAL 2% TUBO DE VIDRIO LIDOCAÍNA HCL AL 2% Y EPINEFRINA 1:100.000 INYECTABLE, TUBO DE VIDRIO CON SELLO DE SEGURIDAD BLISTEC 10 AMP ESTERIL CAJA POR 50 AMP. VENCIMIENTO POSTERIOR A 18 MESES."}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 7 ANESTESIA DENTAL 3% TUBOS DE VIDRIO DE CLORHIDRATO DE MEPIVACAÍNA 34MGR, CLORURO DE SODIO 4,76; EXCIPIENTES 1,7 MGRS., TUBO DE VIDRIO CON SELLO DE SEGURIDAD BLISTEC 10 AMP ESTÉRIL CAJA POR 50 AMP. VENCIMIENTO POSTERIOR A 18 MESES."}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 8 COMPOSIT FLOW A3, RESINAS COMPUESTAS DE BAJA VISCOSIDAD, FOTOPOLIMERIZADA POR LUZ VISIBLE, Y RADIOPACA. EL TAMAÑO Y RANGO DE PARTÍCULA ES DE 0.01 A 6.0 MICRONES. EL TAMAÑO PROMEDIO DE LA PARTÍCULA DE RELLENO ES DE APROXIMADAMENTE 1.5 MICRONES. "}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 9 COMPOSIT FLOW A2 RESINAS COMPUESTAS DE BAJA VISCOSIDAD, FOTOPOLIMERIZADA POR LUZ VISIBLE, Y RADIOPACA.EL TAMAÑO Y RANGO DE PARTÍCULA ES DE 0.01 A 6.0 MICRONES. EL TAMAÑO PROMEDIO DE LA PARTÍCULA DE RELLENO ES DE APROXIMADAMENTE 1.5 MICRONES.  J"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 10 COMPOSITE UNIVERSAL COLOR A1, RESINA FOTOPOLIMERIZACIÓN DISEÑADA PARA SER UTILIZADA EN RESTAURACIONES ANTERIORES Y POSTERIORES,  100% DEL TAMAÑO DEL RELLENO ES NANOMÉTRICO, OPACIDAD PARA ESMALTE, JERINGA 4 GRAMOS O MÁS. EQUIVALENTE A FILTEK Z3"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 11 COMPOSITE UNIVERSAL COLOR A2   RESINA FOTOPOLIMERIZACIÓN DISEÑADA PARA SER UTILIZADA EN RESTAURACIONES ANTERIORES Y POSTERIORES, 100% DEL TAMAÑO DEL RELLENO ES NANOMÉTRICO, OPACIDAD PARA ESMALTE, JERINGA 4 GRAMOS O MÁS. EQUIVALENTE A FILTEK Z3"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 12 COMPOSITE UNIVERSAL COLOR A3 RESINA FOTOPOLIMERIZACIÓN DISEÑADA PARA SER UTILIZADA EN RESTAURACIONES ANTERIORES Y POSTERIORES,  100% DEL TAMAÑO DEL RELLENO ES NANOMÉTRICO, OPACIDAD PARA ESMALTE, JERINGA 4 GRAMOS O MÁS. EQUIVALENTE A FILTEK Z35"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 13 TÓRULAS ALGODÓN TRENZADAS X MIL UD"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 14 VASOS PLÁSTICOS DESECHABLES PEQUEÑOS BLANCOS 120CC O MÁS"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales LÍNEA N° 15 BABERO DENTAL DE PAPEL, SERVILLETAS DE BRACKET (DOS CAPAS DE PAPEL Y UNA DE POLIETILENO. COLOR VARIADO) 500 UNID/CAJA"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos linea 1: juguetes para celebrar navidad, detalle en archivo adjunto."}
+{"cat": "491016", "prod": "49101609", "t": "Ornamentos y decoraciones linea 2: insumos para celebrar navidad, mas detalle en archivo adjunto"}
+{"cat": "432121", "prod": "43212103", "t": "Impresoras por sublimación de tinta linea 3: insumos de sublimacion, mas detalle en archivo adjunto."}
+{"cat": "312615", "prod": "31261501", "t": "Cubiertas y cajas de plástico linea 4: insumos varios para actividades educativas, mas detalle en archivo adjunto"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos linea 5: vestuario, mas detalle en archivo adjunto"}
+{"cat": "502017", "prod": "50201713", "t": "Bolsitas de te linea 5: insumos coffe reuniones/educacion/activodades comunitarias/celebracion de navidad, mas detalle en archivo adjunto."}
+{"cat": "391213", "prod": "39121311", "t": "Accesorios eléctricos linea 7: insumos electricos/accesorios, mas detalle en archivo adjunto."}
+{"cat": "421436", "prod": "42143608", "t": "Dispositivos de estabilización o prevención de caídas para pacientes o accesorios Set de sistemas de contención de pacientes"}
+{"cat": "821015", "prod": "82101501", "t": "Letreros publicitarios LINEA N° 1 METRO DE PVC IMPRESO DE 13 OZ, CON DISEÑO Y OJETILLOS INCLUIDO."}
+{"cat": "821015", "prod": "82101501", "t": "Letreros publicitarios LINEA N° 2 PENDON ROLLERS CON DISEÑO INCLUIDO DE 80*200 IMPRESOS EN PVC CON BOLSO DE TRANSPORTE"}
+{"cat": "821015", "prod": "82101501", "t": "Letreros publicitarios LINEA N°3 PANEL ARAÑA DE TELA CON DISEÑO INCLUIDO, DE 2,25*2,30 MTS"}
+{"cat": "821015", "prod": "82101501", "t": "Letreros publicitarios LINEA N° 4 ADHESIVOS EN CIRCULO CON DISEÑO INCLUIDO, DE 4CMS"}
+{"cat": "491017", "prod": "49101704", "t": "Galvanos LINEA N° 5 GALVANO DE CRISTAL DE 22*13*1.5 CMS"}
+{"cat": "491017", "prod": "49101704", "t": "Galvanos LINEA N° 6 GALVANO DE CRISTAL DE 18*11*1.5 CMS"}
+{"cat": "491017", "prod": "49101704", "t": "Galvanos LINEA N° 7 GALVANO DE MADERA DE 30*22 CMS"}
+{"cat": "301317", "prod": "30131704", "t": "Azulejos o baldosas de cerámica PORCELANATO TRANSIT – KLIPEN GREY MATE INOUT ANTIDESLIZANTE 60X120 O EQUIVALENTE TÉCNICO"}
+{"cat": "461715", "prod": "46171503", "t": "Juegos de cerraduras CERRADURA MANILLA EMBUTIDA DE SIMPLE PASO, ACERO INOXIDABLE SCANAVINI O EQUIVALENTE TECNICO"}
+{"cat": "311624", "prod": "31162403", "t": "Goznes BISAGRAS SCANAVINI (PACK 3 UNIDADES) CON RODAMIENTOS, ACERO INOXIDABLE SATÍNADO 3,5 X 3,5 PULGADAS, ANDESLOCK O EQUIVALENTE TÉCNICO"}
+{"cat": "301715", "prod": "30171505", "t": "Puertas de metal JUEGO MARCO PINO FINGER JOINT ENCHAPADO MARA CLARA 30X90 INCLUYE BARNIZADO DE MARCO ROBLE CLARO"}
+{"cat": "301715", "prod": "30171504", "t": "Puertas de madera PUERTAS MADERA SOLIDA PINO MARA CLARA 75×200, MODELO CAPRI3 O EQUIVALENTE TECNICO INCLUYE BARNIZADO DE PUERTA EN CANTOS Y AMBAS CARAS COLOR ROBLE CLARO"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles El proyecto consiste en el despeje del terreno y retiro de pavimentos existente, confección de fundaciones aisladas para recibir los conteiner marítimos, que serán entregados por una empresa externa."}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L1)Ácido fluorhídrico: Gel Para grabado de porcelana, fácil remoción. \r\nIC: DT000004"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L2) Silano; Agente de unión Base de silano, para unión postes de fibra, presentación frasco. \r\nIC: DT000450"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L3) Acondicionador de Zirconio: Agente imprimación materiales restauradores indirectos, para superficies oxido metálico (zirconio), Frasco 4 ml, (Z-Prime) o equivalente técnico. \r\nIC: DT000297 "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L4) Agente limpiador de restauraciones: Limpiador extra oral de superficies de restauraciones cerámicas, de zirconio y metálicas, jeringa 5 grs, (ZirClean) o equivalente técnico.\r\nIC: DT000300 "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L5) Aplicador de restauraciones: Aplicador de restauraciones tipo sticky, plástico, para técnica adhesiva, desechable, caja 30 unidades. \r\nIC: DT000417"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L6) Cemento Autoadhesivo: Cemento autograbante autoadhesivo cementación adhesiva automezcla, autograbante, autoadhesivo, fotopolimerizables(Relyx U200) o equivalente técnico, Color TR. \r\nIC: DT000622\r\n"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L7) Cemento Autoadhesivo: Cemento autograbante autoadhesivo cementación adhesiva automezcla, autograbante, autoadhesivo, fotopolimerizables, (Relyx U200 Color A2) o equivalente técnico. \r\nIC:DT000623  "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L8) Cemento Autoadhesivo: Cemento autograbante autoadhesivo cementación adhesiva automezcla, autograbante, autoadhesivo, fotopolimerizables, (Relyx U200 Color A3) o equivalente técnico. \r\nIC: DT000621"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L9) Cemento fotocurado: Para cementación definitiva de carillas, incrustaciones, casos donde se necesite máxima estabilidad de color y precisión estética, Fotopolimerizables, color Clear, (NX3 Fotocurado 1.8 gr Kerr) o equivalente técnico.\r\nIC: DT000624"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L10) Cemento fotocurado: Para cementación definitiva de carillas, incrustaciones, casos donde se necesite máxima estabilidad de color y precisión estética, fotopolimerizables, color Yellow, (NX3 Fotocurado 1.8 gr Kerr) o equivalente técnico. \r\nIC: DT00062"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L11) Cemento Autoadhesivo: Cemento de resina de curado dual (químico y fotopolimerizables), que puede utilizarse con técnica autoadhesiva o adhesivos dentales universales, Sistema de dispensado Clicker o jeringa automix, con puntas mezcladoras, color tran"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L12) Cemento Autoadhesivo: Cemento de resina de curado dual (químico y fotopolimerizables), que puede utilizarse con técnica autoadhesiva o adhesivos dentales universales, Sistema de dispensado Clicker o jeringa automix, con puntas mezcladoras, color A3O,"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L13) Cemento provisorio: Cemento temporal libre de eugenol, fuerte adhesión al diente y a la vez sea de fácil remoción de la restauración provisional, para uso universal sin inhibir la polimerización de cementos de resina. (Relyx Temp NE sin Eugenol con 3"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L14) Cuñas plásticas: Cuñas plásticas grandes: identificables por color, caja 100 unidades.\r\nIC: DT000509"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L15) Cuñas plásticas: Cuñas plásticas medianas: identificables por color, caja 100 unidades. . \r\nIC: DT000508"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L16) Cuñas plásticas: Cuñas plásticas pequeñas: identificables por color, caja 100 unidades.\r\nIC: DT000507"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L17) Fresas Peezo: Fresas peezo 32 mm Numero 1: Set 6 fresas, número 1, esterilizables. \r\nIC: DT000397"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L18) Fresa peezo: Fresas peezo 32 mm Numero 2: Set 6 fresas, número 2, esterilizables. \r\nIC: DT000267"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L19) Fresas Peezo: Fresas peezo 32 mm Numero 3: Set 6 fresas, número 3, esterilizables. \r\nIC: DT000516"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L20) Fresas Peezo: Fresas peezo 32 mm Numero 4: Set 6 fresas, número 4, esterilizables. \r\nIC: DT000517"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L21) Material Rebasado: Material de rebasado blando: Material rebasado blando permanente para prótesis dentales, Set pasta/pasta, tipo ufi gel. \r\nIC: DT000619"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L22) Material Rebasado: Material de rebasado duro: Material rebasado duro permanente de prótesis dentales, Set polvo/liquido, tipo ufi gel hard. \r\nIC: DT000226"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L23) Kit Acrílico, provisionales: Kit acrílico modificado con resina para provisorios, presentación: 6 frascos polvo 45g + líquido botella 118ml, Colores: A1, A2, A3, A3.5, B1, B3; referencia Alike Kit Profesional. \r\nIC: DT000627"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L24) Material Provisional: Resina Bis-acrilato para confección de restauraciones provisorias, Color A2, jeringa (Tipo protemp) o equivalente técnico. \r\nIC: DT000414"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L25) Material Provisional: Resina Bis-acrilato para confección de restauraciones provisorias, Color A3, jeringa (Tipo protemp) o equivalente técnico\r\nIC: DT000415 "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L26) Material Provisional: Material provisorio larga duración: Resina bis-acrilato para realización de restauraciones semi-permanentes, rápido y fácil. Dureza 154 Mpa. Color Vita a3,(Luxacrown) o equivalente técnico.\r\nIC: DT000628"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L27) Material Provisional: Material provisorio larga duración: Resina bis-acrilato para realización de restauraciones semi-permanentes, rápido y fácil. Dureza 154 Mpa. Color Vita a2,(Luxacrown) o equivalente técnico. \r\nIC: DT000629"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L28) Modelador De Composite: Modelador de resina, uso sobre composite, fotopolimerizables, radiopaca, (wetting resin) o equivalente técnico\r\nIC: DT000447"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L29) Pasta Abrasiva: Pasta abrasiva pulido prótesis: Para pulido de acrílicos y flexibles, bloque 250 gr. "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L30) Pimpollo Silicona: Pimpollo silicona grano fino: para uso pieza de mano o motor. \r\nIC: DT000330"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L31) Pimpollo Silicona: Pimpollo silicona grano grueso: para uso pieza de mano o motor. \r\nIC: DT000331"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L32) Pimpollo Silicona: Pimpollo silicona grano mediano: para uso pieza de mano o motor. \r\nIC: DT000332"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L33) Polvo arenado: Polvo para arenar 50 micras: a base de óxido de aluminio, para limpieza de dientes, superficies, eliminación de cementos, tarro 800 gr. \r\nIC: DT000630"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L34) Polvo arenado: Polvo para arenar 90 micras: a base de óxido de aluminio, para limpieza de dientes, superficies, eliminación de cementos, tarro 800 gr. \r\nIC: DT000576"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L35) Postes Fibra: Postes de fibra 0,5: 20 mm largo, translucido, codificación cromática intrínseca, que desaparece cuando se coloca en el interior del conducto y se hace visible a bajas temperaturas para facilitar su extracción, modulo elasticidad simila"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L36) Postes Fibra: Postes de fibra 1: 20 mm largo, translucido, Codificación cromática intrínseca, que desaparece cuando se coloca en el interior del conducto y se hace visible a bajas temperaturas para facilitar su extracción, modulo elasticidad similar "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L37) Postes Fibra: Postes de fibra 2: 20 mm largo, translucido, codificación cromática intrínseca, que desaparece cuando se coloca en el interior del conducto y se hace visible a bajas temperaturas para facilitar su extracción, modulo elasticidad similar "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L38) Postes Fibra: Postes de fibra 3: 20 mm largo, translucido, codificación cromática intrínseca, que desaparece cuando se coloca en el interior del conducto y se hace visible a bajas temperaturas para facilitar su extracción, módulo elasticidad similar "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L39) Topes silicona: Topes de silicona: Para limas de endodoncia o instrumentos, esterilizable, set 100 unidades.  \r\nIC: DT000309 "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L40) Vaselina Solida: vaselina solida: blanca, para uso externo, envase 80 gramos. \r\nIC: DT000451"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L41) Glicerina: Gel viscoso con base de glicerina para cubrir materiales de resina fotopolimerizables antes de su polimerización. Esto evita su exposición al oxígeno y previene la formación de una capa de inhibición por oxígeno sobre la superficie de las "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L42) Cepillo prótesis: Cepillo de prótesis: Plástico con Mango ancho. \r\nIC: DT000118"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L43) Caja prótesis: Caja de prótesis: plásticas, colores variados, medidas 65mm ancho x 80mm de largo x 45mm de alto presentación caja 12 unidades. \r\nIC: DT000406"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L44) Material De Restauración: Material de restauración: Composite reforzado con fibra. Sustituto de dentina, para incrementos de 4-5 mm. Presentación caja 15 cápsulas. (EverX posterior) o equivalente técnico. \r\nIC: DT000631"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L45) Material de impresión dental: Silicona por condensación de consistencia mediana, presentación en tubo de 140 ml. (Speedex Silicona Medium Coltene) o equivalente técnico. \r\nIC: DT000618"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L46) Material de impresión dental: Silicona por adición de consistencia pesada, presentación pasta/pasta, (Express Putty Soft) o equivalente técnico. \r\nIC:DT000388 "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L47) Material de impresión dental: Silicona por adición de consistencia liviana, presentación tubo de automezcla,(Express light body) o equivalente técnico. \r\nIC: DT000354 "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L48) Material de impresión dental: Silicona de adición específica para la creación de matrices transparentes para reconstrucciones estéticas en composites fotopolimerizables, con técnica directa e indirecta. (Elite Glass Silicona Transparente Zhermack) o "}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L49) Pulidores de cerámica intraoral: Set surtido de pulidores TWIST (Diacomp/Diapol/Diapro/Diacera) para composite, cerámica, disilicato de litio, cerámica de feldespato, óxido de circonio y óxido de aluminio para contra-ángulo. \r\nIC: DT000633"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L50) Material de impresión dental: Silicona de adición específica para registros oclusales, de gran dureza, lo cual permite un fresado sencillo y evita la compresión y el reposicionamiento incorrecto. (Occufast Rock – ZHERMACK) o equivalente técnico.\r\nIC:"}
+{"cat": "421524", "prod": "42152453", "t": "Compuestos de restauración dental L51) Adhesivo de cubetas: De secado rápido especialmente diseñado para materiales de impresión de silicona y vinil polisiloxano. \r\nIC: DT000444"}
+{"cat": "801116", "prod": "80111604", "t": "Personal técnico temporal AUXILIAR DE FARMACIA 01 NOCTURNO"}
+{"cat": "801116", "prod": "80111604", "t": "Personal técnico temporal AUXILIAR DE FARMACIA 01 DIURNO"}
+{"cat": "801116", "prod": "80111604", "t": "Personal técnico temporal TÉCNICO DE ODONTOLOGÍA 03 DIURNO"}
+{"cat": "801116", "prod": "80111604", "t": "Personal técnico temporal TÉCNICO DE ODONTOLOGÍA 02 NOCTURNO"}
+{"cat": "801116", "prod": "80111604", "t": "Personal técnico temporal TÉCNICO DE ODONTOLOGÍA 01 DIURNO"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE ODONTOLOGO 01, DIURNO"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 06, NOCTURNO (SABADOS)"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 05, NOCTURNO (SABADOS)"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 04, NOCTURNO (SABADOS)"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 03, NOCTURNO (SABADOS)"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 02, NOCTURNO (SABADOS)"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 01, NOCTURNO (SABADOS)"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 06, DIURNO"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 05, DIURNO"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 04, DIURNO"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 03, DIURNO"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 02, DIURNO"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIO DE MEDICO 01, DIURNO"}
+{"cat": "801116", "prod": "80111604", "t": "Personal técnico temporal SERVICIO DE TENS CLINICO 02, NOCTURNO"}
+{"cat": "801116", "prod": "80111604", "t": "Personal técnico temporal SERVICIO DE TENS CLINICO 01, DIURNO"}
+{"cat": "801116", "prod": "80111601", "t": "Personal administrativo temporal SERVICIO DE ADMINISTRATIVO SOME, NOCTURNO (SABADOS)"}
+{"cat": "801116", "prod": "80111601", "t": "Personal administrativo temporal SERVICIO DE ADMINISTRATIVO SOME, DIURNO"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 1: RULETA (TÓMBOLA) INTERCULTURAL, SEGUN ESPECIFICACIONES TECNICAS. "}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 2:PENDÓN ROLLER PROGRAMA SALUD MIGRANTES (ESTANDARTE INTERCULTURAL)"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 3: MORRAL NEGRO PARA IMPRESIÓN"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 4: PENDÓN ROLLER TELA PVC CON BOLSO"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 5: PENDÓN ROLLER METÁLICO TELA PVC CON BOLSO\t\t"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 6: MORRAL BLANCO CON LOGOS"}
+{"cat": "441220", "prod": "44122011", "t": "Carpetas para archivos LINEA 7: CARPETAS CON LOGO"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 8: PENDÓN ROLLER TELA PVC"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 9: PENDÓN ROLLER 80 × 200 CM FULL COLOR LONA PVC"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 10: BOTELLA METÁLICA REUTILIZABLE BLANCAS CON LOGO"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 11: JOCKEY CON LOGO"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 12: MORRAL ESTAMPADO PROGRAMA MÁS SALUD EN COMUNIDAD\t\t"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 13: POLERA INSTITUCIONAL MORADA MANGA CORTA"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 14: POLERÓN INSTITUCIONAL TIPO CANGURO"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 15: MANTEL INSTITUCIONAL CON LOGOS\t"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 16: POLERA BLANCA DE ALGODÓN CON LOGOS"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 17: CUADERNO ESPIRAL TAPA DURA A5 PERSONALIZADO (TIPO ARTEL O EQUIVALENTE)"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 18:PORTA CREDENCIAL PLÁSTICO CON CLIP"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 19: LÁPIZ PASTA AZUL PERSONALIZADO"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 20: LIBRETA DE BOLSILLO PU DIFERENTES COLORES"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 21: SET DE ESCRITORIO CON PLANNER SEMANAL (TIPO ALTUS O EQUIVALENTE)"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 22: ESTUCHE DE GÉNERO"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 23: POLERA INSTITUCIONAL BLANCA CON LOGOS"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 24: DELANTAL DE CHEF INFANTIL"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria LINEA 25: BOLSA TOTE BAG DE ALGODÓN"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 26: POLERA INSTITUCIONAL MORADA"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 27: CHAQUETA IMPERMEABLE INSTITUCIONAL"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 28. POLAR INSTITUCIONAL"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos LINEA 29: POLERA PIQUÉ MANGA CORTA INSTITUCIONAL"}
+{"cat": "721021", "prod": "72102103", "t": "Servicios de exterminación o fumigación Servicios de desratización y fumigación en centros de salud\r\ncomunal."}
+{"cat": "761217", "prod": "76121701", "t": "Tratamiento de aguas servidas Servicio de limpia fosa séptica (retiro de agua servidas) de\r\ncentro de salud comunal."}
+{"cat": "241118", "prod": "24111812", "t": "Pileta recipiente Línea N° 01: 01 Lavapelo profesional + 01 sillón barbero hidráulico"}
+{"cat": "231216", "prod": "23121614", "t": "Máquinas de coser Línea N° 02: 01 Maquina recta industrial"}
+{"cat": "432121", "prod": "43212104", "t": "Impresoras de chorro de tinta Línea N° 03: 01 Impresora multifuncional + 01 plotter de corte cameo 5"}
+{"cat": "231216", "prod": "23121614", "t": "Máquinas de coser Línea N° 04: 01 Máquina de coser recta + 01 maquina Overlock"}
+{"cat": "231216", "prod": "23121614", "t": "Máquinas de coser Línea N° 05: 01 Maquina recta industrial"}
+{"cat": "521415", "prod": "52141504", "t": "Cocinas domésticas Línea N° 06: 01 Alambique polivalente de cobre + 01 cocina encimera 2 platos"}
+{"cat": "531316", "prod": "53131619", "t": "Cosméticas Línea N° 07: 01 Máquina de hidrodermoabrasión + 01 Maquina de cavitación"}
+{"cat": "561017", "prod": "56101705", "t": "Vitrinas Línea N° 08: 01 Vitrina mural + 01 Vitrina exhibidor"}
+{"cat": "231216", "prod": "23121614", "t": "Máquinas de coser Línea N° 09: 01 Maquina Overlock industrial"}
+{"cat": "231216", "prod": "23121614", "t": "Máquinas de coser Línea N° 10: 01 Maquina recta industrial"}
+{"cat": "461515", "prod": "46151507", "t": "Sistemas de control de formación de filas SERVICIO SISTEMA DE GESTIÓN DE FILAS Y ATENCIÓN DIGITAL"}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos SERVICIO ARRIENDO DE 2 CAMIONES TOLVA POR 25 DÍAS HÁBILES SEGÚN BASES ADJUNTAS."}
+{"cat": "221016", "prod": "22101610", "t": "Distribuidoras de áridos METROS CÚBICOS DE BOLONES PARA RELLENO DE GAVIONES, SEGÚN EETT, BASES Y DEMÁS DOCUMENTACIÓN ADJUNTA."}
+{"cat": "301032", "prod": "30103201", "t": "Enrejado de acero ROLLO DE GEOTEXTIL 300 GRAMOS 4M X 200 M"}
+{"cat": "301032", "prod": "30103201", "t": "Enrejado de acero GAVIÓN TIPO SABANA 0,3M X 3M X 1M"}
+{"cat": "301032", "prod": "30103201", "t": "Enrejado de acero GAVIÓN TIPO CAJA GALVANIZADO 1 X 1 X 2M"}
+{"cat": "721023", "prod": "72102301", "t": "Supervisión de instalación, ajuste o mantenimiento de calderas SERVICIO DE MANTENCIÓN Y REPARACIÓN ANUAL CALDERAS A PELLET DE LA RED DE SALUD DALCAHUE"}
+{"cat": "391016", "prod": "39101608", "t": "Focos cialiticos FOCO MODELO AQUA SUMERGIBLE LED 23W RGB 24 VOLTS IP68 NEGRO CERTIFCIADO"}
+{"cat": "391215", "prod": "39121501", "t": "Interruptores de seguridad INTERRUPTOR TERMOMAGNETICO 6 AMPER CURVA C LEGRAND"}
+{"cat": "391016", "prod": "39101608", "t": "Focos cialiticos FOCO MODELO AQUA SUMERGIBLE LED 18W RGB 24 VOLTS IP68 NEGRO CERTIFCIADO"}
+{"cat": "241124", "prod": "24112405", "t": "Armarios ARMARIO DE 300X250X200mm PARA INETRPERIE"}
+{"cat": "401426", "prod": "40142613", "t": "Conectores de tubo TUBO EMT DE 25mm X 3 MTS LARGO"}
+{"cat": "401426", "prod": "40142613", "t": "Conectores de tubo TUBO EMT DE 20mm X 3 MTS LARGO"}
+{"cat": "401426", "prod": "40142613", "t": "Conectores de tubo TUBO ACERO GALVANIZADO DE 1\" X MT LARGO"}
+{"cat": "251739", "prod": "25173901", "t": "Ignición CABEZA DE SERVICIO DE 25 mm"}
+{"cat": "391214", "prod": "39121405", "t": "Terminales de cable o alambre TERMINAL EMT DE 25 mm"}
+{"cat": "391214", "prod": "39121405", "t": "Terminales de cable o alambre UNION EMT DE 25 mm"}
+{"cat": "312615", "prod": "31261502", "t": "Cubiertas y cajas metálicas CAMARA TIPO C TRANSITO LIVIANO"}
+{"cat": "391212", "prod": "39121202", "t": "Canalización eléctrica CONDUIT DE PVC DE 25mm Z 3 MTS LARGO"}
+{"cat": "312313", "prod": "31231313", "t": "Tubería de plástico SALIDA DE CAJA DE PVC DE 25 mm"}
+{"cat": "261216", "prod": "26121628", "t": "Cables blindados CABLE SUPLERFLEZ DE 10 mm"}
+{"cat": "391215", "prod": "39121501", "t": "Interruptores de seguridad INTERRUPTOR DIFERENCIAL DE 2X25A 30mA LEGRAND"}
+{"cat": "391215", "prod": "39121501", "t": "Interruptores de seguridad TERMOMAGNETICOS DE 6 AMPER LEGRAND"}
+{"cat": "391215", "prod": "39121501", "t": "Interruptores de seguridad TERMOMAGNETICOS DE 16 AMPER LEGRAND"}
+{"cat": "302017", "prod": "30201706", "t": "Baños portátiles Servicio de Arriendo 16 Baños Químicos Ejecutivos. Debe adjuntar resolución sanitaria vigente, y los convenios o autorizaciones para la descarga de residuos."}
+{"cat": "561015", "prod": "56101504", "t": "Sillas BANQUETA DE SILLAS ESPERA 4 CUERPOS \r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101532", "t": "Mobiliario MESA PLEGABLE 180 CM \r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101504", "t": "Sillas SILLA CASINO POLIPROPILENO \r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101532", "t": "Mobiliario MESA CASINO 1.20 MTS \r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101504", "t": "Sillas SILLA PARA MASAJE \r\nRevisar BAG y EETT"}
+{"cat": "421922", "prod": "42192207", "t": "Camillas de paciente o accesorios de camilla CAMILLA PLEGABLE CON SOPORTE MADERA \r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101504", "t": "Sillas SILLAS DE ESCRITORIO\r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101504", "t": "Sillas SILLA TIPO CAJERO DE MECANISMO PIVOTAL \r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101532", "t": "Mobiliario MUEBLE VITRINA METÁLICA, 4 PUERTAS CON LLAVE \r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101532", "t": "Mobiliario MUEBLE VITRINA METÁLICA, 2 PUERTAS CON LLAVE \r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101532", "t": "Mobiliario CASILLEROS METÁLICOS 2 CUERPOS 4 PUERTAS\r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101532", "t": "Mobiliario CASILLERO METÁLICO 2 CUERPOS 2 PUERTAS\r\nRevisar BAG y EETT"}
+{"cat": "561015", "prod": "56101532", "t": "Mobiliario CASILLERO METÁLICO 2 CUERPOS 6 PUERTAS \r\nRevisar BAG y EETT"}
+{"cat": "301519", "prod": "30151901", "t": "Toldos TOLDO PLEGABLE 3X3 \r\nRevisar BAG y EETT"}
+{"cat": "561019", "prod": "56101905", "t": "Paneles modulares PANEL ARAÑA CON DISEÑO 360X222 CM \r\nRevisar BAG y EETT"}
+{"cat": "821215", "prod": "82121507", "t": "Impresión de papelería o formularios comerciales SERVICIO DE IMPRESION DE CARNET DE VACUNACIÓN PARA EL PROGRAMA DE TENENCIA RESPONSABLE "}
+{"cat": "401420", "prod": "40142008", "t": "Mangueras para agua MANGUERA SUCCIÓN Y DESCARGA ESPIRALADA 3 PULGADAS DE 25 MTS CADA UNIDAD (75mm)"}
+{"cat": "311617", "prod": "31161713", "t": "Tuercas de manguera UNION STORZ ALUM COLA LARGA 3 PULGADAS DE DIAMETRO (75mm)"}
+{"cat": "312015", "prod": "31201503", "t": "Cintas adhesivas de protección CINTA DE TELA PLATEADA 3mm 3939 48mm X 55M"}
+{"cat": "271121", "prod": "27112103", "t": "Abrazaderas ABRAZADERA INOXIDABLE SUPRA 79.85mm W2"}
+{"cat": "311617", "prod": "31161713", "t": "Tuercas de manguera CANASTO SUCCIÓN BOMBA DE ALUMINIO DE 4\""}
+{"cat": "461715", "prod": "46171505", "t": "Llaves GEMELO CORTE RAPIDO DE ALUM DE ENTRADA DE 2 1/2\" SALIDA 2\", SALIDA 2\""}
+{"cat": "401420", "prod": "40142008", "t": "Mangueras para agua MANGUERA INCENDIO 2-5° CON STORZ 25 MTS CADA UNA "}
+{"cat": "461715", "prod": "46171505", "t": "Llaves PITON 3 POSICIONES C/PALANCA"}
+{"cat": "461715", "prod": "46171505", "t": "Llaves LLAVES STORZ MANGO NEGRO"}
+{"cat": "851116", "prod": "85111610", "t": "Servicios de prevención o control de enfermedades del sistema digestivo Equipo Electrocirugía procedimientos Endoscópicos, según especificaciones técnicas solicitadas"}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia SERVICIO DE GUARDIAS DE SEGURIDAD 2027 para la Dirección de Obras Hidráulicas, Región de la Araucanía"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de aseo de las dependencias de la Delegación Presidencial Provincial de Curicó, por un periodo de 12 meses"}
+{"cat": "151015", "prod": "15101505", "t": "Diesel suministro y entrega de 6.000 litros de petróleo diésel, en una\r\nsola entrega y descarga, en el punto de descarga (estanque) del Complejo Fronterizo Paso\r\nVergara, provincia de Curicó, Región del Maule, incluyendo la totalidad de los costos de\r\nproducto, "}
+{"cat": "901017", "prod": "90101701", "t": "Gestión de cafetería Contratación del Servicio de Alimentación para Instalación en la Cafetería de la Facultad de Economía y Negocios del Campus Talca, de la Universidad de Talca"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos •\tSERVICIO DE PRODUCCION DE EVENTOS PARA LA MADRUGADA DEL DIA 1 DE ENERO 2027 (NOCHE DEL 31 DE DICIEMBRE 2026) DESDE LAS 00:30 HASTA LAS 04:30 HRS (HORAS CONTINUAS DE ESPECTACULO) REQUERIMIENTOS SEGÚN FICHA Y BASES ADMINISTRATRIVAS ADJUNTA."}
+{"cat": "302018", "prod": "30201803", "t": "Unidades para contenedores CONVENIO 2027 ARRIENDO DE 03 UD DE CONTAINERS HABILITADOS PARA BOX DE ATENCION EN EL HOSPITAL DE SALAMANCA POR 12 MESES"}
+{"cat": "781019", "prod": "78101901", "t": "Transporte aéreo-marítimo TRANSP. MARITIMO REGIONAL, TRAMOS P.ARENAS A PORVENIR Y PTO.WILLIAMS Y VICEVERSA, PTO.NATALES Y PTO.EDEN Y VICEVERSA. PERIODO ENE.27 A DIC.27 DEBE COMPLETAR Y ADJ. ANEXO 2 ECONOMICO Y POSTULAR CON VALOR $1 EN LA LINEA DE OFERTA DE ME"}
+{"cat": "451115", "prod": "45111501", "t": "Atriles de pie Línea N°1: Adquisición microfónica, atriles y subwoofers"}
+{"cat": "391214", "prod": "39121409", "t": "Conectores de cables eléctricos Línea N°2: Adquisición insumos cables de micrófonos y repuestos audio."}
+{"cat": "491017", "prod": "49101702", "t": "Trofeos Adquisición de copas, medallas, galvanos y trofeos, correspondientes a 27 ítems y 8.014 unidades, según Bases Administrativas, Requerimientos Técnicos y Anexos aprobados mediante Decreto Alcaldicio N.º 3014/2026."}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos \"PRODUCCION TECNICA CON DOS BANDAS O SONORAS Y DOS ANIMADORES PARA AÑO NUEVO\""}
+{"cat": "801116", "prod": "80111614", "t": "Servicios temporales de ingeniería SERVICIO DE ELABORACIÓN DE PROYECTO DE CLIMA,"}
+{"cat": "801116", "prod": "80111614", "t": "Servicios temporales de ingeniería SE SOLICITA LA CONTRATACIÓN DEL SERVICIO DE ELABORACIÓN DE PROYECTO ELÉCTRICO Y CORRIENTES \nDÉBILES, PARA EL JARDÍN INFANTIL LA TORTUGUITA"}
+{"cat": "801116", "prod": "80111614", "t": "Servicios temporales de ingeniería SE SOLICITA LA CONTRATACIÓN DEL SERVICIO DE ELABORACIÓN DE PROYECTO DE CÁLCULO ESTRUCTURAL Y DE REVISOR DE CÁLCULO, PARA EL JARDÍN INFANTIL LA TORTUGUITA."}
+{"cat": "801116", "prod": "80111614", "t": "Servicios temporales de ingeniería SE SOLICITA LA CONTRATACIÓN DEL SERVICIO DE ELABORACIÓN DE PROYECTO SANITARIO DE AGUA POTABLE Y ALCANTARILLADO RURAL, PARA EL JARDÍN INFANTIL LA TORTUGUITA.\nDirección de despacho: OFICINA REGIONAL, CLARO SOLAR 1148, TEMUCO, REGIÓN DE LA ARAUCANÍA\n"}
+{"cat": "811015", "prod": "81101508", "t": "Ingeniería arquitectónica SE SOLICITA LA CONTRATACIÓN DEL SERVICIO DE ELABORACIÓN DE INFORMES FAVORABLES DE REVISOR INDEPENDIENTE DE OBRAS DE EDIFICACIÓN, PARA EL JARDÍN INFANTIL LA TORTUGUITA."}
+{"cat": "432232", "prod": "43223207", "t": "Sistema de transmisión por secuencias de video SERVICIO DE ARRIENDO DE UN SISTEMA DE TRANSMISIÓN Y DISTRIBUCIÓN INALÁMBRICA DE AUDIO Y VIDEO PARA LA PRESIDENCIA DE LA REPÚBLICA"}
+{"cat": "721022", "prod": "72102201", "t": "Instalación o servicio de sistemas de energía eléctrica Servicio de normalización eléctrica de vivienda fiscal “departamento 14” ubicado en la ciudad de Antofagasta"}
+{"cat": "421433", "prod": "42143301", "t": "Sets o kits de administración de quimioterapia Insumos Médicos Varios. Ofertar según Anexo N°2: Oferta Técnica-Económica. Monto Total Referencial (Bruto) $ 20.122.529.-"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia Servicio de Ambulancia Básica Terrestre para traslado o derivación de pacientes fuera del gran Concepción y su posterior retorno. Según oferta económica Formulario Nº8."}
+{"cat": "401017", "prod": "40101701", "t": "Aires acondicionados SERVICIO DE CLIMATIZACIÓN PARA EL FESTIVAL QUILICURA TEATRO JUAN RADRIGÁN 2027"}
+{"cat": "561121", "prod": "56112103", "t": "Asientos de living o sala de espera EQUIPAMIENTO CCRR SANTO DOMINGO (ANEXO A), ACORDE A BASES DE LICITACIÓN ADJUNTA"}
+{"cat": "521519", "prod": "52151904", "t": "Moldes domésticos para asar EQUIPAMIENTO CCRR EL QUISCO (ANEXO B), ACORDE A BASES DE LICITACIÓN ADJUNTA"}
+{"cat": "521215", "prod": "52121508", "t": "Mantas o frazadas EQUIPAMIENTO CASA DE HUÉSPEDES TEXTIL (ANEXO C), ACORDE A BASES DE LICITACIÓN ADJUNTA"}
+{"cat": "521215", "prod": "52121507", "t": "Colchón de plumas EQUIPAMIENTO CASA DE HUÉSPEDES (ANEXO D), ACORDE A BASES DE LICITACIÓN ADJUNTA"}
+{"cat": "451118", "prod": "45111802", "t": "Soportes de televisión EQUIPAMIENTO CASA DE HUÉSPEDES MOBILIARIO (ANEXO E), ACORDE A BASES DE LICITACIÓN ADJUNTA"}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado EQUIPAMIENTO CASA DE HUÉSPEDES LINEA BLANCA (ANEXO F), ACORDE A BASES DE LICITACIÓN ADJUNTA"}
+{"cat": "511617", "prod": "51161703", "t": "Budesonida BUDESONIDA 160 MCG / BROMURO DE GLICOPIRRONIO 7,2 MCG / FORMOTEROL FUMARATO 4,8 MCG AEROSOL PARA INHALACIÓN ORAL 120 DOSIS, FRASCO METÁLICO, CON VÁLVULA DOSIFICADORA Y CONTADOR DE DOSIS."}
+{"cat": "781316", "prod": "78131603", "t": "Bodegaje de muebles o mobiliario Servicio Arriendo de Bodegas para Histórico de Expedientes del Juzgado Policita Local de Macul, Según Bases Técnicas."}
+{"cat": "151215", "prod": "15121501", "t": "Aceite de motor SUMINISTRO LUBRICANTES"}
+{"cat": "251018", "prod": "25101801", "t": "Motocicletas 4 unid. Motocicleta todo  terreno  honda crf 300 o  equivalente"}
+{"cat": "251615", "prod": "25161505", "t": "Bicicletas de montaña 2 unid. Bicicleta  de  montaña (MBT) tipop trek marlin 7 o  equivalente"}
+{"cat": "781801", "prod": "78180103", "t": "Servicios de cambio de fluidos de aceite o de la transmisión Contrato de suministro por 24 meses para la prestación del servicio de arrendamiento de un sistema de control de asistencia para el CESFAM Victoria y sus dependencias."}
+{"cat": "421615", "prod": "42161501", "t": "Sets de transferencia de diálisis peritoneal ambulatoria continua (CAPD) “INSUMOS, SOLUCIONES Y EQUIPOS EN COMODATO PARA EL PROGRAMA DE PERITONEO DIÁLISIS AMBULATORIO DEL HOSPITAL CLAUDIO VICUÑA”. Ver bases administrativas y técnicas adjunta."}
+{"cat": "391116", "prod": "39111603", "t": "Alumbrado público Postes Cónicos de 5 metros, según especificaciones técnicas indicadas en Bases Administrativas"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales ACTUALIZACIÓN DE DISEÑO DE ESPECIALIDADES NORMALIZACIÓN Y MEJORAMIENTO DE RUTAS PEATONALES, REGIÓN DE LOS RÍOS."}
+{"cat": "301116", "prod": "30111601", "t": "Cemento CEMENTO 25 KILOS"}
+{"cat": "111116", "prod": "11111611", "t": "Grava GRAVILLA 3/4"}
+{"cat": "111117", "prod": "11111701", "t": "Arena silícea ARENA DE RIO"}
+{"cat": "111621", "prod": "11162111", "t": "Malla MALLA ACMA C-92 CON ECONOMIA 15X15CM DE 2,60X5M"}
+{"cat": "111621", "prod": "11162111", "t": "Malla MALLA ACMA ELECTROSOLDADA 1,85X3 MT"}
+{"cat": "111216", "prod": "11121611", "t": "Tablero de partículas OSB MULTIECO CIERRE PERIMETRAL 9 MM 122X244 CM"}
+{"cat": "301022", "prod": "30102212", "t": "Plancha de cinc PLACHA ZINC ACANALADA 0.35 MM 85.1X366 CM GRIS AZM150"}
+{"cat": "301022", "prod": "30102212", "t": "Plancha de cinc PLANCHA ZINC LISO 0.4 MM 95X300 CM GRIS AZM150"}
+{"cat": "311615", "prod": "31161506", "t": "Tornillos roscalata TORNILLO TURBO PARA OSB TORNILLO TURBO SCREW #10(5) X 50/50X100 UNID"}
+{"cat": "421418", "prod": "42141803", "t": "Cables o alambres de plomo para electroterapia ALAMBRE DE PUAS 16MM X 500M"}
+{"cat": "301022", "prod": "30102212", "t": "Plancha de cinc PLANCHA ZINC ACANALADA 0.35 MM 85.1X366 CM"}
+{"cat": "301022", "prod": "30102212", "t": "Plancha de cinc PLANCHA ZINC ACANALADA 0.35 MM 85.1X2.5 CM NEGRO"}
+{"cat": "311615", "prod": "31161506", "t": "Tornillos roscalata TORNILLO AUTOPERFORANTE MADERA 2\" 10 MM 100 UNIDAD POR CAJA"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFILES ANGULO LAMINADO 40X40X3"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFIL RECTANGULAR ACERO 40X20X1.5 MM 6M"}
+{"cat": "111017", "prod": "11101712", "t": "Aleación ferrosa PLANCHA FIERRO NEGRA 1000 X 2500 X 3 MM"}
+{"cat": "461715", "prod": "46171503", "t": "Juegos de cerraduras CHAPA DE SOBREPONER BLINDADA DE 3 GOLPES SL802 STEELTOOLS"}
+{"cat": "422417", "prod": "42241703", "t": "Soportes de rodilla con goznes, bisagras o refuerzos para rodilla PARES DE POMELES 3/4\" ACERO AL CARBONO"}
+{"cat": "312117", "prod": "31211701", "t": "Esmaltes ESMALTE ACRILICO COLOR NEGRO"}
+{"cat": "312116", "prod": "31211604", "t": "Diluyentes para pinturas DILUYENTE ACRILICO"}
+{"cat": "231715", "prod": "23171509", "t": "Soldadura SOLDADURA 70/18 - 3/32"}
+{"cat": "311616", "prod": "31161601", "t": "Pernos de anclaje PERNO 1.1/2\"X2.1/2\"MM LARGO CON TUERCAS Y GOLILLAS PLANAS"}
+{"cat": "271116", "prod": "27111605", "t": "Picos PACK DE 10 PUNTAS DE SEGURIDAD TIBURON SIMPLE 1M LARGO X 2MM ESPESOR COLOR NEGRO"}
+{"cat": "311623", "prod": "31162312", "t": "Pasadores de montaje PICAPORTE CARCELERO NEGRO 20 CM PORTON ACERO CERROJO GRANDE 8"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFIL RECTANGULAR 20X50X6X3MM"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFIL RECTANGULAR 20X20X6X3MM"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFIL RECTANGULAR 20X25X6X3MM"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFIL RECTANGULAR 75X75X6X3MM"}
+{"cat": "111017", "prod": "11101712", "t": "Aleación ferrosa PLANCHA DE FIERRO (AC) 3 M X 1 M; ESPESOR 5 MM"}
+{"cat": "111017", "prod": "11101712", "t": "Aleación ferrosa PLANCHA DE FIERRO (AC) 3 M X 1 M; ESPESOR 3 MM"}
+{"cat": "111017", "prod": "11101712", "t": "Aleación ferrosa PLANCHA DE FIERRO (AC) 3 M X 1 M; ESPESOR 0,3 MM"}
+{"cat": "111017", "prod": "11101704", "t": "Acero TIRAS DE PLETINAS DE ACERO (AC) 50X5X6M"}
+{"cat": "111017", "prod": "11101712", "t": "Aleación ferrosa FIERRO BARRA PLANA LAMINADA EN CALIENTE ACERO 3X50MM 6M"}
+{"cat": "111017", "prod": "11101712", "t": "Aleación ferrosa FIERRO A-63 ESTRIADO 10MM X 6M"}
+{"cat": "301216", "prod": "30121601", "t": "Asfalto ASFALTO CORRUGADO IMPERMEABILIZANTE TECHUMBRE FLEX 40 M2"}
+{"cat": "311620", "prod": "31162002", "t": "Clavos de sombrerete CLAVOS 5\""}
+{"cat": "311620", "prod": "31162002", "t": "Clavos de sombrerete CLAVOS 4\""}
+{"cat": "311620", "prod": "31162002", "t": "Clavos de sombrerete CLAVO CORRIENTE 3\" BOLSA 2.5 KG"}
+{"cat": "311620", "prod": "31162002", "t": "Clavos de sombrerete CLAVO CORRIENTE 4\" BOLSA DE 2.5 KG"}
+{"cat": "311620", "prod": "31162002", "t": "Clavos de sombrerete CLAVO CORRIENTE 3\" (CAJA 25 KG)"}
+{"cat": "311620", "prod": "31162002", "t": "Clavos de sombrerete CLAVO CORRIENTE 4\" (CAJA 25 KG)"}
+{"cat": "111216", "prod": "11121603", "t": "Troncos PINO DIMENSIONADO VERDE 2X2 3,2 M"}
+{"cat": "111216", "prod": "11121603", "t": "Troncos PINO DIMENSIONADO VERDE 2X3 3,2 M"}
+{"cat": "111216", "prod": "11121611", "t": "Tablero de partículas TERCIADO ESTRUCTURAL PINO 18 MM 122X244 CM"}
+{"cat": "422417", "prod": "42241703", "t": "Soportes de rodilla con goznes, bisagras o refuerzos para rodilla PARES DE POMELES 1 PULGADA DE DIAMETRO; ACERO AL CARBONO"}
+{"cat": "312117", "prod": "31211701", "t": "Esmaltes ESMALTE DORADO"}
+{"cat": "312117", "prod": "31211701", "t": "Esmaltes ESMALTE ALUMINIO EN TARRO DE 1 LITRO"}
+{"cat": "111017", "prod": "11101712", "t": "Aleación ferrosa TIRAS DE FIERRO ESTRIADO 10MM"}
+{"cat": "111017", "prod": "11101712", "t": "Aleación ferrosa TIRAS DE FIERRO ESTRIADO 12MM"}
+{"cat": "111216", "prod": "11121611", "t": "Tablero de partículas PLANCHAS DE TERCIADO LISO 12MM"}
+{"cat": "311616", "prod": "31161601", "t": "Pernos de anclaje PERNOS DE ACERO GALVANIZADO HEXAGONAL 3/4\" X 8\" DE LARGO ANCLAJE"}
+{"cat": "312119", "prod": "31211910", "t": "Mitones GUANTES PARA SOLDADOR"}
+{"cat": "311627", "prod": "31162702", "t": "Ruedas RUEDA PARA PORTON CON BASE DIAMETRO 60MM"}
+{"cat": "391214", "prod": "39121410", "t": "Tableros de Bornes TABLERO SOBREPUESTO METALICO 500X400X200MM, IP65 INCLUYE PLACA DE MONTAJE"}
+{"cat": "391215", "prod": "39121501", "t": "Interruptores de seguridad INTERRUPTOR AUTOMATICO 2X20A 6/10KA RUTURA LEGRAND"}
+{"cat": "391215", "prod": "39121501", "t": "Interruptores de seguridad INTERRUPTOR AUTOMATICO 1X16A 6/10KA RUTURA LEGRAND"}
+{"cat": "391215", "prod": "39121501", "t": "Interruptores de seguridad INTERRUPTOR AUTOMATICO 1X10A 6/10KA RUTURA LEGRAND"}
+{"cat": "391215", "prod": "39121501", "t": "Interruptores de seguridad INTERRUPTOR DIFERENCIAL 2X25A 30MA LEGRAND"}
+{"cat": "321016", "prod": "32101615", "t": "Tecnología MOS bipolar (BIMOS) REPARTIDOR BIPOLAR ESCALONADO 80A"}
+{"cat": "441032", "prod": "44103201", "t": "Reloj de control RELOJ CONTROL HORARIO CON RESERVA DE MARCHA 1 MODULOS, 16A"}
+{"cat": "391214", "prod": "39121410", "t": "Tableros de Bornes BORNERA REPARTIDORA AISLADA VERDE 8 CONEXIONES"}
+{"cat": "261216", "prod": "26121628", "t": "Cables blindados CORDON RV-K 3 X 2.5 MM"}
+{"cat": "421418", "prod": "42141803", "t": "Cables o alambres de plomo para electroterapia EVAFLEX 2.5 MM BLANCO"}
+{"cat": "261216", "prod": "26121628", "t": "Cables blindados EVAFLEX 2.5 MM ROJO"}
+{"cat": "261216", "prod": "26121628", "t": "Cables blindados EVAFLEX 2.5 MM VERDE"}
+{"cat": "391116", "prod": "39111608", "t": "Alumbrado de zonas residenciales LUMINARIA LED TIPO COLONIAL MOD. SIRIUS O EQUIVALENTE TECNICO COMPROBABLE IP65, IK08, 60W, 2700K, CUMPLE DS 01"}
+{"cat": "391212", "prod": "39121202", "t": "Canalización eléctrica CONDUIT AC GALV. 3/4\" X 3MTS ANSI C80-1"}
+{"cat": "391212", "prod": "39121202", "t": "Canalización eléctrica CONDUIT EMT 20MM MAS ACCESORIOS DE MONTAJE"}
+{"cat": "391217", "prod": "39121708", "t": "Din riel RIEL DIN TIPO OMEGA 1 MT"}
+{"cat": "391214", "prod": "39121425", "t": "Separador de tablero de bornes BORNE VIKINGS 2,5 MM2, 32A"}
+{"cat": "391214", "prod": "39121425", "t": "Separador de tablero de bornes BORNE VIKINGS 2,5 MM2, 32A"}
+{"cat": "391213", "prod": "39121303", "t": "Cajas eléctricas CAJA METALICA CUADRADA 100X100X65MM CON EMPAQUETADURA DE GOMA"}
+{"cat": "391217", "prod": "39121708", "t": "Din riel RIEL RUC 1MT 42X42MM GALVANIZADO"}
+{"cat": "311617", "prod": "31161718", "t": "Tuercas de fiador TUERCA ROMBOIDA CON RESORTE 3/8\" CON PERNOP 3/8\" GALVANIZADO"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFILES RECTANGULARES 50X50X3"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFILES CUADRADOR 25X25X2"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFILES CUADRADOS 40X40X3"}
+{"cat": "422417", "prod": "42241703", "t": "Soportes de rodilla con goznes, bisagras o refuerzos para rodilla PARES DE POMELES 1. 1/2\" PULGADA DE DIAMETRO ACERO AL CARBONO"}
+{"cat": "312117", "prod": "31211701", "t": "Esmaltes ESMALTE SINTETICO TINETA SEMIBRILLANTE BLANCO"}
+{"cat": "312117", "prod": "31211701", "t": "Esmaltes ESMALTE SINTETICO TINETA SEMIBRILLANTE AMARILLO"}
+{"cat": "312117", "prod": "31211701", "t": "Esmaltes ESMALTE SINTETICO TINETA SEMIBRILLANTE AZUL"}
+{"cat": "312117", "prod": "31211701", "t": "Esmaltes ESCAMLTE SINTETICO TINETA SEMIBRILLANTE VERDE TREBOL"}
+{"cat": "312117", "prod": "31211701", "t": "Esmaltes ESCAMLTE SINTETICO TINETA SEMIBRILLANTE NEGRO"}
+{"cat": "312119", "prod": "31211906", "t": "Rodillos de pintar RODILLO CHIPORRO NATURAL 5X12 MM"}
+{"cat": "312119", "prod": "31211906", "t": "Rodillos de pintar RODILLO CHIPORRO NATURAL 5X18 MM"}
+{"cat": "271119", "prod": "27111909", "t": "Espátulas ESPATULA METALICA 3\" MANGO DE MADERA"}
+{"cat": "312119", "prod": "31211904", "t": "Brochas BROCHAS 2\" MADERA"}
+{"cat": "312119", "prod": "31211904", "t": "Brochas BROCHAS 4\" MADERA"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados Servicio de transporte de personal."}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos PRODUCCIÓN: “SHOW AÑO NUEVO JUNTO AL MAR, PICHILEMU 2027\""}
+{"cat": "432018", "prod": "43201803", "t": "Discos duros SSD 240 GB"}
+{"cat": "432018", "prod": "43201803", "t": "Discos duros SSD 480 GB"}
+{"cat": "411136", "prod": "41113642", "t": "Comprobador de circuitos Tester de red profesional"}
+{"cat": "271132", "prod": "27113201", "t": "Conjuntos generales de herramientas Herramienta de crimpeo"}
+{"cat": "261216", "prod": "26121609", "t": "Cable de redes Módulo RJ45 CAT6"}
+{"cat": "391214", "prod": "39121409", "t": "Conectores de cables eléctricos Conector RJ45 CAT6"}
+{"cat": "261216", "prod": "26121609", "t": "Cable de redes Cable UTP CAT6 100% cobre"}
+{"cat": "261216", "prod": "26121609", "t": "Cable de redes Patch Cord CAT6"}
+{"cat": "261216", "prod": "26121636", "t": "Cables de alimentación Cable alimentación IEC C5"}
+{"cat": "261216", "prod": "26121604", "t": "Cable para señales Cable HDMI 2.1"}
+{"cat": "801116", "prod": "80111606", "t": "Personal médico temporal El Hospital requiere la Contratación de Servicios de profesional médico especialista en anestesiología en beneficio del Hospital Clínico de Magallanes para cobertura de turnos."}
+{"cat": "432115", "prod": "43211507", "t": "Computadores de escritorio COMPUTADOR CON LICENCIA INCORPORADA"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados CONTRATACIÓN DEL SERVICIO DE TRASLADO DE PASAJEROS CITY TOUR DIRECCIÓN DE TURISMO PATRIMONIO Y CULTURA MUNICIPALIDAD DE TEMUCO."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Instalación de letras volumétricas de carácter turístico y representativo en las localidades de Rolecha, Lleguiman y Hualaihué Puerto"}
+{"cat": "141118", "prod": "14111815", "t": "Tarjetas promocionales SUMINISTRO TARJETAS  TIPO GIFCARD Y/O VALES CANJEABLES DE $25.000.- Y $50.000.- IVA INCLUIDO."}
+{"cat": "801015", "prod": "80101505", "t": "Asesorías en gestión estratégica Consultoría para el fortalecimiento de la gestión administrativa, financiera y operativa de la red de salud municipal de Puchuncaví, incluyendo diagnóstico, diseño, aplicación inicial, acompañamiento directivo y transferencia de herramientas de gestión."}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Se requiere Convenio de Suministro de Mantención Preventiva y Correctiva de los Equipos Médicos de los establecimientos de Salud de San Pedro de Atacama, por un periodo de 12 meses."}
+{"cat": "211116", "prod": "21111602", "t": "Suministros para piscicultura Flotadores de 2000x1000x500mm:\r\n\r\nFlotador Monoblock polietileno lineal 100% Virgen, UV, Sin inyección de EPS. Densidad Media/Baja, Alto Impacto Mono Block Espesor 6 mm + 15 a 20 mm PE Esp, color negro\r\n\r\n \r\n\r\nNota:\r\n-\tSe debe considerar entrega en Piscic"}
+{"cat": "851216", "prod": "85121607", "t": "Servicios psiquiátricos Ítem 1.1 - Consulta Psiquiátrica vía Telemedicina\t(600 prestaciones)"}
+{"cat": "851216", "prod": "85121607", "t": "Servicios psiquiátricos Ítem 1.2 - Consulta Psiquiátrica Presencial\t(270 prestaciones)"}
+{"cat": "851216", "prod": "85121602", "t": "Servicios de nefrología Ítem 2 - Horas Médico Especialista Nefrólogo para Dirección Médica de Unidad de Diálisis\t(572 horas referenciales, distribuidas en 11 horas semanales.)"}
+{"cat": "501015", "prod": "50101538", "t": "Verduras frescas CONVENIO DE COMPRA DE FRUTAS Y VERDURAS PARA PACIENTES HOSPITALIZADOS AÑO 2027."}
+{"cat": "921215", "prod": "92121504", "t": "Guardias de seguridad Se requiere empresa que ofrezca presencia efectiva de seguridad y control en los recintos de INIA Remehue en la ciudad de Osorno, X Región de Los Lagos, con el objetivo de monitorear el ingreso de personas, evitar o disminuir las posibilidades de ocurrenc"}
+{"cat": "721027", "prod": "72102702", "t": "Revestimiento, instalación o mantenimiento de suelos \tCONTRATO DE SUMINISTRO PARA LA EJECUCIÓN DE OBRAS MENORES Y AFINES PARA POSTAS RURALES Y CESFAM DE CHEPICA"}
+{"cat": "422715", "prod": "42271506", "t": "Monitores de oxígeno o suministros Servicio de Mantenimiento Correctivo y Mejora de Estación Criogénica de Oxigeno Medicinal"}
+{"cat": "721019", "prod": "72101903", "t": "Carpintería o chapistería de acabados PINTADO Y REPARACION DE PISCINA DE LA ESCUELA DE GRUMETES"}
+{"cat": "101113", "prod": "10111305", "t": "Fármacos veterinarios PROYECTO PLAN NACIONAL DE ESTERILIZACIONES RESPONSABILIDAD COMPARTIDA AÑO 2025, SEGÚN BASES ADJUNTAS"}
+{"cat": "711211", "prod": "71121119", "t": "Servicios de intervención en la tubería SUMINISTRO DE SERVICIOS DE REGULARIZACIÓN Y CERTIFICACIÓN DE INSTALACIONES DE GAS PARA\r\nLA OBTENCIÓN DE SELLO VERDE EN ESTABLECIMIENTOS EDUCACIONALES\r\nDEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA PUELCHE"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos EXA0110 Eco Doppler De Vasos Del Cuello"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos EXA0137\tEco Doppler Extremidades Inferiores Izquierda venoso o arterial"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos EXA0099\tEco Doppler Extremidades Inferiores Derecha venoso o arterial"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos EXA0282\tEco Doppler Renal"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos EXA0280\tEcografía Abdominal"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos EXA00150\tEcografía Partes Blandas"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos EXA0081\tResonancia Magnética Cardíaca en Adultos con Cardiopatías Congénitas Complejas"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos EXA0181\tResonancia Magnética Cardíaca en Adultos"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos EXA0281\tEcografía Pelvis Masculina"}
+{"cat": "781803", "prod": "78180303", "t": "Servicios de estacionamiento de vehículos Contratar la “CONCESIÓN DE EXPLOTACIÓN DE ESTACIONAMIENTOS DEL BORDE COSTERO, PERIODO ESTIVAL 2026-2027, COMUNA DE SANTO DOMINGO”, conforme a lo detallado en las Bases Técnicas (BT)"}
+{"cat": "422955", "prod": "42295507", "t": "Implantes ortopédicos o alambres quirúrgicos SUMINISTRO PLACA ARTRODESIS MTP"}
+{"cat": "432226", "prod": "43222619", "t": "Equipo de red de video Sistema de circuito cerrado de televisión (CCTV) robusto y de última generación, es una necesidad crítica y prioritaria para mitigar riesgos, según bases de licitación."}
+{"cat": "851015", "prod": "85101503", "t": "Servicios de consulta médica VALOR TOTAL UNITARIO POR CONSULTA MÉDICA OFTALMOLOGÍA"}
+{"cat": "851015", "prod": "85101503", "t": "Servicios de consulta médica VALOR TOTAL UNITARIO POR CONSULTA DE GINECOLOGÍA ONCOLÓGICA"}
+{"cat": "851015", "prod": "85101503", "t": "Servicios de consulta médica VALOR TOTAL UNITARIO POR CONSULTA DE GINECOLOGÍA ONCOLÓGICA"}
+{"cat": "851015", "prod": "85101503", "t": "Servicios de consulta médica VALOR TOTAL UNITARIO POR CONSULTA DE CARDIOLOGIA"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias Renovación y adquisición de 184 Licencias Adobe Creative Cloud for Enterprise all apps o equivalentes"}
+{"cat": "422215", "prod": "42221504", "t": "Catéteres intravenosos periféricos para uso general ADQUISICION DE CATETERES VENOSOS"}
+{"cat": "781022", "prod": "78102205", "t": "Servicio de mensajería SERVICIOS DE COURIER: PARA EL ENVÍO DE SOBRES, ENCOMIENDAS Y CARTAS\r\nCERTIFICADAS DE LA SEREMI DE SALUD REGION DE LOS RIOS AÑO 2027"}
+{"cat": "701115", "prod": "70111502", "t": "Servicios de poda de plantas o arbustos ornamentales CONVOCA A LICITACIÓN PÚBLICA Y DESIGNA\r\nCOMISIÓN EVALUADORA POR EL:\r\n“Servicio de Mantención de Plantas y Maceteros\r\nInteriores para la SEC”."}
+{"cat": "701416", "prod": "70141605", "t": "Servicios integrados de gestión de plagas SERV. DESRATIZACION Y CONTROL DE PLAGAS EDIF. BIOCLIMATICO Y VACUNATORIO SEREMI SALUD DE MAGALLANES, PERIODO ENE.27 A DIC.28. DEBE INGRESAR VALOR NETO TOTAL DEL SERVICIO REQUERIDO Y COMPLETAR EN SU TOTALIDAD Y ADJUNTAR OBLIGATORIAMENTE EL ANEXO N°2 "}
+{"cat": "801017", "prod": "80101703", "t": "Consultorías para estandarización de especificaciones ELABORACION DE AVANCE DE PLAN DE CIERRE Y RECUPERACION DE EX VERTEDERO TOCOPILLA"}
+{"cat": "432115", "prod": "43211501", "t": "Servidores Servidor rackeable para Active Directory"}
+{"cat": "432115", "prod": "43211501", "t": "Servidores Servidor rackeable para Transparencia"}
+{"cat": "432115", "prod": "43211501", "t": "Servidores Servidor rackeable para Reloj Control"}
+{"cat": "432115", "prod": "43211501", "t": "Servidores Servidor rackeable de alta capacidad"}
+{"cat": "432226", "prod": "43222619", "t": "Equipo de red de video Sistema de videowall con 4 monitores profesionales de 55 pulgadas"}
+{"cat": "241020", "prod": "24102004", "t": "Estanterías para almacenaje SISTEMA DE ALMACENAMIENTO TIPO RACK Y/O\r\nMINI RACK"}
+{"cat": "921217", "prod": "92121702", "t": "Mantenimiento de alarmas contra incendios Servicio de Mantención Preventiva, Correctiva y mejoramiento de Sistemas de Seguridad, CCTV y Alarmas contra incendios del edificio de Nivel Central del Ministerio de Bienes Nacionales, año 2027"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV37-0058 Aparato ortopédico acrílico transparente"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV37-0059 Aparato estampado termoplástico rígido"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia Dispositivos de Avance Mandibular"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV17-0007 Botón de Nance"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV17-0008 Disyuntor con tornillo HYRAX"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV17-0020 Disyuntor con tornillo FISHER"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV17-0009 Contención removible tipo HAWLEY"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV17-0021 Contención estampada rígida (1.5/2mm)"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV17-0010 Aparato funcional"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV17-0011 Aparato para máscara tracción frontal"}
+{"cat": "851220", "prod": "85122005", "t": "Servicios de ortodoncia SV17-0012 Aparato removible activo"}
+{"cat": "821016", "prod": "82101603", "t": "Publicidad en Internet El presente proceso tiene por objeto convocar a las personas naturales o jurídicas a participar en la licitación para el “SERVICIO DE PUBLICIDAD PARA REDES” para la contratación del servicio de difusión de publicidad en redes digitales, concentrando su co"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico Servicio de Un profesional médico"}
+{"cat": "801015", "prod": "80101506", "t": "Asesorías en diseño organizacional CERTIFICACIÓN DE INSTALACIONES DE GAS PARA ESTABLECIMIENTOS DE SALUD"}
+{"cat": "811518", "prod": "81151806", "t": "Exploración submarina ADQUISICIÓN DE UN (1) MINI VEHÍCULO DE OPERACIÓN REMOTA (MINIROV) PARA LA POLICÍA MARÍTIMA"}
+{"cat": "721025", "prod": "72102506", "t": "Trabajos de acústica Mejoramiento acústico de la Sala Banda Municipal de Osorno. Incluye suministro e instalación de paneles, trampas de bajos, cortinas acústicas, revestimientos e iluminación, además de adecuaciones interiores según EETT y planimetría."}
+{"cat": "251015", "prod": "25101507", "t": "Camiones ligeros o vehículos de deporte de utilidad ADQUISICIÓN DE CAMIONETAS, 4X4 Y 4X2, PROYECTO QUELLÓN SEGURO"}
+{"cat": "721315", "prod": "72131501", "t": "Construcción de edificios y departamentos MEJORAMIENTO SISTEMA ELÉCTRICO EDIFICIO CONSISTORIAL."}
+{"cat": "721021", "prod": "72102103", "t": "Servicios de exterminación o fumigación "}
+{"cat": "721016", "prod": "72101601", "t": "Instalación o reparación de techos TRABAJOS VARIOS EN VV.FF. ALTO MANDO GRUPO 6 PRECAF 2/2026 CENTAURO 19, PROCYON 27 Y CRUZ DEL SUR 10"}
+{"cat": "721024", "prod": "72102402", "t": "Servicios de pintura de interiores TRABAJOS VARIOS EN VV.FF. ALTO MANDO PRECAF 22026 GRUPO 5 RIGEL 6, BETELGEUSE 4, FOMALHAUT 29 Y ANTARES 1"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 1\tBMANT-4906\tCILINDRO DE GAS DE 600 N\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t10"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 2\tBMANT-4907\tBOMBA DE ELEVACION DE FLUJO CONSTANTE\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t8"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 3\tBMANT-4908\tRESORTE EXTERIOR\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t40"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 4\tBMANT-4909\tCABLE DE ASISTENCIA DE BARANDA\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t12"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 5\tBMANT-4910\tCOLUMNA CENTRAL CON TOPE (9 PULGADAS)\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t2"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 6\tBMANT-4911\tCONJUNTO DE RUEDA MOLDEADA DE 5,75 PULGADAS\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t2"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 7\tBMANT-4912\tBARRA DE ACOPLAMIENTO (CORTA)\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t1"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 8\tBMANT-4913\tSOPORTE PARA CILINDRO DE GAS\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t2"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 9\tBMANT-4914\tCUBIERTA DE BARANDILLA LATERAL : PARTE SUPERIOR (HEMBRA)\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t2"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 10\tBMANT-4915\tCUBIERTA PERFORADA PARA BARANDILLA LATERAL\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t2"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 11\tBMANT-4916\tCUBIERTA DE BARANDILLA LATERAL : PARTE INFERIOR (HEMBRA)\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t2"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 12\tBMANT-4917\tCUBIERTA DE BARANDILLA LATERAL: PARTE INFERIOR (MACHO)\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t2"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 13\tBMANT-4918\tMANILLA\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t4"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 14\tBMANT-4919\tSOPORTE DE RODAMIENTOS (MOLDEADO)\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t4"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 15\tBMANT-4920\tBARRA DE FRENO\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t2"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 16\tBMANT-4921\tPEDAL DE FRENO (TIPO MARIPOSA)\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t3"}
+{"cat": "561015", "prod": "56101513", "t": "Cunas o accesorios 17\tBMANT-4922\tPOLEA DEL SISTEMA DE ASISTENCIA (CABLE DE BARANDA)\tUNIDAD\tSTRAYKER\tFL19H\tCUNA PEDIATRICA\t30"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados SERVICIO DE TRANSPORTE EN BUSES, SEGÚN LO ESTABLECIDO EN LAS BASES DE LICITACIÓN ADJUNTAS."}
+{"cat": "801616", "prod": "80161602", "t": "Servicios de inventariado o recepción de materiales e insumos 222-1074 AGUJAS DE EBUS, ACERO QUIRURJICO Y ESTILETE DE NITINOL, DISEÑO DE PUNTA DE AGUJA CON HOYUELOS PARA UNA ECOGENICIDAD EFICIENTE, ESTERILES, CERTIFICADAS, DESECHABLES"}
+{"cat": "801616", "prod": "80161602", "t": "Servicios de inventariado o recepción de materiales e insumos 222-1075 BALONES DE EBUS, DESECHABLE, CERTIFICADOS"}
+{"cat": "421616", "prod": "42161601", "t": "Kits o sets de administración de hemodiálisis o accesorios EQUIPO DE ADMINISTRACIÓN DE SOLUCIÓN ALTO FLUJO PARA HEMODIALISIS\r\nCódigo: 2102807 SE REQUIERE MUESTRA\r\n"}
+{"cat": "411133", "prod": "41113306", "t": "Analizadores de cloro CINTAS REACTIVAS PARA MEDICION RESIDUAL DE CLORO Y ÁCIDO PERACÉTICO\r\nCódigo: 2102648 SE REQUIERE MUESTRA\r\n\r\n\r\n"}
+{"cat": "411133", "prod": "41113306", "t": "Analizadores de cloro CINTAS REACTIVAS PARA DETERMINAR CONCENTRACIÓN ÁCIDO\r\nPERACÉTICO EN SOLUCIÓN DESINFECTANTE\r\nCódigo: 2102649\r\nSE RQUIERE MUESTRA"}
+{"cat": "421415", "prod": "42141502", "t": "Palitos con casquillo de fibra TORULAS ESTERILES\r\nCÓDIGO 2109705  SE REQUIERE MUESTRA"}
+{"cat": "432117", "prod": "43211711", "t": "Escáner SERVICIO ARRIENDO DE ESCÁNER"}
+{"cat": "301815", "prod": "30181504", "t": "Lavamanos LAVAMANOS EMPOTRADO FORMA RECTANGULAR LOZA 81.3X17X46 CM BLANCO"}
+{"cat": "301815", "prod": "30181504", "t": "Lavamanos MUEBLE VANITORIO 50X40 CM GRIS MDF LAVAMANOS + GRIFERÍA M"}
+{"cat": "111216", "prod": "11121610", "t": "Maderas duras CUBIERTA POSTFORMADA 62X240 CM DE MELAMINA QUARSITE"}
+{"cat": "111216", "prod": "11121611", "t": "Tablero de partículas MELAMINA AWOURA 15 MM 183X250 CM"}
+{"cat": "111216", "prod": "11121611", "t": "Tablero de partículas TAPACANTO PVC AWOURA 19X1,5MM 100MT ROLLO"}
+{"cat": "311623", "prod": "31162309", "t": "Estantes de montaje SET 10 BISAGRAS RECTAS CIERRE NORMAL 35 MM PARA MUEBLES"}
+{"cat": "311623", "prod": "31162309", "t": "Estantes de montaje BISAGRA SEMICURVA 35 MM CON CIERRE SUAVE CLIP 2 UNIDADES CON TORNILLOS"}
+{"cat": "301036", "prod": "30103604", "t": "Revestimiento o láminas de madera WALL PANEL CALACATA 120X240 CM BLANCO MARMOL 2.88 M2"}
+{"cat": "312016", "prod": "31201613", "t": "Adhesivo re-usable PACK X3 SELLO PATE POLIURETANO PU40 600ML BLANCO"}
+{"cat": "312016", "prod": "31201606", "t": "Calafateos PISTOLA CALAFATERA ALUMINIO 15 PULGADAS PROFESIONAL PREMIUM"}
+{"cat": "321115", "prod": "32111503", "t": "Diodos emisores de luz (LED) PANEL LED SOBREPUESTO CUADRADO 24W CÁLIDO (LUZ CALIDA)"}
+{"cat": "561015", "prod": "56101528", "t": "Plantas artificiales Planta Artificial Dracenea 91 cm Verde"}
+{"cat": "561015", "prod": "56101528", "t": "Plantas artificiales Planta Artificial Ficus 126 cm Verde"}
+{"cat": "561015", "prod": "56101528", "t": "Plantas artificiales Planta Artificial Palmera 120 cm Verde"}
+{"cat": "561015", "prod": "56101528", "t": "Plantas artificiales Planta Artificial Sansevieria 70 cm Verde"}
+{"cat": "561015", "prod": "56101528", "t": "Plantas artificiales Planta Decorativa Verde de Hojas Alargadas con Macetero Negro 48 cm"}
+{"cat": "471115", "prod": "47111502", "t": "Lavadoras tipo lavandería HIDROLAVADORA KARCHER K4 O EQUIVALENTE."}
+{"cat": "471216", "prod": "47121602", "t": "Aspiradoras ASPIRADORA POLVO AGUA KARCHER WD 11 O EQUIVALENTE TÉCNICO"}
+{"cat": "441017", "prod": "44101709", "t": "Conjuntos de espejos ESPEJO BAÑO DE HOMBRES 2,30 X70 CM"}
+{"cat": "441017", "prod": "44101709", "t": "Conjuntos de espejos ESPEJO BAÑO DE MUJERES 1,25 X70 CM"}
+{"cat": "491215", "prod": "49121502", "t": "Colchones de espuma COLCHONES DE 1 PLAZA CIC O EQUIVALENTE"}
+{"cat": "104000", "prod": "104101001", "t": "Licitación Pública de Obra MINVU Licitación Pública de Obra MINVU"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CONSTRUCCIÒN SEDE SOCIAL SECTOR MEDIA LUNA LAS PALMAS, COMUNA DE PETORCA"}
+{"cat": "511421", "prod": "51142121", "t": "Diclofenaco DICLOFENACOSODICO\r\nSUPOSITORIO 12,5 MG"}
+{"cat": "511018", "prod": "51101815", "t": "Nistatina NISTATINA ÓVULO 100.000 U"}
+{"cat": "511018", "prod": "51101815", "t": "Nistatina NISTATINA 100.000 U.I/G UNGÜENTO\r\nTUBO 10 A 15 G"}
+{"cat": "511618", "prod": "51161812", "t": "Combinación clorfeniramina-acetaminofeno PARACETAMOL SUPOSITORIOS 125 MG"}
+{"cat": "511415", "prod": "51141517", "t": "Gabapentina PREGABALINA 75 MG"}
+{"cat": "511716", "prod": "51171630", "t": "Aceite mineral VASELINA AZUFRADA POMADA"}
+{"cat": "511416", "prod": "51141618", "t": "Clorhidrato de fluoxetina VENLAFAXINA 75 MG"}
+{"cat": "721028", "prod": "72102802", "t": "Restauración de edificios, casas, señales o monumentos servicio de obras menores, mantención y reparación, según requerimiento, de viviendas fiscales dependientes de la Zona de Bienestar Antofagasta, en la ciudad de Calama, desde el 01ENE2027 hasta el 31DIC2027."}
+{"cat": "502022", "prod": "50202206", "t": "Alcohol o licores CRTC SUMINISTRO DE BEBIDAS ALCOHOLICAS, POR LINEAS, A REQUERIMIENTO. LINEA N°1 LICORES MONTO TOTAL DISPINIBLE $10.000.000.- IVA E ILA / INCLUIDO."}
+{"cat": "502022", "prod": "50202206", "t": "Alcohol o licores CRTC SUMINISTRO DE BEBIDAS ALCOHOLICAS, POR LINEAS, A REQUERIMIENTO. LINEA N°2 CERVEZAS MONTO TOTAL DISPINIBLE $9.000.000.- IVA E ILA / INCLUIDO."}
+{"cat": "502022", "prod": "50202206", "t": "Alcohol o licores CRTC SUMINISTRO DE BEBIDAS ALCOHOLICAS, POR LINEAS, A REQUERIMIENTO. LINEA N°3 VINOS MONTO TOTAL DISPINIBLE $11.000.000.- IVA E ILA / INCLUIDO."}
+{"cat": "391212", "prod": "39121202", "t": "Canalización eléctrica HABILITACION PUNTOS DE ENERGIA EQUIPOS DE CLIMATIZACION"}
+{"cat": "761215", "prod": "76121501", "t": "Recolección, destrucción, transformación o eliminación de basuras Contrato para SERVICIO DE RETIRO, TRANSPORTE Y DISPOSICIÓN FINAL DE RESIDUOS PELIGROSOS Y ESPECIALES, LOS ÁNGELES, de acuerdo a lo estipulado en las bases adjuntas."}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos El Servicio de SSMSO, requiere un “Servicio de transporte para equipos del Sistema Intersectorial del SSMSO, para visitas domiciliarias”, conforme a las condiciones y especificaciones técnicas establecidas en las presentes Bases."}
+{"cat": "511419", "prod": "51141913", "t": "Clormezanona CLORPROMAZINA 25MG/2ML AMPOLLA"}
+{"cat": "512015", "prod": "51201504", "t": "Tacrolimo TACROLIMUS 0.03% UNGUENTO"}
+{"cat": "511419", "prod": "51141916", "t": "Lorazepam LORAZEPAM 4MG/2ML AMPOLLA"}
+{"cat": "511417", "prod": "51141702", "t": "Haloperidol HALOPERIDOL 5MG COMPRIMIDO"}
+{"cat": "512412", "prod": "51241228", "t": "Ácido láctico ACIDO LACTICO 16.7%/ACIDO SALICILICO 16.7% SOLUCION TOPICA"}
+{"cat": "731017", "prod": "73101701", "t": "Servicios de producción de medicamentos o medicinas DAPAGLIFLOZINA 10MG COMPRIMIDO"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles \"READECUACIÓN DISEÑO ARQUITECTURA, INGENIERIA Y ESPECIALIDADES REPOSICIÓN POSTA DE SALUD RURAL CUMBRE ALTA, COMUNA DE LOS MUERMOS\" COD.BIP: 40024945-0"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles REQUIERE CONTRATAR LOS SERVICIOS DE “AMPLIACIÓN RED DE MONITOREO AGUAS SUBTERRÁNEAS. DIRECCIÓN GENERAL DE AGUAS. REGIÓN DE ANTOFAGASTA"}
+{"cat": "721023", "prod": "72102305", "t": "Servicios de reparación, mantenimiento o reparación de aire acondicionado El SSMSO” requiere efectuar los Servicios de Mantenimiento Preventivo, Correctivo y la Adquisición de Equipos de Climatización."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CORRESPONDE AL LLAMADO A LICITACION PUBLICA PARA EJECUCIÓN DEL PROYECTO \"CONSTRUCCION PLAZA REMOLINO\""}
+{"cat": "801116", "prod": "80111618", "t": "Servicios temporales de construcción Según bases especiales adjuntas"}
+{"cat": "211015", "prod": "21101501", "t": "Arados Rastra de 18 Discos"}
+{"cat": "271120", "prod": "27112014", "t": "Segadora de césped Segadora"}
+{"cat": "221015", "prod": "22101518", "t": "Rastrillos elevadores Rastrillo Hilerador"}
+{"cat": "251019", "prod": "25101901", "t": "Tractores agrícolas Enfardadora"}
+{"cat": "251019", "prod": "25101901", "t": "Tractores agrícolas Tractor"}
+{"cat": "211021", "prod": "21102101", "t": "Máquinas agrícolas de briquetaje o de arrojar Carro  agrícola 5.000 kilos"}
+{"cat": "211021", "prod": "21102101", "t": "Máquinas agrícolas de briquetaje o de arrojar Abonadora"}
+{"cat": "901115", "prod": "90111501", "t": "Hoteles Servicio de establecimientos de alojamientos temporales, conforme a las bases administrativas, técnicas y anexos aprobados mediante Decreto N°11.050 de 2026."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de aseo, desinfección,\r\nsanitización y aromatización para las dependencias de\r\nla Dirección Nacional y bodega central."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios servicio de aseo, estafeta y sanitización de sus dependencias en la Comuna de Valdivia, ubicadas en:\r\n•\tCalle Chacabuco 700.\r\n•\tCalle García Reyes 270-A y B.\r\n•\tCalle Independencia 549.\r\n"}
+{"cat": "831116", "prod": "83111602", "t": "Comunicación por satélite o terrestre Contratación del Servicio de Georreferenciación Satelital"}
+{"cat": "801116", "prod": "80111606", "t": "Personal médico temporal VER FORMULARIO N°6"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales THIMOGLOBULINA 25 MG, FRASCO AMPOLLA \r\n(COD.INT.40400070020)\r\n"}
+{"cat": "511015", "prod": "51101542", "t": "Ciprofloxacina MOXIFLOXACINO 400 MG  SOLUCION INYECTABLE\r\n(COD .INT. 40400060108)\r\n"}
+{"cat": "422725", "prod": "42272501", "t": "Aparatos de anestesia con gas ABSORBENTE ANHIDRICO (CAL SODADA) \r\n(COD. INT. 040400010041)\r\n"}
+{"cat": "221015", "prod": "22101513", "t": "Excavadoras de cuchara de arrastre MAQUINARIA PESADA"}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones CONCESIÓN ESPACIOS PÚBLICOS PARA VENTA DE PÓLIZAS DE SEGUROS OBLIGATORIOS DE ACCIDENTES PERSONALES (S.O.A.P.), EN LA COMUNA DE LA REINA."}
+{"cat": "411161", "prod": "41116103", "t": "Controles de calidad, calibradores o normativas de banco de sangre 321030004 MICROCUBETAS PARA CONTROL DE PARÁMETRO DE HEMOGLOBINA"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Se requiere contratar el servicio para la Reposición de la estación Médico Rural de Boroa Norte de la comuna de Toltén"}
+{"cat": "432323", "prod": "43232301", "t": "Software de clasificación o categorización SISTEMAS ELECTRÓNICOS DE ADMINISTRACIÓN Y GESTIÓN DE PROCESOS DE ATENCIÓN PARA PACIENTES AMBULATORIOS."}
+{"cat": "801016", "prod": "80101601", "t": "Estudios de factibilidad Monto total neto de servicios de validación técnica de compromisos de gestión 2026, de instituciones públicas."}
+{"cat": "721023", "prod": "72102302", "t": "Instalación, reparación o mantenimiento de sistemas de calefacción SERVICIO ANUAL DE MANTENIMIENTO PREVENTIVO DE TERMOACULADORES DE CALOR DE TRIBUNALES DE LA REGION DE AYSEN"}
+{"cat": "781316", "prod": "78131603", "t": "Bodegaje de muebles o mobiliario ARRENDAMIENTO DE BODEGA EXTERNA PARA MOBILIARIO DE LA CÁMARA DE DIPUTADOS DE CHILE, INGRESAR VALOR NETO MENSUAL AL PORTAL"}
+{"cat": "422951", "prod": "42295123", "t": "Máquinas quirúrgicas de succión, extractores de vacío, aspiradoras quirúrgicas ultrasónicas o reguladoras o accesorios ARRIENDO DE KIT DE ASPIRACIÓN DISECTOR ULTRASÓNICO"}
+{"cat": "511516", "prod": "51151616", "t": "Atropina 102060004 ATROPINA-PAPAVERINA 0,5/40 MG CM"}
+{"cat": "511716", "prod": "51171622", "t": "Fosfato sódico 102060005 BIFOSFATO-FOSFATO DE SODIO (ENEMA ADULTO) 133 ML"}
+{"cat": "511716", "prod": "51171622", "t": "Fosfato sódico 102060006 BIFOSFATO-FOSFATO DE SODIO (ENEMA PEDIATRICO) 66-67 ML"}
+{"cat": "511617", "prod": "51161703", "t": "Budesonida 102060007 BUDESONIDA MICROGRANULOS GASTRORESISTENTES 3 MG"}
+{"cat": "511719", "prod": "51171913", "t": "Trihidrato magnésico de esomeprazol 102060013 ESOMEPRAZOL 40 MG"}
+{"cat": "511719", "prod": "51171902", "t": "Famotidina 102060015 FAMOTIDINA 40 MG CM"}
+{"cat": "511919", "prod": "51191905", "t": "Suplementos vitamínicos 102030062 LACTOBACILUS REUTERI SOL GOTA ORAL FC 5 ML"}
+{"cat": "511716", "prod": "51171605", "t": "Lactulosa 102060016 LACTULOSA 65-67% SOL 1000 ML"}
+{"cat": "511716", "prod": "51171605", "t": "Lactulosa 102060017 LACTULOSA 65-67% SOL 200 ML"}
+{"cat": "511717", "prod": "51171702", "t": "Hidrocloruro de loperamida 102060021 LOPERAMIDA 2 MG CM"}
+{"cat": "511719", "prod": "51171911", "t": "Sucralfato 102060022 MESALAZINA 1000 MG SUP"}
+{"cat": "201023", "prod": "20102305", "t": "Vehículos de servicio ADQUISICION DE CAMIONETA 4X4 EQUIPADA PARA GESTION DE RIESGOS, SEGUN BASES DE LICITACION"}
+{"cat": "201023", "prod": "20102305", "t": "Vehículos de servicio El objetivo de la presente licitación es adquirir una ambulancia tipo AEB 4x2, equipada y habilitada conforme a la normativa chilena vigente, destinada a fortalecer la flota de la Dirección de Salud Municipal de Bulnes. El vehículo deberá contar con compa"}
+{"cat": "512015", "prod": "51201516", "t": "Globulina antilinfocítica o inmunoglobulina de la membrana del linfocito Timoglobulina polvo para solución para perfusión 25 mg Frasco Ampolla (262P292)"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Arica y Parinacota"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Tarapacá"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Antofagasta"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Atacama"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Coquimbo"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Metropolitana"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR O'Higgins"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Maule"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Ñuble"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Bio Bio"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo DR Araucanía"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo Los Ríos"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo Los Lagos"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles EJECUCIÓN OBRA “CONSTRUCCIÓN PLAZA PÚBLICA DE BAJO SOGA, COMUNA DE HUARA”."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles EJECUCIÓN OBRA “CONSTRUCCIÓN PLAZA PÚBLICA DE PACHICA, COMUNA DE HUARA”."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles "}
+{"cat": "511815", "prod": "51181506", "t": "Insulina INSULINA CRISTALINA HUMANA 100 UI/ML (FRASCO AMPOLLA 10 ML)"}
+{"cat": "511818", "prod": "51181813", "t": "Estradiol ESTRADIOL 0,5 MG (GEL TÓPICO 35 G)"}
+{"cat": "511818", "prod": "51181811", "t": "Desogestrel y etinilestradiol ETINILESTRADIOL 0,03 + LEVONORGESTREL 0,15 MG (BLÍSTER DE 28 GRAGEAS O COMPRIMIDOS) (CADA BLISTER INCLUYE 21 PRINCíPIO ACTIVO Y 7 PLACEBO)"}
+{"cat": "511818", "prod": "51181805", "t": "Levonorgestrel LEVONORGESTREL 0.03 MG (BLÍSTER DE 35 COMPRIMIDOS)"}
+{"cat": "511818", "prod": "51181805", "t": "Levonorgestrel LEVONORGESTREL 2X75MG (IMPLANTE SUBCUTÁNEO)"}
+{"cat": "511818", "prod": "51181818", "t": "Progesterona MEDROXIPROGESTERONA 104 MG/0,65 ML (JERINGA PRELLENADA)"}
+{"cat": "511818", "prod": "51181818", "t": "Progesterona PROGESTERONA MICRONIZADA 100 MG (CÁPSULA ENVASADA EN BLISTER)"}
+{"cat": "851218", "prod": "85121805", "t": "Laboratorios de análisis de orina TEST RAPIDO DETERM DE EMBARAZO EN ORINA (LÁPIZ, CASETTE O MIDSTREAM)"}
+{"cat": "511815", "prod": "51181505", "t": "Glipizida VILDAGLIPTINA 50 MG (COMPRIMIDO RANURADO Y FRACCIONABLE ENVASADO EN BLISTER)"}
+{"cat": "461716", "prod": "46171610", "t": "Cámaras de seguridad "}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CONSTRUCCION AREA RECREATIVA CANINA COMUNA DE DIEGO DE ALMAGRO, SEGUN BASES ADMINISTRATIVAS Y ANTECEDENTES ADJUNTOS"}
+{"cat": "422948", "prod": "42294801", "t": "Endoscopios rígidos o accesorios o productos relacionados TORRE DE ENDOSCOPÍA GASTRO (según especificaciones técnicas detalladas en Afecta N°0108)"}
+{"cat": "411161", "prod": "41116134", "t": "Reactivos, soluciones o tinturas de biología molecular Exámenes Infectológicos de Biología Molecular: El oferente deberá indicar el valor total neto en el Formulario N°5 y cumplir íntegramente con todos los exámenes señalados en el punto 2.2 de las Bases Técnicas."}
+{"cat": "422016", "prod": "42201610", "t": "Instrumentos o sistemas de guiado quirúrgico de resonancia magnética (MRI) médica ARRIENDO DE EQUIPO NEURONAVEGADOR PARA PABELLON DE NEUROCIRUGIA. Según EETT adjunta."}
+{"cat": "701117", "prod": "70111706", "t": "Servicios de cuidado de céspedes Contar con un servicio de mantención de parques, con objeto de conservar de la mejor manera todas las áreas que componen el Parque Urbano Kaukari, contribuyendo así a mejorar el rol que tiene este espacio público frente a su entorno"}
+{"cat": "841315", "prod": "84131517", "t": "Seguro de viaje servicio de provisión de seguros de asistencia médica y/o en viajes, en caso de accidente, enfermedad, y/o en caso de muerte, para los becarios de los Programas de Cooperación Sur Sur en su componente de formación de capital humano de la AGCID"}
+{"cat": "721315", "prod": "72131501", "t": "Construcción de edificios y departamentos construcción de torres de iluminación en estadio Ñiquén"}
+{"cat": "141118", "prod": "14111803", "t": "Vales LINEA 1:Servicio de administración de transacciones electrónicas para el programa beca de alimentación de educación superior, BAES 2027, Zona Geográfica 1: Arica y Parinacota, Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso O´Higgins y Maule."}
+{"cat": "141118", "prod": "14111803", "t": "Vales LINEA 2:Servicio de administración de transacciones electrónicas para el programa beca de alimentación de educación superior, BAES 2027, Zona Geográfica 2: Ñuble, Biobío, Araucanía, Los Lagos, Los Ríos, Aysén y Magallanes."}
+{"cat": "141118", "prod": "14111803", "t": "Vales LINEA 3:Servicio de administración de transacciones electrónicas para el programa beca de alimentación de educación superior, BAES 2027, Zona Geográfica 3: Metropolitana"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CONSERVACIÓN LICEO ENRIQUE MOLINA GARMENDIA, CONCEPCIÓN"}
+{"cat": "811416", "prod": "81141605", "t": "Infraestructura de transporte Se requiere la contratación del servicio de Mantenimiento rutinario y conservación reactiva de la infraestructura Red metropolitana de movilidad de puntos de parada, comuna el Bosque."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles "}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales Contratación de servicios personales especializados para Ilustre Municipalidad de Rengo: Contador, según TTR y Bases Administrativas del proceso."}

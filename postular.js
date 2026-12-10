@@ -202,7 +202,7 @@
   function pedirCotizacion() {
     A.pintar(A.volver + "<h1>Tu cotización</h1><p><b>Paso 2:</b> sube la cotización que ya usas (foto, PDF o Word).</p>" +
       A.elegir("cot", "Elegir mi cotización") + '<button type="button" id="sin">No tengo cotización</button>' +
-      '<button type="button" id="otras">Cambiar las bases</button>', "Tu cotización");
+      '<button type="button" class="enlace" id="otras">Cambiar las bases</button>', "Tu cotización");
     document.getElementById("otras").addEventListener("click", function () { S.bases = []; pedirBases(); });
     A.alElegir("cot", async function (fs, aviso, turno) { await enviar(fs[0], aviso, turno); });
     document.getElementById("sin").addEventListener("click", async function () {
@@ -252,7 +252,7 @@
         (error ? '<p class="error" id="e">' + A.esc(error) + "</p>" : "") + '<button class="principal" type="submit">Seguir</button></form>' +
         (x.tipo === "requisito" ? '<button type="button" data-r="no">No cumplo esto</button>' : "");
     }
-    A.pintar('<button type="button" id="atras">← Atrás</button><p class="suave">Pregunta ' + (S.i + 1) + " de " + S.q.length + "</p><h1>" + A.esc(x.titulo) + "</h1>" +
+    A.pintar('<button type="button" class="volver" id="atras">← Atrás</button><p class="suave">Pregunta ' + (S.i + 1) + " de " + S.q.length + "</p><h1>" + A.esc(x.titulo) + "</h1>" +
       (x.ayuda ? "<p>" + A.esc(x.ayuda) + "</p>" : "") + boton, x.titulo);
     var avanzar = function (v) {
       responder(S.d, x.k, v);
@@ -296,7 +296,7 @@
       (d.recortado ? '<div class="nota ojo">Las bases son muy largas y no alcanzamos a leerlas completas. Revisa el final.</div>' : "") +
       '<p>Lo leyó una inteligencia artificial y puede equivocarse: compara con las bases.</p>' +
       '<button type="button" class="principal" id="crear">Crear mi cotización en PDF</button><div id="listo"></div>' +
-      '<button type="button" id="otra">Empezar de nuevo</button>', "Revisar");
+      '<button type="button" class="enlace" id="otra">Empezar de nuevo</button>', "Revisar");
     document.querySelectorAll("[data-cambiar]").forEach(function (b) {
       b.addEventListener("click", function () {
         var k = b.dataset.cambiar, p = k.split(".");
@@ -323,6 +323,7 @@
         (docs ? "<li>Junta estos documentos:<ul>" + docs + "</ul></li>" : "") +
         "<li>Entra a Mercado Público con tu propia clave y busca la compra" + (S.codigo ? " <b>" + A.esc(S.codigo) + "</b>" : "") + ".</li>" +
         "<li>Sube el PDF y los documentos, y presiona enviar antes del cierre.</li></ol>" + (S.codigo ? A.botonVoy(S.codigo) : "");
+      this.classList.remove("principal"); // ahora el protagonista es descargar
       el.scrollIntoView({ block: "start" });
     });
   }

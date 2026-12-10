@@ -101,7 +101,7 @@
   }
 
   function ayuda(mensaje) {
-    return '<a class="boton" href="' + WHATSAPP + encodeURIComponent(mensaje) + '" target="_blank" rel="noopener">Pedir ayuda por WhatsApp</a>';
+    return '<a class="boton enlace" href="' + WHATSAPP + encodeURIComponent(mensaje) + '" target="_blank" rel="noopener">Pedir ayuda por WhatsApp</a>';
   }
 
 
@@ -230,7 +230,7 @@
   }
   function avisoQuitadas(res) {
     var n = res.filter(function (x) { return quitada((x.d || x).codigo); }).length;
-    return n && !verQuitadas ? '<button type="button" id="verquitadas">Ver las que quitaste (' + n + ")</button>" : "";
+    return n && !verQuitadas ? '<button type="button" class="enlace" id="verquitadas">Ver las que quitaste (' + n + ")</button>" : "";
   }
   var verQuitadas = false;
   function activarQuitadas(repintar) {
@@ -246,13 +246,13 @@
       botonVoy: botonVoy, turno: function () { return turno; } }, d ? codigo : "", d ? legible(d.nombre) : "");
   }
 
-  var volverApto = '<button type="button" data-ir="">← Volver</button>';
+  var volverApto = '<button type="button" class="volver" data-ir="">← Volver</button>';
   function puertas() {
     pintar("<h1>¿Qué quieres hacer?</h1>" +
       '<button type="button" class="puerta" data-ir="radar"><b>Radar</b><span>Ver qué compra el Estado de lo que vendes. Sin registrarte.</span></button>' +
       '<button type="button" class="puerta" data-ir="apto"><b>Apto</b><span>Subir tu cotización y ver dónde puedes postular.</span></button>' +
       '<button type="button" class="puerta" data-ir="postular"><b>Postular</b><span>Tengo las bases de una compra: ayúdame a armar mi cotización.</span></button>' +
-      '<a class="boton" href="index.html#planes">Ver los planes</a><button type="button" data-ir="cuenta">Mi cuenta y mis días</button>' +
+      '<button type="button" class="enlace" data-ir="cuenta">Mi cuenta y mis días</button>' +
       ayuda("Hola, necesito ayuda para usar Apto."), "Comienzo");
   }
 
@@ -334,25 +334,25 @@
     var c = ciclo === "anio" ? "&ciclo=anio" : "";
     var activo = e && (e.plan === plan || (plan === "radar" && e.plan === "apto"));
     var pagar = '<button type="button" ' + (activo ? "" : 'class="principal" ') + 'data-ir="pagar=' + plan + c + '">' + (activo ? "Pagar más tiempo" : "Pagar por transferencia") + "</button>";
-    var cuerpo = "<h1>" + P.n + "</h1><p><b>" + P.t + "</b></p><p>" + P.d + "</p>";
+    var cuerpo = "<h1>" + P.n + '</h1><div class="tarjeta dest"><p><b>' + P.t + "</b></p><p>" + P.d + "</p>";
     var botones = "";
     if (plan === "gratis") {
       if (e && (e.plan === "radar" || e.plan === "apto")) cuerpo += '<div class="nota bien"><b>' + PLANES[e.plan].n + ": " + quedan(e.dias).toLowerCase() + ".</b></div>";
       else if (e && e.registrada) cuerpo += '<div class="nota ' + (e.restante ? "bien" : "ojo") + '"><b>Te quedan ' + e.restante + " de 5 revisiones.</b></div>";
       else if (e) botones += '<button type="button" class="principal" data-ir="rut">Activar mis 5 revisiones</button>';
       botones += '<button type="button"' + (e && !e.registrada && e.plan === "gratis" ? "" : ' class="principal"') + ' data-ir="radar">Buscar compras</button>';
-      if (!e) botones += '<button type="button" data-ir="plan=gratis&entrar=1">Entrar y ver mis revisiones</button>';
+      if (!e) botones += '<button type="button" class="enlace" data-ir="plan=gratis&entrar=1">Entrar y ver mis revisiones</button>';
     } else {
       if (activo) cuerpo += '<div class="nota bien"><b>' + quedan(e.dias) + " de " + PLANES[e.plan].n + ".</b><br>Termina el " + esc(diaMes(e.hasta)) + ".</div>";
       else if (e) cuerpo += '<div class="nota ojo"><b>Todavía no lo tienes activo.</b></div>';
       if (pedido) cuerpo += '<div class="nota">Recibimos tu comprobante. Se activa cuando llega el aviso del banco.</div>';
       if (activo) botones += '<button type="button" class="principal" data-ir="' + plan + '">' + (plan === "apto" ? "Ver dónde postular" : "Buscar compras") + "</button>";
       botones += e && e.plan === "apto" && plan === "radar" ? "" : pagar;
-      if (!e) botones += '<button type="button" data-ir="plan=' + plan + c + '&entrar=1">Ya pagué: ver mis días</button>';
-      else if (!activo) botones += '<button type="button" data-ir="radar">Buscar compras gratis</button>';
+      if (!e) botones += '<button type="button" class="enlace" data-ir="plan=' + plan + c + '&entrar=1">Ya pagué: ver mis días</button>';
+      else if (!activo) botones += '<button type="button" class="enlace" data-ir="radar">Buscar compras gratis</button>';
     }
-    pintar(volverApto + cuerpo + botones + (errorSesion || "") + ayuda("Hola, tengo una duda sobre el " + P.n + " de Apto.") +
-      '<a class="boton" href="index.html#planes">Ver todos los planes</a>', P.n);
+    pintar(volverApto + cuerpo + botones + "</div>" + (errorSesion || "") + ayuda("Hola, tengo una duda sobre el " + P.n + " de Apto.") +
+      '<a class="boton enlace" href="index.html#planes">Ver todos los planes</a>', P.n);
   }
 
   async function pantallaPago(plan, ciclo) {
@@ -374,9 +374,9 @@
     }
     var datos = [["Nombre", r.titular], ["RUT", r.rut], ["Banco", r.banco], [r.tipo, r.cuenta], ["Correo del destinatario", r.correo]];
     var opcion = function (id, texto) {
-      return '<button type="button" aria-pressed="' + (ciclo === id) + '"' + (ciclo === id ? ' class="principal"' : "") + ' data-cambia="pagar=' + plan + "&ciclo=" + id + '">' + texto + "</button>";
+      return '<button type="button" aria-pressed="' + (ciclo === id) + '"' + ' data-cambia="pagar=' + plan + "&ciclo=" + id + '">' + texto + "</button>";
     };
-    pintar(volverApto + "<h1>Pagar " + P.n + "</h1>" + opcion("mes", "Un mes") + opcion("anio", "Un año (2 meses gratis)") +
+    pintar(volverApto + "<h1>Pagar " + P.n + "</h1>" + '<div class="ciclo">' + opcion("mes", "Un mes") + opcion("anio", "Un año (2 meses gratis)") + "</div>" +
       "<h2>1. Transfiere exactamente " + plata(r.monto) + "</h2><dl>" +
       datos.map(function (x) { return "<dt>" + esc(x[0]) + "</dt><dd>" + esc(x[1]) + "</dd>"; }).join("") + "</dl>" +
       '<button type="button" id="copiar">Copiar los datos</button>' +
@@ -421,7 +421,7 @@
     pintar(volverApto + "<h1>Mi cuenta</h1><p>" + esc(sesion.correo) + "</p>" +
       '<div class="nota">' + esc(resumenPlan(e) || "Plan Gratis.") + "</div>" +
       '<button type="button" id="avisos" aria-pressed="' + avisos + '">' + (avisos ? "Avisos por correo: SÍ. Tocar para apagar" : "Avisos por correo: NO. Tocar para activar") + "</button>" +
-      '<button type="button" id="salir">Cerrar sesión</button><button type="button" id="borrar">Borrar mis datos</button>' +
+      '<button type="button" id="salir">Cerrar sesión</button><button type="button" class="enlace peligro" id="borrar">Borrar mis datos</button>' +
       '<p class="error" id="falta" role="alert"></p>', "Mi cuenta");
     var falla = function () { document.getElementById("falta").textContent = "No se pudo. Intenta de nuevo."; };
     var salir = function () { guardarSesion(null); Postular.olvidar(); ["rp_catalogo", "rp_perfil", "rp_guardadas", "rp_pasos", "rp_nosirve", "rp_voy"].forEach(function (k) { guardar(k, null); }); ir(""); };
@@ -488,8 +488,8 @@
   }
 
   // Elegir el archivo ya lo envía: un solo toque.
-  function elegir(id, texto) {
-    return '<label class="boton principal archivo">' + texto + '<input type="file" id="' + id + '" accept=".pdf,.docx,.png,.jpg,.jpeg,.webp,.txt"' + (id === "docs" || id === "bases" ? " multiple" : "") + "></label>" +
+  function elegir(id, texto, segundo) {
+    return '<label class="boton ' + (segundo ? "" : "principal ") + 'archivo">' + texto + '<input type="file" id="' + id + '" accept=".pdf,.docx,.png,.jpg,.jpeg,.webp,.txt"' + (id === "docs" || id === "bases" ? " multiple" : "") + "></label>" +
       '<p class="suave" id="estado" role="status"></p>';
   }
   function alElegir(id, f) {
@@ -540,7 +540,7 @@
     pintar("<h1>Esto leímos</h1><p>Quita lo que no vendas.</p>" +
       prods.map(function (p, i) {
         var precio = +p.precio_neto ? "$" + Number(p.precio_neto).toLocaleString("es-CL") + " neto" : "";
-        return '<div class="prod"><b>' + esc(p.nombre) + "</b>" + (precio ? "<br>" + precio : "") +
+        return '<div class="prod"><span><b>' + esc(p.nombre) + "</b>" + (precio ? "<br>" + precio : "") + "</span>" +
           '<button type="button" data-quitar="' + i + '">Quitar</button></div>';
       }).join("") +
       '<button type="button" class="principal" id="ok">Está bien, ver dónde postular</button><p class="error" id="falta" role="alert"></p>', "Esto leímos");
@@ -584,7 +584,7 @@
   // ¿Cumplo?: se sube el documento de la compra y se muestra qué falta.
   function bloqueCumplo() {
     return "<h2>¿Cumplo lo que piden?</h2>" + (sesion
-      ? "<p>Baja las bases o la ficha técnica desde el aviso oficial y súbela aquí.</p>" + cualProducto() + elegir("eett", "Subir las bases de esta compra") + '<div id="resultado"></div>'
+      ? "<p>Baja las bases o la ficha técnica desde el aviso oficial y súbela aquí.</p>" + cualProducto() + elegir("eett", "Subir las bases de esta compra", true) + '<div id="resultado"></div>'
       : '<p>Entra con tu correo y revisa gratis 5 compras.</p><button type="button" data-ir="apto">Entrar para revisar</button>');
   }
   // El motor revisa un producto a la vez: si hay varios, se elige cuál.
@@ -654,7 +654,7 @@
     var cambiar = '<button type="button" data-ir="radar">Buscar otra cosa</button>';
     if (!todas.length) {
       return pintar("<h1>No encontramos compras de «" + esc(q) + "»</h1>" +
-        "<p>Prueba con una palabra más corta o con otro nombre de lo que vendes.</p>" + cambiar +
+        "<p>Prueba con una palabra más corta o con otro nombre de lo que vendes.</p>" + cambiar.replace("<button ", "<button class=\"principal\" ") +
         ayuda("Hola, vendo " + q + " y no encontré compras en Apto. ¿Me ayudan?"), "Sin resultados");
     }
     var uno = res.length === 1;
@@ -679,7 +679,7 @@
     var piden = (res.piden || []).slice(0, 8);
     var cerrada = new Date(d.cierre) <= Date.now();
     pintar(
-      '<button type="button" data-volver="' + esc(de === "apto" ? "apto" : q ? "q=" + encodeURIComponent(q) : "radar") + '">← Volver</button>' +
+      '<button type="button" class="volver" data-volver="' + esc(de === "apto" ? "apto" : q ? "q=" + encodeURIComponent(q) : "radar") + '">← Volver</button>' +
       "<h1>" + esc(legible(d.nombre)) + "</h1>" +
       (res.resumen ? "<p>" + esc(res.resumen) + "</p>" : "") +
       "<dl>" +

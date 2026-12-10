@@ -11,70 +11,110 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
 <style>
-/* Identidad Apto (los mismos colores de estilos.css), con letra y botones grandes */
-:root{--fondo:#f6f8fb;--tarjeta:#fff;--tinta:#1b2430;--suave:#4a5568;--linea:#c3ccda;--marca:#1d4e9e;--marca-suave:#e6eef9;--ok:#17663f;--ok-suave:#e3f3ea;--alerta:#7a5200;--alerta-suave:#fdf1d2;--rojo:#a23224;--rojo-suave:#f9e4e1}
+/* El mismo lenguaje de la portada (estilos.css): colores, tarjetas, sombras, radios y encabezado.
+   Letra legible, áreas táctiles de 44 px o más y un solo botón principal por pantalla. */
+:root{--fondo:#f6f8fb;--tarjeta:#fff;--tinta:#1b2430;--suave:#5a6577;--linea:#dfe4ec;--marca:#1d4e9e;--marca-suave:#e6eef9;--ok:#17663f;--ok-suave:#e3f3ea;--alerta:#7a5200;--alerta-suave:#fdf1d2;--rojo:#a23224;--rojo-suave:#f9e4e1;
+--cta:#d92d20;--sombra:0 1px 2px rgba(27,36,48,.04),0 12px 30px rgba(27,36,48,.07);--sombra-boton:0 8px 22px rgba(29,78,158,.28)}
 *{box-sizing:border-box}
-html{font-size:125%} /* 1rem = 20 px, y crece si la persona agranda la letra en su teléfono */
-body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1rem/1.5 "Atkinson Hyperlegible Next",system-ui,sans-serif;overflow-wrap:anywhere}
-header{background:var(--tarjeta);border-bottom:1px solid var(--linea)}
-header div,main{max-width:34rem;margin:0 auto;padding:0 .8rem}
-header div{display:flex;align-items:center;justify-content:space-between;min-height:3rem}
-main{padding-top:.5rem;padding-bottom:3rem}
-.logo{color:var(--marca);font-weight:700;font-size:1.6rem;text-decoration:none;display:inline-flex;align-items:center;min-height:2.4rem}
+html{font-size:106.25%} /* 1rem = 17 px, y crece si la persona agranda la letra en su teléfono */
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1rem/1.55 "Atkinson Hyperlegible Next",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+header{position:sticky;top:0;z-index:30;background:rgba(246,248,251,.8);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid rgba(27,36,48,.07);padding:6px 16px}
+header div{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.logo{margin-right:auto;color:var(--marca);font-weight:700;font-size:32px;letter-spacing:-.01em;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 .logo svg{width:.8em;height:.8em;margin-left:.04em}
-.otra{color:var(--marca);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:2.4rem}
-h1{font-size:1.7rem;line-height:1.15;letter-spacing:-.02em;margin:.8rem 0;text-wrap:balance}
+.otra{color:var(--tinta);font-size:.82rem;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.cta{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;background:var(--cta);color:#fff;font-size:.82rem;font-weight:700;text-decoration:none;transition:background .2s,transform .15s}
+.cta:hover{background:#b8261b}
+main{max-width:34rem;margin:0 auto;padding:1rem 16px 3rem}
+h1{font-size:1.65rem;line-height:1.15;letter-spacing:-.02em;margin:.7rem 0 .8rem;text-wrap:balance}
 h1:focus{outline:none}
-h2{font-size:1.15rem;line-height:1.3;margin:1.4rem 0 .4rem}
-p{margin:0 0 .8rem}
+h2{font-size:1.15rem;line-height:1.3;letter-spacing:-.01em;margin:1.8rem 0 .5rem}
+p{margin:0 0 .8rem;text-wrap:pretty}
+a{color:var(--marca)}
 .suave{color:var(--suave)}
 label{display:block;font-weight:700;margin-bottom:.4rem}
-select,input[type=text],input[type=email]{margin:0;width:100%;font:inherit;font-size:1.15rem;min-height:3.4rem;padding:.5rem .8rem;border:2px solid #6b7890;border-radius:.8rem;background:#fff;color:var(--tinta)}
-button,.boton{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:3.4rem;padding:.6rem 1rem;margin:.7rem 0 0;font:inherit;font-weight:700;text-align:center;text-decoration:none;border:2px solid var(--marca);border-radius:1.7rem;background:#fff;color:var(--marca);cursor:pointer}
-button:active,.boton:active{transform:scale(.98)}
+select,input[type=text],input[type=email]{margin:0;width:100%;font:inherit;font-size:1.05rem;min-height:48px;padding:.55rem .85rem;border:1.5px solid #8794ab;border-radius:12px;background:#fff;color:var(--tinta)}
+
+/* Botones: secundario por defecto, pequeño y en fila; .principal es el único protagonista; .enlace es texto */
+button,.boton{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:44px;max-width:100%;margin:.65rem .6rem 0 0;padding:.45rem 1.15rem;font:inherit;font-size:.94rem;font-weight:700;line-height:1.3;text-align:center;text-decoration:none;border:0;border-radius:999px;background:#fff;color:var(--marca);box-shadow:inset 0 0 0 1.5px #c3d0e8;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s}
+button:hover,.boton:hover{background:#f1f5fc}
+button:active,.boton:active{transform:scale(.97)}
 button:disabled{opacity:.6;cursor:wait}
-.principal{background:var(--marca);color:#fff}
-.puerta{align-items:flex-start;text-align:left;border-radius:1rem;padding:1rem;margin-top:1rem;background:var(--tarjeta)}
-.puerta b{font-size:1.5rem;line-height:1.2}
-.puerta span{color:var(--tinta);font-weight:400}
+.principal{display:flex;width:100%;max-width:22rem;min-height:48px;margin-top:1rem;padding:.6rem 1.5rem;font-size:1rem;background:var(--marca);color:#fff;box-shadow:var(--sombra-boton)}
+.principal:hover{background:#17417f}
+.enlace,.volver{padding:0;background:none;box-shadow:none;border-radius:8px;text-decoration:underline;text-underline-offset:3px;font-size:.92rem;margin-right:1.4rem}
+.enlace:hover,.volver:hover{background:none;color:#12336b}
+.volver{display:flex;width:max-content;margin:0;text-decoration:none}
+.enlace.peligro{color:var(--rojo)}
 .archivo{position:relative}
 .archivo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .archivo:focus-within{outline:3px solid var(--marca);outline-offset:3px}
-.ejemplos button{border-radius:.8rem;align-items:flex-start}
+
+/* Comienzo: tarjetas como las de la portada, con la flecha en círculo azul */
+.puerta{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 14px;width:100%;margin:.9rem 0 0;padding:1.1rem 1.2rem;text-align:left;font-size:1rem;border-radius:20px;background:var(--tarjeta);box-shadow:var(--sombra)}
+.puerta:hover{background:var(--tarjeta);transform:translateY(-2px)}
+.puerta b{grid-column:1;font-size:1.3rem;line-height:1.2;letter-spacing:-.015em}
+.puerta span{grid-column:1;color:var(--suave);font-weight:400}
+.puerta::after{content:"›";grid-column:2;grid-row:1/span 2;width:32px;height:32px;border-radius:50%;background:var(--marca);color:#fff;display:grid;place-items:center;font-size:22px;line-height:1;padding-bottom:3px;box-shadow:0 4px 12px rgba(29,78,158,.3)}
+
+.puerta~.enlace{margin-top:.9rem}
+
+.ejemplos{display:flex;flex-wrap:wrap;gap:8px}
+.ejemplos button{margin:0;background:var(--marca-suave);box-shadow:none}
+
 ul.compras{list-style:none;margin:0;padding:0}
-ul.compras li{margin:0 0 .9rem}
-.compra{align-items:flex-start;text-align:left;background:var(--tarjeta);border:1px solid var(--linea);border-radius:1rem;color:var(--tinta);font-weight:400;padding:.9rem;margin:0;box-shadow:0 4px 14px rgba(29,78,158,.1)}
+ul.compras li{margin:0 0 .8rem}
+.compra{display:block;width:100%;margin:0;padding:1rem 1.15rem;text-align:left;font-size:1rem;font-weight:400;line-height:1.5;border-radius:20px;background:var(--tarjeta);color:var(--tinta);box-shadow:var(--sombra)}
+.compra:hover{background:var(--tarjeta);box-shadow:0 1px 2px rgba(27,36,48,.04),0 16px 36px rgba(29,78,158,.14)}
 .compra strong{display:block;line-height:1.3}
-.compra>span{display:block;margin-top:.35rem}
-.compra .ver{color:var(--marca);font-weight:700;text-decoration:underline}
-.plazo{display:inline-block;font-weight:700;background:var(--ok-suave);color:var(--ok);border-radius:.5rem;padding:.1rem .5rem}
+.compra>span{display:block;margin-top:.3rem;font-size:.94rem}
+.compra .ver{margin-top:.5rem;color:var(--marca);font-weight:700}
+.plazo{display:inline-block;font-weight:700;font-size:.85rem;background:var(--ok-suave);color:var(--ok);border-radius:999px;padding:.15rem .7rem}
 .plazo.pronto{background:var(--alerta-suave);color:var(--alerta)}
-.prod{background:var(--tarjeta);border:1px solid var(--linea);border-radius:1rem;padding:.8rem;margin-bottom:.7rem}
-dl{margin:0}
-dt{color:var(--suave);margin-top:1rem}
-dd{margin:0;font-weight:700}
-dd button{display:inline-flex;width:auto;min-height:2.4rem;margin:.2rem 0 0 .4rem;padding:.2rem .9rem;vertical-align:middle}
-.nota{border-left:4px solid var(--marca);background:var(--marca-suave);color:var(--tinta);padding:.8rem;margin-top:1.2rem}
-.nota.bien{border-color:var(--ok);background:var(--ok-suave)}
-.nota.ojo{border-color:var(--alerta);background:var(--alerta-suave)}
-.nota.mal{border-color:var(--rojo);background:var(--rojo-suave)}
+
+.tarjeta,.prod,dl{background:var(--tarjeta);border-radius:20px;box-shadow:var(--sombra)}
+.tarjeta{margin:0 0 .8rem;padding:1.3rem}
+.tarjeta.dest{outline:2px solid var(--marca);box-shadow:0 1px 2px rgba(27,36,48,.04),0 18px 40px rgba(29,78,158,.18)}
+.tarjeta>:last-child{margin-bottom:0}
+.tarjeta .principal{max-width:none}
+.prod{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.8rem 1.1rem;margin-bottom:.6rem}
+.prod button{margin:0;flex:none}
+dl{margin:0 0 1rem;padding:.4rem 1.2rem 1rem}
+dt{color:var(--suave);font-size:.88rem;padding-top:.75rem;border-top:1px solid var(--linea)}
+dt:first-child{border-top:0}
+dd{margin:0 0 .75rem;font-weight:700}
+dd:last-child{margin-bottom:0}
+dd button{margin:0 0 0 .6rem;padding:0;background:none;box-shadow:none;text-decoration:underline;text-underline-offset:3px;min-width:44px;vertical-align:middle}
+
+.ciclo{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:999px;background:var(--tarjeta);box-shadow:var(--sombra)}
+.ciclo button{margin:0;background:transparent;box-shadow:none;color:var(--suave)}
+.ciclo button[aria-pressed=true]{background:var(--cta);color:#fff;box-shadow:0 6px 16px rgba(217,45,32,.28)}
+
+.nota{border-radius:14px;background:var(--marca-suave);color:var(--tinta);padding:.8rem 1rem;margin:1rem 0}
+.nota.bien{background:var(--ok-suave)}
+.nota.ojo{background:var(--alerta-suave)}
+.nota.mal{background:var(--rojo-suave)}
+.nota ul{margin:.4rem 0 0;padding-left:1.2rem}
 .error{color:var(--rojo);font-weight:700;margin:.5rem 0 0}
 :focus-visible{outline:3px solid var(--marca);outline-offset:3px}
 [hidden]{display:none}
+@media (max-width:359px),(max-height:500px){header{position:static}html{scroll-padding-top:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="oRadar" viewBox="0 0 64 64"><path d="M27.5 6.4 A26 26 0 1 0 57.7 35.6" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="32" cy="32" r="9.5" fill="#1E7F52"/><path d="M48.3 29.7 A16.5 16.5 0 0 0 34.3 15.7" fill="none" stroke="#1E7F52" stroke-width="5.5"/><path d="M57.7 28.4 A26 26 0 0 0 35.6 6.3" fill="none" stroke="#1E7F52" stroke-width="7"/></symbol></svg>
-<header><div><a class="logo" href="facil.html" aria-label="Apto, volver al comienzo">Apt<svg viewBox="0 0 64 64" aria-hidden="true"><use href="#oRadar"/></svg></a><a class="otra" href="index.html">Página completa</a></div></header>
+<header><div><a class="logo" href="facil.html" aria-label="Apto, volver al comienzo">Apt<svg viewBox="0 0 64 64" aria-hidden="true"><use href="#oRadar"/></svg></a><a class="otra" href="index.html">Página completa</a><a class="cta" href="index.html#planes">Ver los planes</a></div></header>
 <main id="pantalla">
 <h1>Apto</h1>
 <p>Cargando…</p>
 </main>
 <noscript><p style="padding:1rem">Para usar esta página activa JavaScript, o escríbenos por <a href="https://wa.me/56982944893">WhatsApp</a>.</p></noscript>
 <script src="datos.js"></script>
-<script src="buscar.js?v=202612101740"></script>
-<script src="postular.js?v=202612101800"></script>
-<script src="facil.js?v=202612101740"></script>
+<script src="buscar.js?v=202612102015"></script>
+<script src="postular.js?v=202612102300"></script>
+<script src="facil.js?v=202612102015"></script>
 <script src="visitas.js"></script>
 </body>
 </html>

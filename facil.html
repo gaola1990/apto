@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://izxhfajflqmfhgligblu.supabase.co; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Apto fácil: el Estado quiere comprar lo que usted vende</title>
+<meta name="description" content="Escriba lo que vende y vea qué compras del Estado le sirven. Letra grande, sin registrarse.">
+<link rel="icon" type="image/svg+xml" href="icono.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
+<style>
+:root{--tinta:#14201b;--suave:#40524a;--fondo:#fbfaf7;--tarjeta:#fff;--borde:#6b7a72;--verde:#0b5c3b;--verde-claro:#e6f2ec;--ambar:#7a3e00;--ambar-claro:#fdf0dc}
+*{box-sizing:border-box}
+html{font-size:125%} /* 1rem = 20 px, y crece si la persona agranda la letra en su teléfono */
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1rem/1.5 "Atkinson Hyperlegible Next",system-ui,sans-serif}
+main{max-width:34rem;margin:0 auto;padding:1rem 1rem 3rem}
+header{max-width:34rem;margin:0 auto;padding:.8rem 1rem 0;font-weight:700;font-size:1.1rem}
+header a{color:var(--verde);text-decoration:none;display:inline-block;min-height:2.4rem;line-height:2.4rem}
+h1{font-size:1.7rem;line-height:1.2;margin:.6rem 0 .8rem;text-wrap:balance}
+h1:focus{outline:none}
+h2{font-size:1.15rem;line-height:1.3;margin:1.4rem 0 .4rem}
+p{margin:0 0 .8rem}
+.suave{color:var(--suave)}
+label{display:block;font-weight:700;margin-bottom:.4rem}
+input{width:100%;font:inherit;font-size:1.15rem;min-height:3.4rem;padding:.5rem .8rem;border:2px solid var(--borde);border-radius:.6rem;background:#fff;color:var(--tinta)}
+button,.boton{display:flex;align-items:center;justify-content:center;width:100%;min-height:3.4rem;padding:.6rem 1rem;margin:.7rem 0 0;font:inherit;font-weight:700;text-align:center;text-decoration:none;border:2px solid var(--verde);border-radius:.6rem;background:#fff;color:var(--verde);cursor:pointer}
+button:active,.boton:active{transform:scale(.98)}
+.principal{background:var(--verde);color:#fff}
+.ejemplos button{justify-content:flex-start;text-align:left}
+ul.compras{list-style:none;margin:0;padding:0}
+ul.compras li{margin:0 0 .9rem}
+.compra{display:block;width:100%;text-align:left;background:var(--tarjeta);border:2px solid var(--borde);color:var(--tinta);font-weight:400;padding:.9rem;margin:0}
+.compra strong{display:block;line-height:1.3}
+.compra span{display:block;margin-top:.35rem}
+.compra .ver{color:var(--verde);font-weight:700;text-decoration:underline}
+.plazo{display:inline-block;font-weight:700;background:var(--verde-claro);color:var(--verde);border-radius:.4rem;padding:.1rem .5rem}
+.plazo.pronto{background:var(--ambar-claro);color:var(--ambar)}
+dl{margin:0}
+dt{color:var(--suave);margin-top:1rem}
+dd{margin:0;font-weight:700}
+.nota{border-left:4px solid var(--verde);background:var(--verde-claro);padding:.8rem;margin-top:1.2rem}
+.error{color:#8a1010;font-weight:700;margin:.5rem 0 0}
+:focus-visible{outline:3px solid #1b54c4;outline-offset:3px}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<header><a href="index.html">Apto</a></header>
+<main id="pantalla">
+<h1>¿Qué vende usted?</h1>
+<p>Cargando…</p>
+</main>
+<noscript><p style="padding:1rem">Para usar esta página active JavaScript, o escríbanos por <a href="https://wa.me/56982944893">WhatsApp</a>.</p></noscript>
+<script src="datos.js"></script>
+<script src="buscar.js?v=202611231025"></script>
+<script src="facil.js"></script>
+<script src="visitas.js"></script>
+</body>
+</html>

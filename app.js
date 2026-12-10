@@ -36,8 +36,9 @@ const TIPOS = {
 const SUELTOS = {};
 const $ = id => document.getElementById(id) || (SUELTOS[id] || (SUELTOS[id] = document.createElement("div")));
 const PAGINA = document.body.dataset.pagina || "inicio";   // "app" = panel; "inicio" = portada
-// enlaces antiguos (correos de aviso, modo demostración) que apuntaban a la portada: se llevan al panel
-if(PAGINA !== "app" && /[?&](c|demo)=/.test(location.search)) location.replace("app.html" + location.search);
+// enlaces antiguos (correos de aviso) que apuntaban a la portada: se llevan a la compra en la página fácil
+const compraAntigua = new URLSearchParams(location.search).get("c");
+if(compraAntigua) location.replace("facil.html#c=" + encodeURIComponent(compraAntigua));
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ ]+/g, " ").replace(/\s+/g, " ").trim();
 function leer(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
@@ -366,7 +367,7 @@ function plan(d, base){
   return '<ul class="pasos">' + pasos.map((p, i) => '<li><input type="checkbox" id="p' + i + '" data-i="' + i + '"' + (h[i] ? " checked" : "") + '><label for="p' + i + '" style="margin:0;font-weight:400;font-size:inherit">' + esc(p[0]) + (p[1] ? "<small>" + esc(p[1]) + "</small>" : "") + "</label></li>").join("") + "</ul>";
 }
 async function abrir(codigo){
-  if(PAGINA !== "app"){ location.href = "app.html?c=" + encodeURIComponent(codigo); return; }   // el detalle de una compra vive en el panel
+  if(PAGINA !== "app"){ location.href = "facil.html#c=" + encodeURIComponent(codigo); return; }
   const base = datos.find(x => x.codigo === codigo); if(!base) return;
   const D = $("det");
   D.innerHTML = '<h3 id="dtitulo">' + esc(base.nombre) + '</h3><div class="nota">' + esc(codigo) + " · " + esc(base.tipo.t) + '</div><p class="vacio">Consultando el detalle en Mercado Público…</p>';
@@ -989,8 +990,8 @@ function desbloquear(conScroll){
 }
 function irAlPanel(plan){
   if(!NOMBRES_PLAN[plan]) plan = "gratis";
-  try{ localStorage.setItem("apto_plan_elegido", plan); }catch(e){}
-  location.href = "app.html?plan=" + encodeURIComponent(plan);
+  const g = document.querySelector(".planes");
+  location.href = "facil.html#plan=" + plan + (g && g.dataset.ciclo === "anio" ? "&ciclo=anio" : "");
 }
 // Pestañas del panel en pantallas angostas (en escritorio se ven las dos columnas)
 function verVista(v){

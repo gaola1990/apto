@@ -1,5 +1,5 @@
 // Apto simple: Radar y Apto con una pregunta por pantalla y letra grande.
-// Radar no pide cuenta; Apto usa la misma sesión, motor y catálogo que app.js.
+// Radar no pide cuenta; los planes, los contadores, el pago y Apto usan la sesión de Supabase y el motor del PC.
 // Busca en las mismas licitaciones que la página principal (datos.js + detalles.json) con las reglas de buscar.js.
 (function () {
   "use strict";
@@ -90,6 +90,7 @@
       '<h2>O toca un ejemplo</h2><div class="ejemplos">' +
       EJEMPLOS.map(function (e) { return '<button type="button" data-q="' + esc(e) + '">' + esc(e) + "</button>"; }).join("") + "</div>",
       "Radar");
+    contador();
     if (error) document.getElementById("q").focus();
     document.getElementById("f").addEventListener("submit", function (ev) {
       ev.preventDefault();
@@ -175,6 +176,7 @@
     pintar("<h1>¿Qué quieres hacer?</h1>" +
       '<button type="button" class="puerta" data-ir="radar"><b>Radar</b><span>Ver qué compra el Estado de lo que vendes. Sin registrarte.</span></button>' +
       '<button type="button" class="puerta" data-ir="apto"><b>Apto</b><span>Subir tu cotización y ver dónde puedes postular.</span></button>' +
+      '<a class="boton" href="index.html#planes">Ver los planes</a><button type="button" data-ir="cuenta">Mi cuenta y mis días</button>' +
       ayuda("Hola, necesito ayuda para usar Apto."), "Comienzo");
   }
 
@@ -215,6 +217,157 @@
     });
   }
 
+  // ---------- Planes, contadores y pago por transferencia ----------
+  var PLANES = {
+    gratis: { n: "Plan Gratis", t: "Para conocer Apto sin pagar.", d: "Ves las compras que te sirven y revisas 5 veces si tu producto cumple." },
+    radar: { n: "Plan Radar", t: "0,25 UF al mes + IVA (o 2,5 UF al año).", d: "Ves qué compra el Estado de lo que vendes y revisas 2 veces al mes si cumples." },
+    apto: { n: "Plan Apto", t: "0,5 UF al mes + IVA (o 5 UF al año).", d: "Subes tu cotización, Apto te dice dónde postular y revisas sin límite." }
+  };
+  var estadoCuenta = function () { return sb("/rest/v1/rpc/estado_prueba", {}); };
+  var plata = function (n) { return "$" + Number(n).toLocaleString("es-CL"); };
+  var diaMes = function (f) { return new Date(f + "T12:00:00").toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" }); };
+  function quedan(dias) { return dias <= 0 ? "Vence hoy" : dias === 1 ? "Te queda 1 día" : "Te quedan " + dias + " días"; }
+  function resumenPlan(e) {
+    if (!e || !e.sesion) return "";
+    if (e.plan === "radar" || e.plan === "apto") return PLANES[e.plan].n + ": " + quedan(e.dias).toLowerCase() + ".";
+    return e.registrada ? "Plan Gratis: te quedan " + e.restante + " de 5 revisiones." : "";
+  }
+  // Agrega bajo el título cuántos días o usos quedan, sin frenar la pantalla.
+  async function contador() {
+    if (!sesion) return;
+    var mio = turno, texto;
+    try { texto = resumenPlan(await estadoCuenta()); } catch (e) { return; }
+    if (mio === turno && texto) pantalla.querySelector("h1").insertAdjacentHTML("afterend", '<p class="nota">' + esc(texto) + "</p>");
+  }
+  function sinConexion() { pintar(volverApto + "<h1>No pudimos revisar tu cuenta</h1><p>Revisa tu internet e intenta de nuevo.</p>", "Sin conexión"); }
+
+  async function pantallaPlan(plan, ciclo, errorSesion) {
+    var P = PLANES[plan], e = null, pedido = null, mio = turno;
+    if (sesion) {
+      pintar(volverApto + "<h1>" + P.n + "</h1><p>Revisando tu cuenta…</p>", P.n);
+      try {
+        e = await estadoCuenta();
+        if (plan !== "gratis") pedido = (await sb("/rest/v1/pedidos?select=plan,estado&estado=in.(comprobante,revision)&order=id.desc&limit=1"))[0];
+      } catch (x) {
+        if (mio !== turno) return;
+        if (!sesion || x.estado === 401) { guardarSesion(null); return ruta(); }
+        if (!e) return sinConexion();
+      }
+      if (mio !== turno) return;
+    }
+    var c = ciclo === "anio" ? "&ciclo=anio" : "";
+    var activo = e && (e.plan === plan || (plan === "radar" && e.plan === "apto"));
+    var pagar = '<button type="button" ' + (activo ? "" : 'class="principal" ') + 'data-ir="pagar=' + plan + c + '">' + (activo ? "Pagar más tiempo" : "Pagar por transferencia") + "</button>";
+    var cuerpo = "<h1>" + P.n + "</h1><p><b>" + P.t + "</b></p><p>" + P.d + "</p>";
+    var botones = "";
+    if (plan === "gratis") {
+      if (e && (e.plan === "radar" || e.plan === "apto")) cuerpo += '<div class="nota bien"><b>' + PLANES[e.plan].n + ": " + quedan(e.dias).toLowerCase() + ".</b></div>";
+      else if (e && e.registrada) cuerpo += '<div class="nota ' + (e.restante ? "bien" : "ojo") + '"><b>Te quedan ' + e.restante + " de 5 revisiones.</b></div>";
+      else if (e) botones += '<button type="button" class="principal" data-ir="rut">Activar mis 5 revisiones</button>';
+      botones += '<button type="button"' + (e && !e.registrada && e.plan === "gratis" ? "" : ' class="principal"') + ' data-ir="radar">Buscar compras</button>';
+      if (!e) botones += '<button type="button" data-ir="plan=gratis&entrar=1">Entrar y ver mis revisiones</button>';
+    } else {
+      if (activo) cuerpo += '<div class="nota bien"><b>' + quedan(e.dias) + " de " + PLANES[e.plan].n + ".</b><br>Termina el " + esc(diaMes(e.hasta)) + ".</div>";
+      else if (e) cuerpo += '<div class="nota ojo"><b>Todavía no lo tienes activo.</b></div>';
+      if (pedido) cuerpo += '<div class="nota">Recibimos tu comprobante. Se activa cuando llega el aviso del banco.</div>';
+      if (activo) botones += '<button type="button" class="principal" data-ir="' + plan + '">' + (plan === "apto" ? "Ver dónde postular" : "Buscar compras") + "</button>";
+      botones += e && e.plan === "apto" && plan === "radar" ? "" : pagar;
+      if (!e) botones += '<button type="button" data-ir="plan=' + plan + c + '&entrar=1">Ya pagué: ver mis días</button>';
+      else if (!activo) botones += '<button type="button" data-ir="radar">Buscar compras gratis</button>';
+    }
+    pintar(volverApto + cuerpo + botones + (errorSesion || "") + ayuda("Hola, tengo una duda sobre el " + P.n + " de Apto.") +
+      '<a class="boton" href="index.html#planes">Ver todos los planes</a>', P.n);
+  }
+
+  async function pantallaPago(plan, ciclo) {
+    if (!sesion) return pedirCorreo();
+    var P = PLANES[plan], mio = turno, r;
+    ciclo = ciclo === "anio" ? "anio" : "mes";
+    pintar(volverApto + "<h1>Pagar " + P.n + "</h1><p>Preparando los datos…</p>", "Pagar");
+    try { r = await sb("/rest/v1/rpc/crear_pedido", { p_plan: plan, p_ciclo: ciclo }); }
+    catch (e) {
+      if (mio !== turno) return;
+      if (!sesion || e.estado === 401) { guardarSesion(null); return pedirCorreo(); }
+      return sinConexion();
+    }
+    if (mio !== turno) return;
+    if (!r || !r.ok) {
+      var motivo = r && r.motivo;
+      return pintar(volverApto + "<h1>" + (motivo === "ya_tienes_apto" ? "Ya tienes Apto, que incluye Radar" : "No podemos cobrarte ahora") + "</h1>" +
+        "<p>Escríbenos y lo vemos contigo.</p>" + ayuda("Hola, quiero pagar el " + P.n + ". Mi correo es " + sesion.correo + "."), "Pagar");
+    }
+    var datos = [["Nombre", r.titular], ["RUT", r.rut], ["Banco", r.banco], [r.tipo, r.cuenta], ["Correo del destinatario", r.correo]];
+    var opcion = function (id, texto) {
+      return '<button type="button" aria-pressed="' + (ciclo === id) + '"' + (ciclo === id ? ' class="principal"' : "") + ' data-cambia="pagar=' + plan + "&ciclo=" + id + '">' + texto + "</button>";
+    };
+    pintar(volverApto + "<h1>Pagar " + P.n + "</h1>" + opcion("mes", "Un mes") + opcion("anio", "Un año (2 meses gratis)") +
+      "<h2>1. Transfiere exactamente " + plata(r.monto) + "</h2><dl>" +
+      datos.map(function (x) { return "<dt>" + esc(x[0]) + "</dt><dd>" + esc(x[1]) + "</dd>"; }).join("") + "</dl>" +
+      '<button type="button" id="copiar">Copiar los datos</button>' +
+      '<div class="nota ojo">Escribe <b>' + esc(r.correo) + "</b> como correo del destinatario: así tu banco nos avisa y se activa solo.</div>" +
+      '<h2>2. Sube el comprobante</h2><label for="nombre">Tu nombre y el de tu empresa</label><input id="nombre" type="text" autocomplete="name" maxlength="120">' +
+      elegir("comp", "Subir comprobante (foto o PDF)") + ayuda("Hola, quiero pagar el " + P.n + " y necesito ayuda."), "Pagar " + P.n);
+    document.getElementById("copiar").addEventListener("click", function () {
+      var boton = this, texto = datos.map(function (x) { return x[0] + ": " + x[1]; }).join("\n") + "\nMonto: " + r.monto;
+      navigator.clipboard.writeText(texto).then(function () { boton.textContent = "Datos copiados"; }, function () { boton.textContent = "No se pudo copiar"; });
+    });
+    alElegir("comp", async function (fs, aviso, turnoMio) {
+      var nombre = document.getElementById("nombre").value.trim();
+      if (!nombre) { document.getElementById("nombre").focus(); throw new Error("Primero escribe tu nombre."); }
+      var fd = new FormData();
+      fd.append("pedido", r.id);
+      fd.append("nombre", nombre);
+      fd.append("doc", fs[0], fs[0].name);
+      var res = (await procesar("/pago", "/trabajo/", fd, aviso)).resultado || {};
+      if (!res.ok) throw new Error(res.mensaje || "No pudimos leer el comprobante.");
+      if (turnoMio !== turno) return;
+      pintar("<h1>Recibimos tu comprobante</h1><p>Tu plan se activa solo cuando llega el aviso del banco, normalmente en pocos minutos.</p>" +
+        '<button type="button" class="principal" data-ir="plan=' + plan + '">Ver si ya está activo</button>' +
+        '<a class="boton" href="' + WHATSAPP + encodeURIComponent("Hola, soy " + nombre + ". Pagué el " + P.n + " (operación " + res.operacion + "). Mi correo es " + sesion.correo + ".") +
+        '" target="_blank" rel="noopener">Avisar por WhatsApp</a>', "Comprobante recibido");
+    });
+  }
+
+  async function miCuenta() {
+    if (!sesion) return pedirCorreo();
+    var mio = turno, f, e;
+    pintar(volverApto + "<h1>Mi cuenta</h1><p>Revisando tu cuenta…</p>", "Mi cuenta");
+    try {
+      e = await estadoCuenta();
+      f = (await sb("/rest/v1/cuentas?select=avisos&user_id=eq." + encodeURIComponent(sesion.id)))[0];
+    } catch (x) {
+      if (mio !== turno) return;
+      if (!sesion || x.estado === 401) { guardarSesion(null); return pedirCorreo(); }
+      return sinConexion();
+    }
+    if (mio !== turno) return;
+    var avisos = !f || f.avisos !== "no";
+    pintar(volverApto + "<h1>Mi cuenta</h1><p>" + esc(sesion.correo) + "</p>" +
+      '<div class="nota">' + esc(resumenPlan(e) || "Plan Gratis.") + "</div>" +
+      '<button type="button" id="avisos" aria-pressed="' + avisos + '">' + (avisos ? "Avisos por correo: SÍ. Tocar para apagar" : "Avisos por correo: NO. Tocar para activar") + "</button>" +
+      '<button type="button" id="salir">Cerrar sesión</button><button type="button" id="borrar">Borrar mis datos</button>' +
+      '<p class="error" id="falta" role="alert"></p>', "Mi cuenta");
+    var falla = function () { document.getElementById("falta").textContent = "No se pudo. Intenta de nuevo."; };
+    var salir = function () { guardarSesion(null); ["rp_catalogo", "rp_perfil", "rp_guardadas", "rp_pasos"].forEach(function (k) { guardar(k, null); }); ir(""); };
+    document.getElementById("avisos").addEventListener("click", async function () {
+      try { var rp = await fetch(SB + "/rest/v1/cuentas?user_id=eq." + encodeURIComponent(sesion.id), { method: "PATCH", headers: { apikey: SB_KEY, Authorization: "Bearer " + sesion.access_token, "Content-Type": "application/json" }, body: JSON.stringify({ avisos: avisos ? "no" : "diario" }) });
+        if (!rp.ok) throw new Error("avisos"); }
+      catch (x) { return falla(); }
+      if (mio === turno) miCuenta();
+    });
+    document.getElementById("salir").addEventListener("click", salir);
+    document.getElementById("borrar").addEventListener("click", async function () {
+      if (!window.confirm("¿Borrar tus productos y datos guardados? Si tienes un plan pagado, escríbenos antes: se pierde.")) return;
+      try {
+        for (var tabla of ["cuentas", "senales"]) {
+          var res = await fetch(SB + "/rest/v1/" + tabla + "?user_id=eq." + encodeURIComponent(sesion.id), { method: "DELETE", headers: { apikey: SB_KEY, Authorization: "Bearer " + sesion.access_token } });
+          if (!res.ok) throw new Error("borrar");
+        }
+      } catch (x) { return falla(); }
+      salir();
+    });
+  }
+
   // Compras donde puedes postular con los productos leídos (misma regla que la página principal).
   var GENERICAS = /^(insum|materia|equip|articul|product|servici|vari|otro|general|element|venta|vend|arriend|alquil|manten|repar|disen|empres|ofici|person|event|municip|tecnic|soport)/;
   function dondePostular(prods) {
@@ -252,6 +405,7 @@
       '<ul class="compras">' + res.slice(0, mostrar).map(function (x) { return tarjeta(x.d, "Calza con: <b>" + esc(x.mios.join(", ")) + "</b>"); }).join("") + "</ul>" +
       (res.length > mostrar ? '<button type="button" id="mas">Ver más compras</button>' : "") +
       '<button type="button" data-ir="subir">Subir otra cotización</button>' + ayuda("Hola, usé Apto y quiero ayuda para postular."), "Dónde postular");
+    contador();
     verMas(misCompras);
     restaurar();
   }
@@ -279,10 +433,9 @@
   }
   async function apto(subir) {
     if (!sesion) return pedirCorreo();
-    if (!subir && docProds().length) return misCompras();
     var mio = turno, plan;
     pintar(volverApto + "<h1>Apto</h1><p>Revisando tu cuenta…</p>", "Apto");
-    try { plan = ((await sb("/rest/v1/rpc/estado_prueba", {})) || {}).plan; }
+    try { plan = ((await estadoCuenta()) || {}).plan; }
     catch (e) {
       if (mio !== turno) return;
       if (!sesion || e.estado === 401) { guardarSesion(null); return pedirCorreo(); }
@@ -290,14 +443,12 @@
     }
     if (mio !== turno) return;
     if (!sesion) return pedirCorreo();
-    if (plan !== "apto") {
-      return pintar(volverApto + "<h1>Falta activar Apto en tu cuenta</h1><p>Escríbenos y lo activamos. Mientras tanto puedes usar Radar.</p>" +
-        ayuda("Hola, quiero activar Apto. Mi correo es " + (sesion.correo || "") + ".") +
-        '<button type="button" data-ir="radar">Usar Radar</button>', "Activar Apto");
-    }
+    if (plan !== "apto") return pantallaPlan("apto");
+    if (!subir && docProds().length) return misCompras();
     pintar(volverApto + "<h1>Sube tu cotización</h1><p>Sirve una foto, un PDF o un Word de lo que vendes, con precios.</p>" +
       elegir("docs", "Elegir foto o archivo") + '<p class="suave">Tus archivos no se guardan: se borran apenas los leemos. <a href="privacidad.html">Privacidad</a></p>' +
       ayuda("Hola, quiero ayuda para subir mi cotización a Apto."), "Sube tu cotización");
+    contador();
     alElegir("docs", async function (fs, aviso, turnoMio) {
       var fd = new FormData();
       fs.forEach(function (f) { fd.append("doc", f, f.name); });
@@ -398,7 +549,7 @@
       try { r = await sb("/rest/v1/rpc/registrar_empresa", { p_rut: v }); }
       catch (e) { if (mio === turno) pedirRut("No se pudo guardar. Intenta de nuevo."); return; }
       if (mio !== turno) return;
-      if (r && r.ok) return ruta();
+      if (r && r.ok) return location.hash === "#rut" ? ir("plan=gratis") : ruta();
       pedirRut({ rut_invalido: "Ese RUT no es válido.", rut_en_uso: "Ese RUT ya usó su prueba en otra cuenta. Escríbenos.", otro_rut: "Tu cuenta ya tiene otro RUT." }[r && r.motivo] || "No se pudo guardar. Escríbenos.");
     });
   }
@@ -472,6 +623,12 @@
     turno++; // lo que estaba esperando respuesta ya no pinta sobre esta pantalla
     if (p.get("c")) detalle(p.get("c"), p.get("q") || "", p.get("de"));
     else if (p.get("q")) lista(p.get("q"));
+    else if (p.get("pagar") === "radar" || p.get("pagar") === "apto") pantallaPago(p.get("pagar"), p.get("ciclo"));
+    else if (Object.prototype.hasOwnProperty.call(PLANES, p.get("plan") || "")) {
+      if (p.get("entrar") && !sesion) pedirCorreo(); else pantallaPlan(p.get("plan"), p.get("ciclo"));
+    }
+    else if (h === "cuenta") miCuenta();
+    else if (h === "rut") { if (sesion) pedirRut(); else pedirCorreo(); }
     else if (h === "radar") inicio(false);
     else if (h === "apto") apto(false);
     else if (h === "subir") apto(true);
@@ -493,6 +650,7 @@
       if (pasos > 0) { pasos--; history.back(); } else location.hash = b.dataset.volver;
     }
     else if (b.dataset.ir !== undefined) ir(b.dataset.ir);
+    else if (b.dataset.cambia) { history.replaceState(null, "", "#" + b.dataset.cambia); ruta(); }
     else if (b.dataset.c) {
       var q = new URLSearchParams(location.hash.slice(1)).get("q") || "";
       var de = location.hash === "#apto" ? "&de=apto" : "";

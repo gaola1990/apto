@@ -171,11 +171,87 @@
     }
   }
 
+  // ---------- «Voy a postular» y «No me sirve»: quedan en el teléfono; con cuenta, Apto aprende (solo conteos) ----------
+  var marcas = function (k) { return leer(k, {}); };
+  var quitada = function (codigo) { return !!marcas("rp_nosirve")[codigo]; };
+  // Qué palabras del vendedor calzan con la compra y qué clases de producto tiene: eso es lo único que se aprende.
+  function filasSenal(codigo, q, tipo) {
+    var d = datos.filter(function (x) { return x.codigo === codigo; })[0], det = DET[codigo];
+    if (!d || !det || !det.c || !det.c.length) return [];
+    var palabras = Buscar.separar(q || "").concat(docProds().map(function (p) { return p.nombre; })).map(norm)
+      .filter(function (t) { return t.length >= 2 && t.length <= 60 && /^[a-z0-9ñ ]+$/.test(t) && Buscar.calza(Buscar.armar(t), d.texto, d.palabras); });
+    var out = [];
+    Array.from(new Set(palabras)).slice(0, 3).forEach(function (t) {
+      det.c.slice(0, 4).forEach(function (c) { out.push({ termino: t, clase: c, tipo: tipo }); });
+    });
+    return out;
+  }
+  function marcar(clave, codigo, q, tipo) {
+    var otra = clave === "rp_voy" ? "rp_nosirve" : "rp_voy"; // no puede ser las dos cosas a la vez
+    if (marcas(otra)[codigo]) desmarcar(otra, codigo);
+    var m = marcas(clave), filas = (leer("rp_perfil", {}) || {}).aprender === false || !sesion ? [] : filasSenal(codigo, q, tipo);
+    m[codigo] = { f: filas };
+    guardar(clave, m);
+    if (filas.length) sb("/rest/v1/senales?on_conflict=user_id,termino,clase,tipo", filas, { Prefer: "resolution=ignore-duplicates,return=minimal" }).catch(function () {});
+  }
+  async function desmarcar(clave, codigo) {
+    var m = marcas(clave), filas = (m[codigo] && m[codigo].f) || [];
+    delete m[codigo];
+    guardar(clave, m);
+    // no se borra lo que otra compra marcada sigue sosteniendo
+    var quedan = new Set();
+    Object.keys(m).forEach(function (c) { ((m[c] && m[c].f) || []).forEach(function (f) { quedan.add(f.termino + "|" + f.clase); }); });
+    for (var f of filas) {
+      if (!sesion || quedan.has(f.termino + "|" + f.clase)) continue;
+      if (Date.now() > sesion.vence - 60e3) await renovar().catch(function () {});
+      if (!sesion) return;
+      await fetch(SB + "/rest/v1/senales?termino=eq." + encodeURIComponent(f.termino) + "&clase=eq." + f.clase + "&tipo=eq." + f.tipo + "&user_id=eq." + encodeURIComponent(sesion.id),
+        { method: "DELETE", headers: { apikey: SB_KEY, Authorization: "Bearer " + sesion.access_token } }).catch(function () {});
+    }
+  }
+  function botonVoy(codigo) {
+    return marcas("rp_voy")[codigo]
+      ? '<div class="nota bien" role="status"><b>Anotado: vas a postular.</b></div><button type="button" data-marca="no-voy" data-cod="' + esc(codigo) + '">Deshacer</button>'
+      : '<button type="button" data-marca="voy" data-cod="' + esc(codigo) + '">Voy a postular</button>';
+  }
+  function botonesSenal(codigo) {
+    return '<div id="senales"><h2>¿Te sirve esta compra?</h2>' + (quitada(codigo)
+      ? '<div class="nota ojo" role="status"><b>La quitamos de tus listas.</b></div><button type="button" data-marca="volver" data-cod="' + esc(codigo) + '">Deshacer</button>'
+      : botonVoy(codigo) + '<button type="button" data-marca="nosirve" data-cod="' + esc(codigo) + '">No me sirve</button>') + "</div>";
+  }
+  function tocarMarca(b) {
+    var c = b.dataset.cod, m = b.dataset.marca, q = new URLSearchParams(location.hash.slice(1)).get("q") || "";
+    if (m === "voy") marcar("rp_voy", c, q, "postulo");
+    else if (m === "nosirve") marcar("rp_nosirve", c, q, "no_sirve");
+    else desmarcar(m === "volver" ? "rp_nosirve" : "rp_voy", c);
+    var caja = document.getElementById("senales");
+    if (caja) { caja.outerHTML = botonesSenal(c); document.querySelector("#senales button").focus(); }
+    else b.outerHTML = botonVoy(c);
+  }
+  function avisoQuitadas(res) {
+    var n = res.filter(function (x) { return quitada((x.d || x).codigo); }).length;
+    return n && !verQuitadas ? '<button type="button" id="verquitadas">Ver las que quitaste (' + n + ")</button>" : "";
+  }
+  var verQuitadas = false;
+  function activarQuitadas(repintar) {
+    var b = document.getElementById("verquitadas");
+    if (b) b.addEventListener("click", function () { verQuitadas = true; repintar(); });
+  }
+
+  // ---------- Postulación guiada (postular.js) ----------
+  function postular(codigo) {
+    if (!sesion) return pedirCorreo();
+    var d = datos.filter(function (x) { return x.codigo === codigo; })[0];
+    Postular.mostrar({ pintar: pintar, procesar: procesar, elegir: elegir, alElegir: alElegir, esc: esc, volver: volverApto, ir: ir,
+      botonVoy: botonVoy, turno: function () { return turno; } }, d ? codigo : "", d ? legible(d.nombre) : "");
+  }
+
   var volverApto = '<button type="button" data-ir="">← Volver</button>';
   function puertas() {
     pintar("<h1>¿Qué quieres hacer?</h1>" +
       '<button type="button" class="puerta" data-ir="radar"><b>Radar</b><span>Ver qué compra el Estado de lo que vendes. Sin registrarte.</span></button>' +
       '<button type="button" class="puerta" data-ir="apto"><b>Apto</b><span>Subir tu cotización y ver dónde puedes postular.</span></button>' +
+      '<button type="button" class="puerta" data-ir="postular"><b>Postular</b><span>Tengo las bases de una compra: ayúdame a armar mi cotización.</span></button>' +
       '<a class="boton" href="index.html#planes">Ver los planes</a><button type="button" data-ir="cuenta">Mi cuenta y mis días</button>' +
       ayuda("Hola, necesito ayuda para usar Apto."), "Comienzo");
   }
@@ -348,7 +424,7 @@
       '<button type="button" id="salir">Cerrar sesión</button><button type="button" id="borrar">Borrar mis datos</button>' +
       '<p class="error" id="falta" role="alert"></p>', "Mi cuenta");
     var falla = function () { document.getElementById("falta").textContent = "No se pudo. Intenta de nuevo."; };
-    var salir = function () { guardarSesion(null); ["rp_catalogo", "rp_perfil", "rp_guardadas", "rp_pasos"].forEach(function (k) { guardar(k, null); }); ir(""); };
+    var salir = function () { guardarSesion(null); Postular.olvidar(); ["rp_catalogo", "rp_perfil", "rp_guardadas", "rp_pasos", "rp_nosirve", "rp_voy"].forEach(function (k) { guardar(k, null); }); ir(""); };
     document.getElementById("avisos").addEventListener("click", async function () {
       try { var rp = await fetch(SB + "/rest/v1/cuentas?user_id=eq." + encodeURIComponent(sesion.id), { method: "PATCH", headers: { apikey: SB_KEY, Authorization: "Bearer " + sesion.access_token, "Content-Type": "application/json" }, body: JSON.stringify({ avisos: avisos ? "no" : "diario" }) });
         if (!rp.ok) throw new Error("avisos"); }
@@ -399,20 +475,21 @@
       (reg ? '<span class="suave">Región: ' + esc(reg) + "</span>" : "") + '<span class="ver">Ver esta compra</span></button></li>';
   }
   function misCompras() {
-    var res = dondePostular(docProds());
+    var todas = dondePostular(docProds()), res = verQuitadas ? todas : todas.filter(function (x) { return !quitada(x.d.codigo); });
     pintar(volverApto + "<h1>" + (res.length ? "Puedes postular a " + res.length + (res.length === 1 ? " compra" : " compras") : "Hoy no hay compras para tus productos") + "</h1>" +
       (res.length ? "<p>Toca una para verla.</p>" : "<p>Vuelve mañana: se publican compras nuevas cada día.</p>") +
       '<ul class="compras">' + res.slice(0, mostrar).map(function (x) { return tarjeta(x.d, "Calza con: <b>" + esc(x.mios.join(", ")) + "</b>"); }).join("") + "</ul>" +
-      (res.length > mostrar ? '<button type="button" id="mas">Ver más compras</button>' : "") +
-      '<button type="button" data-ir="subir">Subir otra cotización</button>' + ayuda("Hola, usé Apto y quiero ayuda para postular."), "Dónde postular");
+      (res.length > mostrar ? '<button type="button" id="mas">Ver más compras</button>' : "") + avisoQuitadas(todas) +
+      '<button type="button" data-ir="postular">Preparar una cotización</button><button type="button" data-ir="subir">Subir otra cotización</button>' + ayuda("Hola, usé Apto y quiero ayuda para postular."), "Dónde postular");
     contador();
+    activarQuitadas(misCompras);
     verMas(misCompras);
     restaurar();
   }
 
   // Elegir el archivo ya lo envía: un solo toque.
   function elegir(id, texto) {
-    return '<label class="boton principal archivo">' + texto + '<input type="file" id="' + id + '" accept=".pdf,.docx,.png,.jpg,.jpeg,.webp,.txt"' + (id === "docs" ? " multiple" : "") + "></label>" +
+    return '<label class="boton principal archivo">' + texto + '<input type="file" id="' + id + '" accept=".pdf,.docx,.png,.jpg,.jpeg,.webp,.txt"' + (id === "docs" || id === "bases" ? " multiple" : "") + "></label>" +
       '<p class="suave" id="estado" role="status"></p>';
   }
   function alElegir(id, f) {
@@ -549,7 +626,8 @@
       try { r = await sb("/rest/v1/rpc/registrar_empresa", { p_rut: v }); }
       catch (e) { if (mio === turno) pedirRut("No se pudo guardar. Intenta de nuevo."); return; }
       if (mio !== turno) return;
-      if (r && r.ok) return location.hash === "#rut" ? ir("plan=gratis") : ruta();
+      var esperando = Postular.pendiente(); // venía armando una cotización: vuelve a ella
+      if (r && r.ok) return location.hash !== "#rut" ? ruta() : esperando === null ? ir("plan=gratis") : ir(esperando ? "postular=" + esperando : "postular");
       pedirRut({ rut_invalido: "Ese RUT no es válido.", rut_en_uso: "Ese RUT ya usó su prueba en otra cuenta. Escríbenos.", otro_rut: "Tu cuenta ya tiene otro RUT." }[r && r.motivo] || "No se pudo guardar. Escríbenos.");
     });
   }
@@ -572,9 +650,9 @@
   }
 
   function lista(q) {
-    var res = buscar(q);
+    var todas = buscar(q), res = verQuitadas ? todas : todas.filter(function (d) { return !quitada(d.codigo); });
     var cambiar = '<button type="button" data-ir="radar">Buscar otra cosa</button>';
-    if (!res.length) {
+    if (!todas.length) {
       return pintar("<h1>No encontramos compras de «" + esc(q) + "»</h1>" +
         "<p>Prueba con una palabra más corta o con otro nombre de lo que vendes.</p>" + cambiar +
         ayuda("Hola, vendo " + q + " y no encontré compras en Apto. ¿Me ayudan?"), "Sin resultados");
@@ -584,9 +662,10 @@
       "<h1>" + res.length + (uno ? " compra" : " compras") + " para «" + esc(q) + "»</h1>" +
       "<p>Toca una para ver de qué se trata.</p>" +
       '<ul class="compras">' + res.slice(0, mostrar).map(function (d) { return tarjeta(d); }).join("") + "</ul>" +
-      (res.length > mostrar ? '<button type="button" id="mas">Ver más compras</button>' : "") + cambiar +
+      (res.length > mostrar ? '<button type="button" id="mas">Ver más compras</button>' : "") + avisoQuitadas(todas) + cambiar +
       ayuda("Hola, vendo " + q + " y quiero ayuda para venderle al Estado."),
       "Compras para " + q);
+    activarQuitadas(function () { lista(q); });
     verMas(function () { lista(q); });
     restaurar();
   }
@@ -610,6 +689,8 @@
       (det.r ? "<dt>¿En qué región?</dt><dd>" + esc(det.r) + "</dd>" : "") +
       "</dl>" +
       (piden.length ? "<h2>Qué piden</h2><ul>" + piden.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" : "") +
+      (cerrada ? "" : '<button type="button" class="principal" data-ir="postular=' + esc(codigo) + '">Preparar mi cotización</button>') +
+      botonesSenal(codigo) +
       '<div class="nota">Para ofrecer hay que estar inscrito en Mercado Público, la página de compras del Estado. Si quieres, te ayudamos.</div>' +
       ayuda("Hola, quiero ayuda para ofrecer en la compra " + codigo + " (" + legible(d.nombre).slice(0, 80) + ").") +
       '<a class="boton" href="' + FICHA + encodeURIComponent(codigo) + '" target="_blank" rel="noopener">Ver el aviso oficial</a>' + (cerrada ? "" : bloqueCumplo()),
@@ -627,6 +708,7 @@
     else if (Object.prototype.hasOwnProperty.call(PLANES, p.get("plan") || "")) {
       if (p.get("entrar") && !sesion) pedirCorreo(); else pantallaPlan(p.get("plan"), p.get("ciclo"));
     }
+    else if (h === "postular" || p.get("postular")) postular(p.get("postular") || "");
     else if (h === "cuenta") miCuenta();
     else if (h === "rut") { if (sesion) pedirRut(); else pedirCorreo(); }
     else if (h === "radar") inicio(false);
@@ -637,6 +719,7 @@
   function ir(hash) {
     mostrar = VISIBLES;
     vista = "";
+    verQuitadas = false;
     pasos++;
     if (location.hash.slice(1) === hash) ruta(); else location.hash = hash;
   }
@@ -644,7 +727,8 @@
   pantalla.addEventListener("click", function (ev) {
     var b = ev.target.closest("button");
     if (!b) return;
-    if (b.dataset.q) ir("q=" + encodeURIComponent(b.dataset.q));
+    if (b.dataset.marca) tocarMarca(b);
+    else if (b.dataset.q) ir("q=" + encodeURIComponent(b.dataset.q));
     else if (b.dataset.volver !== undefined) {
       // «Volver» hace lo mismo que el botón atrás; si se llegó directo a la compra, va a la lista
       if (pasos > 0) { pasos--; history.back(); } else location.hash = b.dataset.volver;

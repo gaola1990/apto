@@ -67,6 +67,31 @@ prueba("«capacitación» sí calza con cursos", calza("capacitacion", "CURSOS C
 prueba("«flores» ya no calza con la población Las Flores", !calza("flores", "REPOSICION AREA VERDE VILLA LAS FLORES"));
 prueba("«flores» sí calza con arreglos florales", calza("flores", "ADQUISICION DE ARREGLOS FLORALES Y CORONAS DE FLORES"));
 
+// 5d) Postulación guiada: nunca inventa, avisa si no cumple y crea un PDF válido
+require(path.join(RAIZ, "postular.js"));
+const P = globalThis.Postular;
+prueba("garantía en años = meses", P.limite("Garantía mínima de 1 año", "garantia") === 12);
+prueba("plazo en días", P.limite("Plazo máximo de entrega: 10 (diez) días", "plazo") === 10 && P.limite("entrega en 15 días hábiles", "plazo") === 15);
+const caso = () => ({ vigencia_min: 60, documentos: [{ texto: "Certificado de origen", tengo: null }],
+  requisitos: [{ texto: "Garantía mínima 12 meses", tipo: "garantia", estado: "no_indica" }, { texto: "Plazo máximo 5 días", tipo: "plazo", estado: "no_indica" },
+    { texto: "Motor de al menos 2 HP", tipo: "producto", estado: "no_indica" }],
+  datos: { empresa: "Ejemplo SpA", rut: "", correo: "correo de ejemplo", telefono: "", marca: "", garantia: 6, plazo: "", vigencia: "", iva: true,
+    items: [{ nombre: "Trotadora", detalle: "", cantidad: 2, precio: 0 }] } });
+let c = caso(), ks = P.preguntas(c).map(x => x.k);
+prueba("pregunta solo lo que falta", ["rut", "items.0.precio", "garantia", "plazo", "req.2", "vigencia", "doc.0"].every(k => ks.includes(k)) && !ks.includes("empresa") && !ks.includes("items.0.cantidad"));
+const sinReq = caso(); sinReq.requisitos = [];
+prueba("siempre pregunta plazo aunque las bases no lo digan", P.preguntas(sinReq).some(x => x.k === "plazo"));
+P.responder(c, "items.0.precio", "$1.000"); P.responder(c, "plazo", 9); P.responder(c, "vigencia", 30); P.responder(c, "req.2", false); P.responder(c, "doc.0", false);
+prueba("avisa lo que no cumple", P.problemas(c).length === 5);
+prueba("total con IVA", P.totales(c.datos).total === 2380);
+P.responder(c, "iva", false);
+prueba("sin IVA no lo suma", P.totales(c.datos).total === 2000);
+const L = P.lineas(c, "10-12-2026").map(x => x[0]).join("\n");
+prueba("el PDF no declara lo que no cumple ni documentos que no tiene", !/Motor de al menos|Certificado de origen|cumple/i.test(L));
+const doc = P.pdf(P.lineas(c, "10-12-2026").concat(Array(120).fill(["Línea (con paréntesis) \\ y ñandú — fin", 10, false, 0])));
+const xref = +doc.match(/startxref\n(\d+)/)[1];
+prueba("PDF bien formado y de varias páginas", doc.startsWith("%PDF-1.4") && doc.slice(xref, xref + 4) === "xref" && /\/Count [3-9]/.test(doc) && ![...doc].some(ch => ch.charCodeAt(0) > 255));
+
 // 6) Archivos de datos válidos
 for(const f of ["detalles.json", "precios.json", "categorias.json", "compra_agil.json", "aprendido.json", "sinonimos.json"]){
   const p = path.join(RAIZ, f);

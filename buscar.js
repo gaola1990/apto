@@ -106,7 +106,8 @@ const SIN = [
   ["estante","estanteria","repisa"],
   ["locker","casillero"],
   ["pizarra","pizarron"],
-  ["kardex","mueble archivador"]
+  ["kardex","mueble archivador"],
+  ["implementos para gimnasio","implementos de gimnasio","maquina para gimnasio","maquinas de ejercicio","implementos deportivos","equipamiento deportivo","articulos deportivos","implementacion deportiva"]
 ];
 // Abreviaturas que usan compradores y vendedores (sacadas de los nombres reales de licitaciones).
 // Se expanden en los dos lados: en el texto de la licitación y en lo que escribe el vendedor.
@@ -243,10 +244,14 @@ function calza(term, texto, palabras){
 // Separa lo que escribió el vendedor en productos: comas, punto y coma, paréntesis, barras y saltos de línea.
 // "Coffee break para empresas (pasteles, galletas)" -> coffee break, pasteles, galletas: lo que va después de "para" o
 // "con" dice a quién o cómo vende, no qué vende.
+// "Pasteles para empresas": lo de después de "para" dice a quién vende y se corta. Pero en "implementos para gimnasio" la
+// primera palabra no dice nada sola: ahí lo que sigue es justo lo que vende, y se conserva.
+const SOLO_GENERICO = /^((implemento|insumo|articulo|equipo|equipamiento|accesorio|repuesto|material|elemento|producto|suministro|herramienta|maquina|utiles|ropa|prenda)(s|es)?)$/;
+const sinDestino = t => { const m = /^(.*?)\s+(para|con)\s+/.exec(t); return m && !SOLO_GENERICO.test(m[1]) ? m[1] : t; };
 function separar(texto){
   // el punto separa solo si empieza otra oración ("mant. de pc" se queda junto)
   return String(texto || "").split(/[,;()\[\]\/\n·•|]+|\.\s+(?=[A-ZÁÉÍÓÚÑ¿¡])|[¿?¡!]+/).map(norm).filter(Boolean)
-    .map(t => t.replace(/^(y|e|o|tambien|ademas|venta de|servicio de|servicios de)\s+/, "").split(/\s+(para|con)\s+/)[0].trim())
+    .map(t => t.replace(/^(y|e|o|tambien|ademas|venta de|servicio de|servicios de)\s+/, "").trim()).map(sinDestino)
     .filter(t => t.length >= 2 && t.split(" ").length <= 6 && !/^(no|si|ok|ya|saben|cierto|verdad|etc|a ver\b.*|que sepa.*)$/.test(t));
 }
 // Diccionario de productos de Mercado Público (diccionario.json): clase ONU -> nombre, palabras oficiales y palabras reales.

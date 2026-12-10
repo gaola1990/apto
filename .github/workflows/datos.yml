@@ -24,6 +24,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Mantener despierta la base de datos (el plan gratis la pausa tras 7 días sin uso)
+        run: |
+          curl -fsS -m 60 -X POST "https://izxhfajflqmfhgligblu.supabase.co/rest/v1/rpc/resumen_senales" \
+            -H "apikey: sb_publishable_bhXkro91FvseczW7qIU0bw_W2psbU40" -H "Content-Type: application/json" \
+            -d '{"minimo": 2}' -o /dev/null || echo "::warning::La base de datos de Apto no responde: revisar en Supabase si está en pausa"
       - name: Bajar licitaciones y detalles
         env:
           MP_TICKET: ${{ secrets.MP_TICKET }}

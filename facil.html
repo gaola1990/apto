@@ -58,7 +58,7 @@ button:disabled{opacity:.6;cursor:wait}
 .puerta span{grid-column:1;color:var(--suave);font-weight:400}
 .puerta::after{content:"›";grid-column:2;grid-row:1/span 2;width:32px;height:32px;border-radius:50%;background:var(--marca);color:#fff;display:grid;place-items:center;font-size:22px;line-height:1;padding-bottom:3px;box-shadow:0 4px 12px rgba(29,78,158,.3)}
 
-.puerta~.enlace{margin-top:.9rem}
+.puertas~.enlace{margin-top:.9rem}
 
 .ejemplos{display:flex;flex-wrap:wrap;gap:8px}
 .ejemplos button{margin:0;background:var(--marca-suave);box-shadow:none}
@@ -74,11 +74,11 @@ button:disabled{opacity:.6;cursor:wait}
 .filtros .enlace{margin-top:.3rem}
 ul.compras{list-style:none;margin:0;padding:0}
 ul.compras li{margin:0 0 .8rem}
-.compra{display:block;width:100%;margin:0;padding:1rem 1.15rem;text-align:left;font-size:1rem;font-weight:400;line-height:1.5;border-radius:20px;background:var(--tarjeta);color:var(--tinta);box-shadow:var(--sombra)}
+.compra{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;width:100%;height:100%;margin:0;padding:1rem 1.15rem;text-align:left;font-size:1rem;font-weight:400;line-height:1.5;border-radius:20px;background:var(--tarjeta);color:var(--tinta);box-shadow:var(--sombra)}
 .compra:hover{background:var(--tarjeta);box-shadow:0 1px 2px rgba(27,36,48,.04),0 16px 36px rgba(29,78,158,.14)}
 .compra strong{display:block;line-height:1.3}
 .compra>span{display:block;margin-top:.3rem;font-size:.94rem}
-.compra .ver{margin-top:.5rem;color:var(--marca);font-weight:700}
+.compra .ver{margin-top:auto;padding-top:.5rem;color:var(--marca);font-weight:700}
 .plazo{display:inline-block;font-weight:700;font-size:.85rem;background:var(--ok-suave);color:var(--ok);border-radius:999px;padding:.15rem .7rem}
 .plazo.pronto{background:var(--alerta-suave);color:var(--alerta)}
 
@@ -109,6 +109,19 @@ dd button{margin:0 0 0 .6rem;padding:0;background:none;box-shadow:none;text-deco
 :focus-visible{outline:3px solid var(--marca);outline-offset:3px}
 [hidden]{display:none}
 @media (max-width:359px),(max-height:500px){header{position:static}html{scroll-padding-top:0}}
+@media (min-width:900px){
+main.ancha{max-width:calc(1180px + 32px)}
+.puertas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.puerta{height:100%}
+.filtros{display:grid;grid-template-columns:1fr 3fr;gap:0 16px;align-items:start}
+.filtros summary{display:none}
+.filtros .campos{display:grid;grid-template-columns:repeat(3,1fr);gap:0 16px}
+.filtros .campos+.suave,.filtros>.enlace{margin:0}
+.filtros details>p{margin:0}
+.filtros>.enlace{grid-column:1;justify-self:start}
+ul.compras{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+ul.compras li{margin:0}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -121,9 +134,9 @@ dd button{margin:0 0 0 .6rem;padding:0;background:none;box-shadow:none;text-deco
 </main>
 <noscript><p style="padding:1rem">Para usar esta página activa JavaScript, o escríbenos por <a href="https://wa.me/56982944893">WhatsApp</a>.</p></noscript>
 <script src="datos.js"></script>
-<script src="buscar.js?v=202612102148"></script>
+<script src="buscar.js?v=202612102205"></script>
 <script src="postular.js?v=202612102300"></script>
-<script src="facil.js?v=202612102148"></script>
+<script src="facil.js?v=202612102205"></script>
 <script src="visitas.js"></script>
 </body>
 </html>

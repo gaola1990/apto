@@ -71,9 +71,19 @@
     return salida.map(function (x) { return x.d; });
   }
 
+  var escritorio = window.matchMedia("(min-width:900px)");
+  // En pantallas anchas los filtros van en una fila, siempre a la vista.
+  function abrirFiltros() {
+    var det = pantalla.querySelector(".filtros details");
+    if (det && escritorio.matches) det.open = true;
+  }
+  if (escritorio.addEventListener) escritorio.addEventListener("change", abrirFiltros); // iPhone muy antiguos no lo tienen
+
   function pintar(html, titulo) {
     recordarPanel();
     pantalla.innerHTML = html;
+    pantalla.classList.toggle("ancha", !!pantalla.querySelector("ul.compras,.puertas")); // tarjetas: usan todo el ancho
+    abrirFiltros();
     document.title = titulo + " · Apto fácil";
     var h = pantalla.querySelector("h1");
     h.tabIndex = -1;
@@ -283,7 +293,7 @@
     var regiones = [["", "Todo Chile"]].concat(Object.keys(cuenta).sort(function (a, b) { return a.localeCompare(b, "es"); }).map(function (r) { return [r, r + " (" + cuenta[r] + ")"]; }));
     return '<div class="filtros">' + selector("orden", "Ordenar", ORDENES) +
       "<details" + (abierto ? " open" : "") + "><summary>Filtrar" + (activos() ? " (" + activos() + ")" : "") + "</summary>" +
-      selector("region", "Región", regiones) + selector("plazo", "Cuándo vence", PLAZOS) + selector("monto", "Monto aproximado", MONTOS) +
+      '<div class="campos">' + selector("region", "Región", regiones) + selector("plazo", "Cuándo vence", PLAZOS) + selector("monto", "Monto aproximado", MONTOS) + "</div>" +
       (filtro.monto ? '<p class="suave">Las compras que no informan monto no se muestran.</p>' : "") + "</details>" +
       (activos() ? '<button type="button" class="enlace" id="sinfiltros">Quitar filtros</button>' : "") + "</div>";
   }
@@ -312,9 +322,9 @@
   var volverApto = '<button type="button" class="volver" data-ir="">← Volver</button>';
   function puertas() {
     pintar("<h1>¿Qué quieres hacer?</h1>" +
-      '<button type="button" class="puerta" data-ir="radar"><b>Radar</b><span>Ver qué compra el Estado de lo que vendes. Sin registrarte.</span></button>' +
+      '<div class="puertas"><button type="button" class="puerta" data-ir="radar"><b>Radar</b><span>Ver qué compra el Estado de lo que vendes. Sin registrarte.</span></button>' +
       '<button type="button" class="puerta" data-ir="apto"><b>Apto</b><span>Subir tu cotización y ver dónde puedes postular.</span></button>' +
-      '<button type="button" class="puerta" data-ir="postular"><b>Postular</b><span>Tengo las bases de una compra: ayúdame a armar mi cotización.</span></button>' +
+      '<button type="button" class="puerta" data-ir="postular"><b>Postular</b><span>Tengo las bases de una compra: ayúdame a armar mi cotización.</span></button></div>' +
       '<button type="button" class="enlace" data-ir="cuenta">Mi cuenta y mis días</button>' +
       ayuda("Hola, necesito ayuda para usar Apto."), "Comienzo");
   }

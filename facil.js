@@ -381,8 +381,13 @@
   var saldo = { token: null, cuando: 0, texto: "" };
   function textoSaldo(e) {
     if (!e || !e.sesion) return "";
-    if (e.plan === "radar" || e.plan === "apto") return (e.dias <= 0 ? "Vence hoy" : e.dias === 1 ? "1 día" : e.dias + " días") + " de " + (e.plan === "apto" ? "Apto" : "Radar");
-    return e.registrada ? e.restante + " de 5 revisiones" : "";
+    if (e.plan === "radar" || e.plan === "apto") {
+      var plan = "tu plan " + (e.plan === "apto" ? "Apto" : "Radar");
+      return e.dias <= 0 ? "Hoy vence " + plan : (e.dias === 1 ? "Te queda 1 día" : "Te quedan " + e.dias + " días") + " de " + plan;
+    }
+    if (!e.registrada) return "";
+    return e.restante <= 0 ? "No te quedan revisiones en tu plan gratuito"
+      : (e.restante === 1 ? "Te queda 1" : "Te quedan " + e.restante) + " de 5 revisiones en tu plan gratuito";
   }
   function pintarSaldo() {
     var el = document.querySelector("header .contador"), texto = sesion ? saldo.texto : "";

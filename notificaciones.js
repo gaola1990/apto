@@ -213,6 +213,7 @@
       else if(n.codigo && typeof abrir === "function") abrir(n.codigo);
       else if(n.accion === "lista") el("lista").scrollIntoView({behavior: "smooth", block: "start"});
       else if(n.enlace && n.enlace.startsWith("?c=") && typeof abrir === "function") abrir(n.enlace.slice(3));
+      else if(n.enlace && n.enlace.startsWith("facil.html")) location.href = n.enlace;
       else if(n.enlace) location.hash = n.enlace.replace(/^#/, "");
     };
     document.addEventListener("click", ev => { if(!ev.target.closest("#notifPanel")) cerrarPanel(); });

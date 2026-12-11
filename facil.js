@@ -508,7 +508,7 @@
     var avisos = !f || f.avisos !== "no";
     pintar(volverApto + "<h1>Mi cuenta</h1><p>" + esc(sesion.correo) + "</p>" +
       '<div class="nota">' + esc(resumenPlan(e) || "Plan Gratis.") + "</div>" +
-      '<button type="button" id="avisos" aria-pressed="' + avisos + '">' + (avisos ? "Avisos por correo: SÍ. Tocar para apagar" : "Avisos por correo: NO. Tocar para activar") + "</button>" +
+      '<button type="button" id="avisos" aria-pressed="' + avisos + '">' + (avisos ? "Avisos por correo (muy pronto): SÍ. Tocar para apagar" : "Avisos por correo (muy pronto): NO. Tocar para activar") + "</button>" +
       '<button type="button" id="salir">Cerrar sesión</button><button type="button" class="enlace peligro" id="borrar">Borrar mis datos</button>' +
       '<p class="error" id="falta" role="alert"></p>', "Mi cuenta");
     var falla = function () { document.getElementById("falta").textContent = "No se pudo. Intenta de nuevo."; };

@@ -85,8 +85,7 @@
     pantalla.innerHTML = html;
     pantalla.classList.toggle("ancha", !!pantalla.querySelector("ul.compras")); // tarjetas: usan todo el ancho
     abrirFiltros();
-    // donde hay «← Volver» (o «← Atrás») no va el botón rojo
-    document.querySelector("header .cta").hidden = !!pantalla.querySelector(".volver");
+    contador();
     document.title = titulo + " · Apto fácil";
     var h = pantalla.querySelector("h1");
     h.tabIndex = -1;
@@ -105,7 +104,6 @@
       '<h2>O toca un ejemplo</h2><div class="ejemplos">' +
       EJEMPLOS.map(function (e) { return '<button type="button" data-q="' + esc(e) + '">' + esc(e) + "</button>"; }).join("") + "</div>",
       "Radar");
-    contador();
     if (error) document.getElementById("q").focus();
     document.getElementById("f").addEventListener("submit", function (ev) {
       ev.preventDefault();
@@ -367,7 +365,6 @@
 
   // ---------- Planes, contadores y pago por transferencia ----------
   var PLANES = {
-    gratis: { n: "Plan Gratis", t: "Para conocer Apto sin pagar.", d: "Ves las compras que te sirven y revisas 5 veces si tu producto cumple." },
     radar: { n: "Plan Radar", t: "0,25 UF al mes + IVA (o 2,5 UF al año).", d: "Ves qué compra el Estado de lo que vendes y revisas 2 veces al mes si cumples." },
     apto: { n: "Plan Apto", t: "0,5 UF al mes + IVA (o 5 UF al año).", d: "Subes tu cotización, Apto te dice dónde postular y revisas sin límite." }
   };
@@ -380,12 +377,31 @@
     if (e.plan === "radar" || e.plan === "apto") return PLANES[e.plan].n + ": " + quedan(e.dias).toLowerCase() + ".";
     return e.registrada ? "Plan Gratis: te quedan " + e.restante + " de 5 revisiones." : "";
   }
-  // Agrega bajo el título cuántos días o usos quedan, sin frenar la pantalla.
-  async function contador() {
-    if (!sesion) return;
-    var mio = turno, texto;
-    try { texto = resumenPlan(await estadoCuenta()); } catch (e) { return; }
-    if (mio === turno && texto) pantalla.querySelector("h1").insertAdjacentHTML("afterend", '<p class="nota">' + esc(texto) + "</p>");
+  // Contador rojo de la barra superior: revisiones gratis o días del plan. Solo con sesión.
+  var saldo = { token: null, cuando: 0, texto: "" };
+  function textoSaldo(e) {
+    if (!e || !e.sesion) return "";
+    if (e.plan === "radar" || e.plan === "apto") return (e.dias <= 0 ? "Vence hoy" : e.dias === 1 ? "1 día" : e.dias + " días") + " de " + (e.plan === "apto" ? "Apto" : "Radar");
+    return e.registrada ? e.restante + " de 5 revisiones" : "";
+  }
+  function pintarSaldo() {
+    var el = document.querySelector("header .contador"), texto = sesion ? saldo.texto : "";
+    el.textContent = texto;
+    el.hidden = !texto;
+    // el botón rojo no va donde hay «← Volver», ni al lado del contador
+    document.querySelector("header .cta").hidden = !!texto || !!pantalla.querySelector(".volver");
+  }
+  async function contador(forzar) {
+    var token = sesion && sesion.access_token;
+    if (saldo.token !== token) saldo = { token: token, cuando: 0, texto: "" };
+    pintarSaldo();
+    if (!sesion || (!forzar && Date.now() - saldo.cuando < 30e3)) return;
+    saldo.cuando = Date.now();
+    var pedido = saldo, texto;
+    try { texto = textoSaldo(await estadoCuenta()); } catch (e) { pedido.cuando = 0; return; }
+    if (pedido !== saldo) return; // cambió la sesión mientras se consultaba
+    saldo.texto = texto;
+    pintarSaldo();
   }
   function sinConexion() { pintar(volverApto + "<h1>No pudimos revisar tu cuenta</h1><p>Revisa tu internet e intenta de nuevo.</p>", "Sin conexión"); }
 
@@ -395,7 +411,7 @@
       pintar(volverApto + "<h1>" + P.n + "</h1><p>Revisando tu cuenta…</p>", P.n);
       try {
         e = await estadoCuenta();
-        if (plan !== "gratis") pedido = (await sb("/rest/v1/pedidos?select=plan,estado&estado=in.(comprobante,revision)&order=id.desc&limit=1"))[0];
+        pedido = (await sb("/rest/v1/pedidos?select=plan,estado&estado=in.(comprobante,revision)&order=id.desc&limit=1"))[0];
       } catch (x) {
         if (mio !== turno) return;
         if (!sesion || x.estado === 401) { guardarSesion(null); return ruta(); }
@@ -408,21 +424,13 @@
     var pagar = '<button type="button" ' + (activo ? "" : 'class="principal" ') + 'data-ir="pagar=' + plan + c + '">' + (activo ? "Pagar más tiempo" : "Pagar por transferencia") + "</button>";
     var cuerpo = "<h1>" + P.n + '</h1><div class="tarjeta dest"><p><b>' + P.t + "</b></p><p>" + P.d + "</p>";
     var botones = "";
-    if (plan === "gratis") {
-      if (e && (e.plan === "radar" || e.plan === "apto")) cuerpo += '<div class="nota bien"><b>' + PLANES[e.plan].n + ": " + quedan(e.dias).toLowerCase() + ".</b></div>";
-      else if (e && e.registrada) cuerpo += '<div class="nota ' + (e.restante ? "bien" : "ojo") + '"><b>Te quedan ' + e.restante + " de 5 revisiones.</b></div>";
-      else if (e) botones += '<button type="button" class="principal" data-ir="rut">Activar mis 5 revisiones</button>';
-      botones += '<button type="button"' + (e && !e.registrada && e.plan === "gratis" ? "" : ' class="principal"') + ' data-ir="radar">Buscar compras</button>';
-      if (!e) botones += '<button type="button" class="enlace" data-ir="plan=gratis&entrar=1">Entrar y ver mis revisiones</button>';
-    } else {
-      if (activo) cuerpo += '<div class="nota bien"><b>' + quedan(e.dias) + " de " + PLANES[e.plan].n + ".</b><br>Termina el " + esc(diaMes(e.hasta)) + ".</div>";
-      else if (e) cuerpo += '<div class="nota ojo"><b>Todavía no lo tienes activo.</b></div>';
-      if (pedido) cuerpo += '<div class="nota">Recibimos tu comprobante. Se activa cuando llega el aviso del banco.</div>';
-      if (activo) botones += '<button type="button" class="principal" data-ir="' + plan + '">' + (plan === "apto" ? "Ver dónde postular" : "Buscar compras") + "</button>";
-      botones += e && e.plan === "apto" && plan === "radar" ? "" : pagar;
-      if (!e) botones += '<button type="button" class="enlace" data-ir="plan=' + plan + c + '&entrar=1">Ya pagué: ver mis días</button>';
-      else if (!activo) botones += '<button type="button" class="enlace" data-ir="radar">Buscar compras gratis</button>';
-    }
+    if (activo) cuerpo += '<div class="nota bien"><b>' + quedan(e.dias) + " de " + PLANES[e.plan].n + ".</b><br>Termina el " + esc(diaMes(e.hasta)) + ".</div>";
+    else if (e) cuerpo += '<div class="nota ojo"><b>Todavía no lo tienes activo.</b></div>';
+    if (pedido) cuerpo += '<div class="nota">Recibimos tu comprobante. Se activa cuando llega el aviso del banco.</div>';
+    if (activo) botones += '<button type="button" class="principal" data-ir="' + plan + '">' + (plan === "apto" ? "Ver dónde postular" : "Buscar compras") + "</button>";
+    botones += e && e.plan === "apto" && plan === "radar" ? "" : pagar;
+    if (!e) botones += '<button type="button" class="enlace" data-ir="plan=' + plan + c + '&entrar=1">Ya pagué: ver mis días</button>';
+    else if (!activo) botones += '<button type="button" class="enlace" data-ir="radar">Buscar compras gratis</button>';
     pintar(volverApto + cuerpo + botones + "</div>" + (errorSesion || "") + ayuda("Hola, tengo una duda sobre el " + P.n + " de Apto.") +
       '<a class="boton enlace" href="index.html#planes">Ver todos los planes</a>', P.n);
   }
@@ -555,7 +563,6 @@
       '<ul class="compras">' + tramo(res).map(function (x) { return tarjeta(x.d, "Calza con: <b>" + esc(x.mios.join(", ")) + "</b>"); }).join("") + "</ul>" +
       paginas(res.length) + avisoQuitadas(todas) +
       '<button type="button" data-ir="postular">Preparar una cotización</button><button type="button" data-ir="subir">Subir otra cotización</button>' + ayuda("Hola, usé Apto y quiero ayuda para postular."), "Dónde postular");
-    contador();
     activarQuitadas(misCompras);
     restaurar();
   }
@@ -598,7 +605,6 @@
     pintar(volverApto + "<h1>Sube tu cotización</h1><p>Sirve una foto, un PDF o un Word de lo que vendes, con precios.</p>" +
       elegir("docs", "Elegir foto o archivo") + '<p class="suave">Tus archivos no se guardan: se borran apenas los leemos. <a href="privacidad.html">Privacidad</a></p>' +
       ayuda("Hola, quiero ayuda para subir mi cotización a Apto."), "Sube tu cotización");
-    contador();
     alElegir("docs", async function (fs, aviso, turnoMio) {
       var fd = new FormData();
       fs.forEach(function (f) { fd.append("doc", f, f.name); });
@@ -680,6 +686,7 @@
         if (err.motivo === "sin_empresa" && mio === turno) return pedirRut();
         throw err;
       }
+      contador(true); // se gastó una revisión
       if (mio !== turno) return;
       document.getElementById("estado").textContent = "";
       document.getElementById("estado").className = "suave";
@@ -700,7 +707,7 @@
       catch (e) { if (mio === turno) pedirRut("No se pudo guardar. Intenta de nuevo."); return; }
       if (mio !== turno) return;
       var esperando = Postular.pendiente(); // venía armando una cotización: vuelve a ella
-      if (r && r.ok) return location.hash !== "#rut" ? ruta() : esperando === null ? ir("plan=gratis") : ir(esperando ? "postular=" + esperando : "postular");
+      if (r && r.ok) return location.hash !== "#rut" ? ruta() : esperando === null ? ir("radar") : ir(esperando ? "postular=" + esperando : "postular");
       pedirRut({ rut_invalido: "Ese RUT no es válido.", rut_en_uso: "Ese RUT ya usó su prueba en otra cuenta. Escríbenos.", otro_rut: "Tu cuenta ya tiene otro RUT." }[r && r.motivo] || "No se pudo guardar. Escríbenos.");
     });
   }
@@ -784,6 +791,9 @@
     if (p.get("c")) detalle(p.get("c"), p.get("q") || "", p.get("de"));
     else if (p.get("q")) lista(p.get("q"));
     else if (p.get("pagar") === "radar" || p.get("pagar") === "apto") pantallaPago(p.get("pagar"), p.get("ciclo"));
+    else if (p.get("plan") === "gratis") { // sin página propia: lleva a buscar; el saldo va arriba
+      if (p.get("entrar") && !sesion) pedirCorreo(); else { history.replaceState(null, "", "#radar"); inicio(false); }
+    }
     else if (Object.prototype.hasOwnProperty.call(PLANES, p.get("plan") || "")) {
       if (p.get("entrar") && !sesion) pedirCorreo(); else pantallaPlan(p.get("plan"), p.get("ciclo"));
     }

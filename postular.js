@@ -324,6 +324,7 @@
         "<li>Entra a Mercado Público con tu propia clave y busca la compra" + (S.codigo ? " <b>" + A.esc(S.codigo) + "</b>" : "") + ".</li>" +
         "<li>Sube el PDF y los documentos, y presiona enviar antes del cierre.</li></ol>" + (S.codigo ? A.botonVoy(S.codigo) : "");
       this.classList.remove("principal"); // ahora el protagonista es descargar
+      document.dispatchEvent(new CustomEvent("apto:mascota", { detail: "cotizacion" })); // la mascota celebra
       el.scrollIntoView({ block: "start" });
     });
   }

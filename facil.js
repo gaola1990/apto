@@ -80,6 +80,8 @@
   }
   if (escritorio.addEventListener) escritorio.addEventListener("change", abrirFiltros); // iPhone muy antiguos no lo tienen
 
+  // la mascota (mascota.js) reacciona a lo que va logrando la persona
+  function mascota(momento) { document.dispatchEvent(new CustomEvent("apto:mascota", { detail: momento })); }
   function pintar(html, titulo) {
     recordarPanel();
     pantalla.innerHTML = html;
@@ -234,8 +236,8 @@
   }
   function tocarMarca(b) {
     var c = b.dataset.cod, m = b.dataset.marca, q = new URLSearchParams(location.hash.slice(1)).get("q") || "";
-    if (m === "voy") marcar("rp_voy", c, q, "postulo");
-    else if (m === "nosirve") marcar("rp_nosirve", c, q, "no_sirve");
+    if (m === "voy") { marcar("rp_voy", c, q, "postulo"); mascota("voy"); }
+    else if (m === "nosirve") { marcar("rp_nosirve", c, q, "no_sirve"); mascota("nosirve"); }
     else desmarcar(m === "volver" ? "rp_nosirve" : "rp_voy", c);
     var caja = document.getElementById("senales");
     if (caja) { caja.outerHTML = botonesSenal(c); document.querySelector("#senales button").focus(); }
@@ -482,6 +484,7 @@
       var res = (await procesar("/pago", "/trabajo/", fd, aviso)).resultado || {};
       if (!res.ok) throw new Error(res.mensaje || "No pudimos leer el comprobante.");
       if (turnoMio !== turno) return;
+      mascota("plan");
       pintar("<h1>Recibimos tu comprobante</h1><p>Tu plan se activa solo cuando llega el aviso del banco, normalmente en pocos minutos.</p>" +
         '<button type="button" class="principal" data-ir="plan=' + plan + '">Ver si ya está activo</button>' +
         '<a class="boton" href="' + WHATSAPP + encodeURIComponent("Hola, soy " + nombre + ". Pagué el " + P.n + " (operación " + res.operacion + "). Mi correo es " + sesion.correo + ".") +
@@ -620,6 +623,7 @@
   function revisar(R) {
     var prods = (R.productos || []).filter(function (p) { return String(p.nombre || "").trim().length >= 3; });
     if (!prods.length) throw new Error("No encontramos productos en ese archivo. Prueba con una foto más clara.");
+    mascota("productos");
     var quitados = new Set();
     pintar("<h1>Esto leímos</h1><p>Quita lo que no vendas.</p>" +
       prods.map(function (p, i) {
@@ -699,6 +703,7 @@
       var T = { CUMPLE: ["bien", "Puedes ofertar: declaras todo lo que piden."], NO_CUMPLE: ["mal", "Con tu producto no cumples lo que piden."],
         CUMPLE_CON_ALERTA: ["ojo", "Cumples, pero falta agregar algo antes de enviar."], TE_FALTA: ["ojo", "Te falta declarar datos antes de ofertar."] }[res.veredicto] || ["ojo", "Esto es lo que piden:"];
       var pend = res.veredicto ? reqs.filter(function (q) { return q.estado !== "cumple" && (q.critico || q.alerta); }) : reqs;
+      mascota({ CUMPLE: "cumple", NO_CUMPLE: "nocumple", CUMPLE_CON_ALERTA: "falta", TE_FALTA: "falta" }[res.veredicto]);
       document.getElementById("resultado").innerHTML = '<div class="nota ' + T[0] + '" role="status"><b>' + T[1] + "</b></div><ul>" +
         pend.map(function (q) { return "<li>" + esc(q.texto) + "</li>"; }).join("") + "</ul><p>Lo revisó una inteligencia artificial: confírmalo con las bases.</p>";
     });

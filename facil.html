@@ -113,15 +113,16 @@ dd button{margin:0 0 0 .6rem;padding:0;background:none;box-shadow:none;text-deco
 main.ancha{max-width:calc(1180px + 32px)}
 .puertas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .puerta{height:100%}
-.filtros{display:grid;grid-template-columns:1fr 3fr;gap:0 16px;align-items:start}
+.filtros{display:grid;grid-template-columns:1fr 4fr;gap:0 16px;align-items:start}
 .filtros summary{display:none}
-.filtros .campos{display:grid;grid-template-columns:repeat(3,1fr);gap:0 16px}
+.filtros .campos{display:grid;grid-template-columns:repeat(4,1fr);gap:0 16px}
 .filtros .campos+.suave,.filtros>.enlace{margin:0}
 .filtros details>p{margin:0}
 .filtros>.enlace{grid-column:1;justify-self:start}
 ul.compras{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
 ul.compras li{margin:0}
 }
+@media (min-width:900px) and (max-width:1099px){.filtros{grid-template-columns:1fr 2fr}.filtros .campos{grid-template-columns:repeat(2,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -134,9 +135,9 @@ ul.compras li{margin:0}
 </main>
 <noscript><p style="padding:1rem">Para usar esta página activa JavaScript, o escríbenos por <a href="https://wa.me/56982944893">WhatsApp</a>.</p></noscript>
 <script src="datos.js"></script>
-<script src="buscar.js?v=202612102205"></script>
+<script src="buscar.js?v=202612102212"></script>
 <script src="postular.js?v=202612102300"></script>
-<script src="facil.js?v=202612102205"></script>
+<script src="facil.js?v=202612102212"></script>
 <script src="visitas.js"></script>
 </body>
 </html>

@@ -6,7 +6,7 @@
   var WHATSAPP = "https://wa.me/56982944893?text=";
   var FICHA = "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=";
   var EJEMPLOS = ["Aseo y limpieza", "Fletes y transporte", "Computadores", "Alimentos y colaciones", "Ropa de trabajo", "Muebles"];
-  var VISIBLES = 8;
+  var VISIBLES = 20; // compras por tanda; la persona puede pedir 50, 100 o 200
 
   var pantalla = document.getElementById("pantalla");
   var datos = [], DET = {}, RES = {}, mostrar = VISIBLES;
@@ -248,7 +248,9 @@
   var ORDENES = [["", "Recomendadas"], ["pronto", "Las que vencen antes"], ["tarde", "Las que vencen después"], ["mayor", "Mayor monto"], ["menor", "Menor monto"]];
   var PLAZOS = [["", "Cualquier fecha"], ["3", "En 3 días o menos"], ["7", "En 7 días o menos"], ["mas", "En más de 7 días"]];
   var MONTOS = [["", "Cualquier monto"], ["0-1", "Hasta $1 millón"], ["1-10", "De $1 a $10 millones"], ["10-50", "De $10 a $50 millones"], ["50-", "Más de $50 millones"]];
+  var TANDAS = [["", "20 compras"], ["50", "50 compras"], ["100", "100 compras"], ["200", "200 compras"]];
   var filtro = {}, abierto = false, repintarLista = null;
+  var porTanda = function () { return +filtro.ver || VISIBLES; };
   var region = function (d) { return (DET[d.codigo] && DET[d.codigo].r) || ""; };
   function calzaFiltro(d) {
     if (filtro.region && region(d) !== filtro.region) return false;
@@ -293,13 +295,13 @@
     var regiones = [["", "Todo Chile"]].concat(Object.keys(cuenta).sort(function (a, b) { return a.localeCompare(b, "es"); }).map(function (r) { return [r, r + " (" + cuenta[r] + ")"]; }));
     return '<div class="filtros">' + selector("orden", "Ordenar", ORDENES) +
       "<details" + (abierto ? " open" : "") + "><summary>Filtrar" + (activos() ? " (" + activos() + ")" : "") + "</summary>" +
-      '<div class="campos">' + selector("region", "Región", regiones) + selector("plazo", "Cuándo vence", PLAZOS) + selector("monto", "Monto aproximado", MONTOS) + "</div>" +
+      '<div class="campos">' + selector("region", "Región", regiones) + selector("plazo", "Cuándo vence", PLAZOS) + selector("monto", "Monto aproximado", MONTOS) + selector("ver", "Mostrar", TANDAS) + "</div>" +
       (filtro.monto ? '<p class="suave">Las compras que no informan monto no se muestran.</p>' : "") + "</details>" +
       (activos() ? '<button type="button" class="enlace" id="sinfiltros">Quitar filtros</button>' : "") + "</div>";
   }
   var ninguna = '<p class="nota ojo">Ninguna compra calza con esos filtros.</p>';
   function refiltrar(foco) {
-    mostrar = VISIBLES;
+    mostrar = porTanda();
     repintarLista();
     var e = pantalla.querySelector(foco);
     if (e) e.focus();
@@ -637,7 +639,7 @@
       this.disabled = true;
       await sumarCatalogo(nuevos);
       if (mio !== turno) return;
-      mostrar = VISIBLES;
+      mostrar = porTanda();
       if (location.hash === "#apto") ruta(); else location.hash = "apto";
     });
   }
@@ -711,7 +713,7 @@
     var mas = document.getElementById("mas");
     if (mas) mas.addEventListener("click", function () {
       var desde = mostrar;
-      mostrar += VISIBLES;
+      mostrar += porTanda();
       repintar();
       var nuevo = pantalla.querySelectorAll(".compra")[desde];
       if (nuevo) nuevo.focus();
@@ -794,10 +796,10 @@
     else puertas();
   }
   function ir(hash) {
-    mostrar = VISIBLES;
     vista = "";
     verQuitadas = false;
-    filtro = {};
+    filtro = { ver: filtro.ver }; // cuántas ver es una preferencia: se mantiene entre búsquedas
+    mostrar = porTanda();
     abierto = false;
     pasos++;
     if (location.hash.slice(1) === hash) ruta(); else location.hash = hash;
@@ -806,7 +808,7 @@
   pantalla.addEventListener("click", function (ev) {
     var b = ev.target.closest("button");
     if (!b) return;
-    if (b.id === "sinfiltros") { filtro = { orden: filtro.orden }; refiltrar('[data-f="orden"]'); }
+    if (b.id === "sinfiltros") { filtro = { orden: filtro.orden, ver: filtro.ver }; refiltrar('[data-f="orden"]'); }
     else if (b.dataset.marca) tocarMarca(b);
     else if (b.dataset.q) ir("q=" + encodeURIComponent(b.dataset.q));
     else if (b.dataset.volver !== undefined) {

@@ -43,8 +43,9 @@
     return d.toLocaleDateString("es-CL", { weekday: "long", day: "numeric", month: "long" }) + ", a las " +
       d.toLocaleTimeString("es-CL", { hour: "2-digit", minute: "2-digit", hour12: false });
   }
+  function montoN(codigo) { return (RES[codigo] && RES[codigo].monto) || (DET[codigo] && DET[codigo].m) || 0; }
   function monto(codigo) {
-    var n = (RES[codigo] && RES[codigo].monto) || (DET[codigo] && DET[codigo].m) || 0;
+    var n = montoN(codigo);
     return n > 0 ? "$" + Math.round(n).toLocaleString("es-CL") : "";
   }
 
@@ -71,6 +72,7 @@
   }
 
   function pintar(html, titulo) {
+    recordarPanel();
     pantalla.innerHTML = html;
     document.title = titulo + " · Apto fácil";
     var h = pantalla.querySelector("h1");
@@ -232,6 +234,67 @@
     var n = res.filter(function (x) { return quitada((x.d || x).codigo); }).length;
     return n && !verQuitadas ? '<button type="button" class="enlace" id="verquitadas">Ver las que quitaste (' + n + ")</button>" : "";
   }
+  // ---------- Ordenar y filtrar las listas (se conserva al entrar a una compra y volver) ----------
+  var ORDENES = [["", "Recomendadas"], ["pronto", "Las que vencen antes"], ["tarde", "Las que vencen después"], ["mayor", "Mayor monto"], ["menor", "Menor monto"]];
+  var PLAZOS = [["", "Cualquier fecha"], ["3", "En 3 días o menos"], ["7", "En 7 días o menos"], ["mas", "En más de 7 días"]];
+  var MONTOS = [["", "Cualquier monto"], ["0-1", "Hasta $1 millón"], ["1-10", "De $1 a $10 millones"], ["10-50", "De $10 a $50 millones"], ["50-", "Más de $50 millones"]];
+  var filtro = {}, abierto = false, repintarLista = null;
+  var region = function (d) { return (DET[d.codigo] && DET[d.codigo].r) || ""; };
+  function calzaFiltro(d) {
+    if (filtro.region && region(d) !== filtro.region) return false;
+    if (filtro.plazo) {
+      var n = dias(d.cierre);
+      if (filtro.plazo === "mas" ? n <= 7 : n > +filtro.plazo) return false;
+    }
+    if (filtro.monto) {
+      var m = montoN(d.codigo), r = filtro.monto.split("-");
+      if (!m || m <= r[0] * 1e6 || (r[1] && m > r[1] * 1e6)) return false;
+    }
+    return true;
+  }
+  // Recibe compras (o {d: compra}) y devuelve las que pasan el filtro, en el orden pedido. Sin monto van al final.
+  function afinar(res) {
+    var salida = res.filter(function (x) { return calzaFiltro(x.d || x); }), o = filtro.orden;
+    if (o) salida.sort(function (x, y) {
+      var a = x.d || x, b = y.d || y;
+      if (o === "pronto" || o === "tarde") return (new Date(a.cierre) - new Date(b.cierre)) * (o === "tarde" ? -1 : 1);
+      var ma = montoN(a.codigo), mb = montoN(b.codigo);
+      return !ma - !mb || (o === "mayor" ? mb - ma : ma - mb);
+    });
+    return salida;
+  }
+  var activos = function () { return ["region", "plazo", "monto"].filter(function (k) { return filtro[k]; }).length; };
+  function selector(clave, titulo, opciones) {
+    return "<label>" + titulo + '<select data-f="' + clave + '">' + opciones.map(function (o) {
+      return '<option value="' + esc(o[0]) + '"' + ((filtro[clave] || "") === o[0] ? " selected" : "") + ">" + esc(o[1]) + "</option>";
+    }).join("") + "</select></label>";
+  }
+  // El panel de filtros sigue como la persona lo dejó, aunque la lista se vuelva a pintar.
+  function recordarPanel() {
+    var det = pantalla.querySelector(".filtros details");
+    if (det) abierto = det.open;
+  }
+  function controles(todas) {
+    recordarPanel();
+    if (todas.length < 2 && !activos()) return "";
+    var cuenta = {};
+    todas.forEach(function (x) { var r = region(x.d || x); if (r) cuenta[r] = (cuenta[r] || 0) + 1; });
+    if (filtro.region && !cuenta[filtro.region]) cuenta[filtro.region] = 0;
+    var regiones = [["", "Todo Chile"]].concat(Object.keys(cuenta).sort(function (a, b) { return a.localeCompare(b, "es"); }).map(function (r) { return [r, r + " (" + cuenta[r] + ")"]; }));
+    return '<div class="filtros">' + selector("orden", "Ordenar", ORDENES) +
+      "<details" + (abierto ? " open" : "") + "><summary>Filtrar" + (activos() ? " (" + activos() + ")" : "") + "</summary>" +
+      selector("region", "Región", regiones) + selector("plazo", "Cuándo vence", PLAZOS) + selector("monto", "Monto aproximado", MONTOS) +
+      (filtro.monto ? '<p class="suave">Las compras que no informan monto no se muestran.</p>' : "") + "</details>" +
+      (activos() ? '<button type="button" class="enlace" id="sinfiltros">Quitar filtros</button>' : "") + "</div>";
+  }
+  var ninguna = '<p class="nota ojo">Ninguna compra calza con esos filtros.</p>';
+  function refiltrar(foco) {
+    mostrar = VISIBLES;
+    repintarLista();
+    var e = pantalla.querySelector(foco);
+    if (e) e.focus();
+  }
+
   var verQuitadas = false;
   function activarQuitadas(repintar) {
     var b = document.getElementById("verquitadas");
@@ -475,9 +538,11 @@
       (reg ? '<span class="suave">Región: ' + esc(reg) + "</span>" : "") + '<span class="ver">Ver esta compra</span></button></li>';
   }
   function misCompras() {
-    var todas = dondePostular(docProds()), res = verQuitadas ? todas : todas.filter(function (x) { return !quitada(x.d.codigo); });
-    pintar(volverApto + "<h1>" + (res.length ? "Puedes postular a " + res.length + (res.length === 1 ? " compra" : " compras") : "Hoy no hay compras para tus productos") + "</h1>" +
-      (res.length ? "<p>Toca una para verla.</p>" : "<p>Vuelve mañana: se publican compras nuevas cada día.</p>") +
+    var todas = dondePostular(docProds()), vivas = verQuitadas ? todas : todas.filter(function (x) { return !quitada(x.d.codigo); });
+    var res = afinar(vivas);
+    repintarLista = misCompras;
+    pintar(volverApto + "<h1>" + (vivas.length ? "Puedes postular a " + (res.length < vivas.length ? res.length + " de " + vivas.length + " compras" : res.length + (res.length === 1 ? " compra" : " compras")) : "Hoy no hay compras para tus productos") + "</h1>" +
+      (vivas.length ? "<p>Toca una para verla.</p>" + controles(vivas) + (res.length ? "" : ninguna) : "<p>Vuelve mañana: se publican compras nuevas cada día.</p>") +
       '<ul class="compras">' + res.slice(0, mostrar).map(function (x) { return tarjeta(x.d, "Calza con: <b>" + esc(x.mios.join(", ")) + "</b>"); }).join("") + "</ul>" +
       (res.length > mostrar ? '<button type="button" id="mas">Ver más compras</button>' : "") + avisoQuitadas(todas) +
       '<button type="button" data-ir="postular">Preparar una cotización</button><button type="button" data-ir="subir">Subir otra cotización</button>' + ayuda("Hola, usé Apto y quiero ayuda para postular."), "Dónde postular");
@@ -650,7 +715,9 @@
   }
 
   function lista(q) {
-    var todas = buscar(q), res = verQuitadas ? todas : todas.filter(function (d) { return !quitada(d.codigo); });
+    var todas = buscar(q), vivas = verQuitadas ? todas : todas.filter(function (d) { return !quitada(d.codigo); });
+    var res = afinar(vivas);
+    repintarLista = function () { lista(q); };
     var cambiar = '<button type="button" data-ir="radar">Buscar otra cosa</button>';
     if (!todas.length) {
       return pintar("<h1>No encontramos compras de «" + esc(q) + "»</h1>" +
@@ -659,8 +726,8 @@
     }
     var uno = res.length === 1;
     pintar(
-      "<h1>" + res.length + (uno ? " compra" : " compras") + " para «" + esc(q) + "»</h1>" +
-      "<p>Toca una para ver de qué se trata.</p>" +
+      "<h1>" + (res.length < vivas.length ? res.length + " de " + vivas.length + " compras" : res.length + (uno ? " compra" : " compras")) + " para «" + esc(q) + "»</h1>" +
+      "<p>Toca una para ver de qué se trata.</p>" + controles(vivas) + (!res.length && vivas.length ? ninguna : "") +
       '<ul class="compras">' + res.slice(0, mostrar).map(function (d) { return tarjeta(d); }).join("") + "</ul>" +
       (res.length > mostrar ? '<button type="button" id="mas">Ver más compras</button>' : "") + avisoQuitadas(todas) + cambiar +
       ayuda("Hola, vendo " + q + " y quiero ayuda para venderle al Estado."),
@@ -720,6 +787,8 @@
     mostrar = VISIBLES;
     vista = "";
     verQuitadas = false;
+    filtro = {};
+    abierto = false;
     pasos++;
     if (location.hash.slice(1) === hash) ruta(); else location.hash = hash;
   }
@@ -727,7 +796,8 @@
   pantalla.addEventListener("click", function (ev) {
     var b = ev.target.closest("button");
     if (!b) return;
-    if (b.dataset.marca) tocarMarca(b);
+    if (b.id === "sinfiltros") { filtro = { orden: filtro.orden }; refiltrar('[data-f="orden"]'); }
+    else if (b.dataset.marca) tocarMarca(b);
     else if (b.dataset.q) ir("q=" + encodeURIComponent(b.dataset.q));
     else if (b.dataset.volver !== undefined) {
       // «Volver» hace lo mismo que el botón atrás; si se llegó directo a la compra, va a la lista
@@ -742,6 +812,13 @@
       pasos++;
       location.hash = "c=" + encodeURIComponent(b.dataset.c) + "&q=" + encodeURIComponent(q) + de;
     }
+  });
+
+  pantalla.addEventListener("change", function (ev) {
+    var k = ev.target.dataset.f;
+    if (!k) return;
+    filtro[k] = ev.target.value;
+    refiltrar('[data-f="' + k + '"]');
   });
 
   Promise.all([json("detalles.json"), json("resumenes.json"), json("sinonimos.json"), json("diccionario.json")]).then(function (r) {

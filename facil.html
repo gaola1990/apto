@@ -50,14 +50,7 @@ button:disabled{opacity:.6;cursor:wait}
 .archivo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .archivo:focus-within{outline:3px solid var(--marca);outline-offset:3px}
 
-/* Comienzo: tarjetas como las de la portada, con la flecha en círculo azul */
-.puerta{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 14px;width:100%;margin:.9rem 0 0;padding:1.1rem 1.2rem;text-align:left;font-size:1rem;border-radius:20px;background:var(--tarjeta);box-shadow:var(--sombra)}
-.puerta:hover{background:var(--tarjeta);transform:translateY(-2px)}
-.puerta b{grid-column:1;font-size:1.3rem;line-height:1.2;letter-spacing:-.015em}
-.puerta span{grid-column:1;color:var(--suave);font-weight:400}
-.puerta::after{content:"›";grid-column:2;grid-row:1/span 2;width:32px;height:32px;border-radius:50%;background:var(--marca);color:#fff;display:grid;place-items:center;font-size:22px;line-height:1;padding-bottom:3px;box-shadow:0 4px 12px rgba(29,78,158,.3)}
 
-.puertas~.enlace{margin-top:.9rem}
 
 .ejemplos{display:flex;flex-wrap:wrap;gap:8px}
 .ejemplos button{margin:0;background:var(--marca-suave);box-shadow:none}
@@ -114,8 +107,6 @@ dd button{margin:0 0 0 .6rem;padding:0;background:none;box-shadow:none;text-deco
 .paginas button:disabled{opacity:.4;cursor:default}
 @media (min-width:900px){
 main.ancha{max-width:calc(1180px + 32px)}
-.puertas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.puerta{height:100%}
 .filtros{display:grid;grid-template-columns:1fr 4fr;gap:0 16px;align-items:start}
 .filtros summary{display:none}
 .filtros .campos{display:grid;grid-template-columns:repeat(4,1fr);gap:0 16px}
@@ -138,9 +129,9 @@ ul.compras li{margin:0}
 </main>
 <noscript><p style="padding:1rem">Para usar esta página activa JavaScript, o escríbenos por <a href="https://wa.me/56982944893">WhatsApp</a>.</p></noscript>
 <script src="datos.js"></script>
-<script src="buscar.js?v=202612102338"></script>
+<script src="buscar.js?v=202612102344"></script>
 <script src="postular.js?v=202612102300"></script>
-<script src="facil.js?v=202612102338"></script>
+<script src="facil.js?v=202612102344"></script>
 <script src="visitas.js"></script>
 </body>
 </html>

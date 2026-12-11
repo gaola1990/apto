@@ -215,6 +215,8 @@ header nav a.cta:hover{background:#B8261B}
 @media(prefers-reduced-motion:reduce){.ayuda{transition:opacity .01s}}
 /* fuente de los datos y piloto */
 .fuente-hero{display:flex;align-items:center;justify-content:center;gap:8px;margin:18px auto 0;color:var(--suave);font-size:14.5px}
+.otras-hero{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin:14px auto 0;font-size:15px}
+.otras-hero a{display:inline-flex;align-items:center;min-height:44px;color:var(--marca);font-weight:700;text-underline-offset:3px}
 .fuente-hero svg{color:var(--marca);flex:none}.fuente-hero b{color:#1B2430}
 .fuente-link{display:inline-block;margin-top:10px;padding:6px 14px;border-radius:999px;background:#E8EFFB;color:var(--marca);font-weight:700;font-size:14px;text-decoration:none}
 .fuente-link:hover{background:#DCE7FA}

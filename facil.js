@@ -8,6 +8,7 @@
   var EJEMPLOS = ["Aseo y limpieza", "Fletes y transporte", "Computadores", "Alimentos y colaciones", "Ropa de trabajo", "Muebles"];
   var VISIBLES = 20; // compras por tanda; la persona puede pedir 50, 100 o 200
 
+  if (!location.hash.slice(1)) return location.replace("index.html"); // sin pedir una pantalla: a la portada
   var pantalla = document.getElementById("pantalla");
   var datos = [], DET = {}, RES = {}, pagina = 0;
   var vista = "", pasos = 0; // última compra abierta y cuántas pantallas se avanzó dentro de la página
@@ -82,12 +83,12 @@
   function pintar(html, titulo) {
     recordarPanel();
     pantalla.innerHTML = html;
-    pantalla.classList.toggle("ancha", !!pantalla.querySelector("ul.compras,.puertas")); // tarjetas: usan todo el ancho
+    pantalla.classList.toggle("ancha", !!pantalla.querySelector("ul.compras")); // tarjetas: usan todo el ancho
     abrirFiltros();
     // en un plan o su pago, el botón rojo sirve para volver al inicio
     var rojo = document.querySelector("header .cta"), enPlan = /^#(plan|pagar)=/.test(location.hash);
     rojo.textContent = enPlan ? "Volver al inicio" : "Ver los planes";
-    rojo.setAttribute("href", enPlan ? "#" : "index.html#planes");
+    rojo.setAttribute("href", enPlan ? "index.html" : "index.html#planes");
     document.title = titulo + " · Apto fácil";
     var h = pantalla.querySelector("h1");
     h.tabIndex = -1;
@@ -326,14 +327,8 @@
   }
 
   var volverApto = '<button type="button" class="volver" data-ir="">← Volver</button>';
-  function puertas() {
-    pintar("<h1>¿Qué quieres hacer?</h1>" +
-      '<div class="puertas"><button type="button" class="puerta" data-ir="radar"><b>Radar</b><span>Ver qué compra el Estado de lo que vendes. Sin registrarte.</span></button>' +
-      '<button type="button" class="puerta" data-ir="apto"><b>Apto</b><span>Subir tu cotización y ver dónde puedes postular.</span></button>' +
-      '<button type="button" class="puerta" data-ir="postular"><b>Postular</b><span>Tengo las bases de una compra: ayúdame a armar mi cotización.</span></button></div>' +
-      '<button type="button" class="enlace" data-ir="cuenta">Mi cuenta y mis días</button>' +
-      ayuda("Hola, necesito ayuda para usar Apto."), "Comienzo");
-  }
+  // El inicio es la portada: la pantalla «¿Qué quieres hacer?» se quitó y sus accesos están allá.
+  function inicioSitio() { location.replace("index.html"); }
 
   function campo(id, texto, tipo, extra, boton, error) {
     return '<form id="f" novalidate><label for="' + id + '">' + texto + "</label>" +
@@ -800,7 +795,7 @@
     else if (h === "radar") inicio(false);
     else if (h === "apto") apto(false);
     else if (h === "subir") apto(true);
-    else puertas();
+    else inicioSitio();
   }
   function ir(hash) {
     vista = "";

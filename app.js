@@ -1,8 +1,6 @@
 "use strict";
-const TICKET_PRUEBA = "F8537A18-6766-4DEF-9E59-426B4FEE2844"; // ticket de ejemplo publicado por ChileCompra
+const TICKET_PRUEBA = "F8537A18-6766-4DEF-9E59-426B4FEE2844";   // ticket de ejemplo publicado por ChileCompra
 const API = "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json";
-const FICHA = "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=";
-
 const RUBROS = {
   "Aseo y limpieza": ["aseo","limpieza","sanitizacion","desinfeccion","higiene","utiles de aseo"],
   "Control de plagas": ["control de plagas","desratizacion","desinsectacion","fumigacion"],
@@ -21,7 +19,7 @@ const RUBROS = {
   "Mobiliario": ["mobiliario","muebles","sillas","escritorios","estanterias"],
   "Equipamiento clínico": ["equipamiento clinico","equipo medico","equipos medicos","camilla","monitor multiparametro","esfigmomanometro","rehabilitacion"]
 };
-const REGIONES = ["Arica y Parinacota","Tarapacá","Antofagasta","Atacama","Coquimbo","Valparaíso","Metropolitana","O'Higgins","Maule","Ñuble","Biobío","Araucanía","Los Ríos","Los Lagos","Aysén","Magallanes"];
+
 // Tramos segun el tipo de licitacion (sale del codigo). nivel 1 = mas chica.
 const TIPOS = {
   L1:{n:1,t:"Hasta 100 UTM"}, LE:{n:2,t:"100 a 1.000 UTM"}, LP:{n:3,t:"1.000 a 2.000 UTM"},
@@ -31,11 +29,11 @@ const TIPOS = {
   LS:{n:3,t:"Servicios especializados"}, O1:{n:4,t:"Obra pública"}, O2:{n:4,t:"Obra privada"}
 };
 
-// El mismo script sirve a la portada (index.html) y al panel (app.html): un elemento que no existe en la página
-// actual se reemplaza por un nodo suelto (sin efecto), así no hace falta proteger cada línea.
+// Script de la portada (index.html). La campana usa su búsqueda para los avisos personales; lo que pinta en elementos
+// que la portada no tiene cae en un nodo suelto (sin efecto).
 const SUELTOS = {};
 const $ = id => document.getElementById(id) || (SUELTOS[id] || (SUELTOS[id] = document.createElement("div")));
-const PAGINA = document.body.dataset.pagina || "inicio";   // "app" = panel; "inicio" = portada
+
 // enlaces antiguos (correos de aviso) que apuntaban a la portada: se llevan a la compra en la página fácil
 const compraAntigua = new URLSearchParams(location.search).get("c");
 if(compraAntigua) location.replace("facil.html#c=" + encodeURIComponent(compraAntigua));
@@ -43,18 +41,15 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const norm = s => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ ]+/g, " ").replace(/\s+/g, " ").trim();
 function leer(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
 function guardar(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} try{ subirCuenta(); }catch(e){} }
-
 let perfil = leer("rp_perfil", {rubros:[], extra:"", excluir:"", region:"", tamano:"5", ticket:""});
 let guardadas = leer("rp_guardadas", {});
 let hechos = leer("rp_pasos", {});
 const INI = 12;   // la lista parte corta: las mejores compras primero, el resto con "Ver más"
 let datos = [], resultados = [], mostrar = INI, origen = "", ocultas = 0;
-let RES = {}, PRE = {}, DET = {}, CATMAP = {}, DICC_OK = false, motorLocal = false;        // resumenes nocturnos (n8n + IA local) y motor ¿Cumplo? local
+let RES = {}, PRE = {}, DET = {}, CATMAP = {}, DICC_OK = false, motorLocal = false;   // resumenes nocturnos (n8n + IA local) y motor ¿Cumplo? local
 const MOTOR_PC = "http://127.0.0.1:8787";
 let MOTOR = MOTOR_PC, motorNube = false;
 const esperaMotor = () => motorNube ? " En la nube una revisión tarda entre 3 y 8 minutos: puedes seguir navegando y volver." : " Puede tardar unos minutos.";
-const cacheDet = {};
-
 function tipoDe(codigo){
   const m = /-([A-Z]{1,2}\d?)\d{2}$/.exec(codigo || "");
   const k = m ? m[1] : "";
@@ -80,6 +75,7 @@ function terminos(){
   });
   return ts.concat(extra);
 }
+
 // ---------- Aprendizaje: señales de uso (solo con cuenta; se guardan como conteos, sin datos de la empresa) ----------
 // Guardar una compra = "mis palabras calzan con estos productos"; 👎 = "no calzan"; palabra sin resultados = "no la conozco".
 // El diccionario aprende una relación solo cuando la confirman varios vendedores distintos (ver motor/aprender.py).
@@ -91,13 +87,6 @@ function enviarSenales(filas){
   if(nuevas.length) sb("/rest/v1/senales", {method: "POST", headers: {"Prefer": "resolution=ignore-duplicates,return=minimal"}, body: JSON.stringify(nuevas)}).catch(() => {});
 }
 const terminoValido = t => t.length >= 2 && t.length <= 60 && /^[a-z0-9ñ ]+$/.test(t);
-function senal(tipo, codigo){
-  const d = datos.find(x => x.codigo === codigo), det = DET[codigo];
-  if(!d || !det || !det.c || !det.c.length) return;
-  const propios = Buscar.separar(perfil.extra).filter(terminoValido);
-  const calzan = propios.filter(t => calza(armar(t), d.texto, d.palabras));
-  enviarSenales(calzan.flatMap(t => det.c.slice(0, 4).map(clase => ({termino: t, clase, tipo}))));
-}
 function senalDesconocidas(propios){
   const filas = propios.filter(t => terminoValido(t.t) && !Buscar.clasesDe(t, 1).length && !datos.some(d => calza(t, d.texto, d.palabras)))
     .map(t => ({termino: t.t, clase: null, tipo: "desconocido"}));
@@ -112,14 +101,6 @@ function competencia(codigo){
   let n = 0, suma = 0, pocas = 0;
   for(const c of det.c){ const x = COMP.clases[c]; if(x){ n += x.n; suma += x.med * x.n; pocas += x.pocas * x.n; } }
   return n >= 5 ? {med: Math.round(10 * suma / n) / 10, n, pocas: Math.round(pocas / n)} : null;
-}
-function competenciaFicha(codigo, organismo){
-  const k = competencia(codigo), o = COMP && organismo ? COMP.organismos[organismo] : null;
-  if(!k && !o) return "";
-  const partes = [];
-  if(k) partes.push("En licitaciones parecidas se presentaron en promedio <b>" + k.med.toLocaleString("es-CL") + " ofertas</b> (" + k.n + " licitaciones; " + k.pocas + " % tuvo 2 o menos).");
-  if(o) partes.push("Este comprador recibe en promedio " + o.med.toLocaleString("es-CL") + " ofertas (" + o.n + " licitaciones).");
-  return "<dt>Competencia esperada</dt><dd>" + partes.join("<br>") + "<br><span class='nota'>Con pocas ofertas, tus probabilidades de ganar son mayores. Datos públicos de licitaciones adjudicadas.</span></dd>";
 }
 
 // ---------- Compra Ágil (datos abiertos mensuales de ChileCompra, solo cifras agregadas) ----------
@@ -154,6 +135,7 @@ function avisarCorrecciones(){
   const c = [...Buscar.correcciones].filter(([w]) => norm(perfil.extra).split(" ").includes(w));
   el.textContent = c.length ? "Entendimos " + c.map(([w, x]) => "«" + w + "» como «" + x + "»").join(", ") + "." : "";
 }
+
 // Qué productos de Mercado Público entendió Apto (sirve también para saber qué códigos ONU declarar como proveedor).
 function avisarClases(){
   const el = $("clases"); if(!el) return;
@@ -171,6 +153,7 @@ function avisarClases(){
     (vistos.size > 10 ? " y " + (vistos.size - 10) + " más." : "") +
     (quitadas.size ? ' <button type="button" class="enlace" data-reponer="1">Volver a mostrar las ' + quitadas.size + " que quité</button>" : "") : "";
 }
+
 // Por palabras, con variantes, abreviaturas, errores de escritura y sinónimos de compras públicas (ver buscar.js).
 const armar = t => Buscar.armar(t);
 const calza = (term, texto, palabras) => Buscar.calza(term, texto, palabras);
@@ -242,6 +225,7 @@ function etiquetaCierre(dias){
   if(dias < 3) return ["al", "quedan " + Math.floor(dias) + " d"];
   return ["ok", "quedan " + Math.floor(dias) + " días"];
 }
+
 // En el celular la lista queda debajo del formulario: un botón flotante avisa que hay compras y lleva a ellas.
 function botonResultados(){
   const b = $("irResultados"); if(!b) return;
@@ -286,10 +270,11 @@ function pintar(){
   $("mas").hidden = resultados.length <= mostrar;
   $("mas").textContent = "Ver más (" + (resultados.length - mostrar) + " restantes)";
 }
+
 // ---------- A. El negocio en plata y B. lo que Apto hace por ti ----------
 // Monto de cada compra: el informado por el comprador; si no hay, el mínimo de su tramo (cálculo conservador).
-const UTM_CLP = 69000, UF_CLP = 41378; // UF del 21-11-2026 (SII); la UTM es aproximada; el precio real se calcula al momento de cobrar
-const MINIMO_TRAMO = {1: 20, 2: 100, 3: 1000, 4: 2000, 5: 5000}; // UTM
+const UTM_CLP = 69000, UF_CLP = 41378;   // UF del 21-11-2026 (SII); la UTM es aproximada; el precio real se calcula al momento de cobrar
+const MINIMO_TRAMO = {1: 20, 2: 100, 3: 1000, 4: 2000, 5: 5000};   // UTM
 function montoDe(r){ const det = DET[r.codigo]; return (det && det.m) || (MINIMO_TRAMO[r.tipo.n] || 100) * UTM_CLP; }
 function millones(n){ return n >= 1e9 ? "$" + (n / 1e9).toLocaleString("es-CL", {maximumFractionDigits: 1}) + " mil millones" : n >= 1e6 ? "$" + (n / 1e6).toLocaleString("es-CL", {maximumFractionDigits: 1}) + " millones" : "$" + Math.round(n).toLocaleString("es-CL"); }
 function pintarNegocio(){
@@ -315,42 +300,6 @@ function pintarNegocio(){
   if(b) b.onclick = () => { verVista("negocio"); const c = $("correo") || $("cuenta"); if(c){ c.scrollIntoView({behavior: "smooth", block: "center"}); if(c.focus) setTimeout(() => c.focus(), 400); } };
 }
 const cifra = (n, t) => '<div class="cifra"><b>' + n + "</b><span>" + t + "</span></div>";
-
-// ---------- Detalle y plan de oferta ----------
-// El detalle lo pide primero el motor de Apto (con nuestro ticket y memoria de 6 horas); si no está disponible,
-// se consulta directo a Mercado Público con el ticket de ejemplo. El cliente nunca configura nada.
-async function pedirDetalle(codigo){
-  if(cacheDet[codigo]) return cacheDet[codigo];
-  if(motorLocal){
-    try{
-      const r = await fetch(MOTOR + "/detalle/" + encodeURIComponent(codigo));
-      const j = await r.json();
-      if(j && j.Listado && j.Listado[0]) return (cacheDet[codigo] = j.Listado[0]);
-    }catch(e){}
-  }
-  const url = API + "?codigo=" + encodeURIComponent(codigo) + "&ticket=" + TICKET_PRUEBA;
-  for(let i = 0; i < 3; i++){
-    try{
-      const j = await (await fetch(url)).json();
-      if(j.Listado && j.Listado[0]) return (cacheDet[codigo] = j.Listado[0]);
-    }catch(e){}
-    await new Promise(ok => setTimeout(ok, 2200)); // la API rechaza consultas simultaneas: se reintenta
-  }
-  throw new Error("sin respuesta");
-}
-function veredicto(d, base){
-  const pros = [], contras = [];
-  const dias = diasPara(d.Fechas && d.Fechas.FechaCierre || base.cierre);
-  if(dias !== null){ if(dias >= 5) pros.push("Tienes " + Math.floor(dias) + " días para preparar la oferta."); else contras.push("Quedan menos de 5 días: solo conviene si ya tienes los documentos listos."); }
-  const reg = norm(d.Comprador && d.Comprador.RegionUnidad);
-  if(perfil.region){ const mia = norm(perfil.region).replace("o higgins", "higgins"); if(reg.includes(mia)) pros.push("El comprador está en tu región."); else if(reg) contras.push("El comprador está en otra región (" + (d.Comprador.RegionUnidad || "").trim() + "): suma el costo de despacho o traslado."); }
-  if(base.tipo.n <= 2) pros.push("Es de tamaño chico o mediano, donde compiten sobre todo pymes."); else if(base.tipo.n >= 4) contras.push("Es una licitación grande: suele pedir garantías y experiencia comprobable.");
-  const preg = d.Fechas && d.Fechas.FechaFinal; if(preg && diasPara(preg) > 0) pros.push("Aún puedes hacer preguntas al comprador (hasta el " + fechaCorta(preg) + ").");
-  if(d.Items && d.Items.Cantidad > 15) contras.push("Pide " + d.Items.Cantidad + " productos distintos: revisa que puedas cotizarlos todos.");
-  const cl = contras.length === 0 ? "ok" : (contras.length >= 2 && pros.length <= 1 ? "ro" : "al");
-  const tit = cl === "ok" ? "Vale la pena revisarla" : cl === "ro" ? "Difícil para ti" : "Revísala con cuidado";
-  return '<div class="veredicto ' + cl + '"><b>' + tit + "</b><ul>" + pros.map(p => "<li>" + esc(p) + "</li>").join("") + contras.map(p => "<li>" + esc(p) + "</li>").join("") + "</ul></div>";
-}
 function plan(d, base){
   const F = d.Fechas || {};
   const pasos = [
@@ -366,118 +315,7 @@ function plan(d, base){
   const h = hechos[base.codigo] || {};
   return '<ul class="pasos">' + pasos.map((p, i) => '<li><input type="checkbox" id="p' + i + '" data-i="' + i + '"' + (h[i] ? " checked" : "") + '><label for="p' + i + '" style="margin:0;font-weight:400;font-size:inherit">' + esc(p[0]) + (p[1] ? "<small>" + esc(p[1]) + "</small>" : "") + "</label></li>").join("") + "</ul>";
 }
-async function abrir(codigo){
-  if(PAGINA !== "app"){ location.href = "facil.html#c=" + encodeURIComponent(codigo); return; }
-  const base = datos.find(x => x.codigo === codigo); if(!base) return;
-  const D = $("det");
-  D.innerHTML = '<h3 id="dtitulo">' + esc(base.nombre) + '</h3><div class="nota">' + esc(codigo) + " · " + esc(base.tipo.t) + '</div><p class="vacio">Consultando el detalle en Mercado Público…</p>';
-  $("dlg").showModal();
-  let d;
-  try{ d = await pedirDetalle(codigo); }
-  catch(e){ D.querySelector(".vacio").innerHTML = 'Mercado Público no respondió ahora. Puedes <a target="_blank" rel="noopener" href="' + FICHA + encodeURIComponent(codigo) + '">abrir la ficha oficial</a> o intentar de nuevo en un momento.'; return; }
-  const c = d.Comprador || {}, items = (d.Items && d.Items.Listado) || [];
-  D.innerHTML = '<h3 id="dtitulo">' + esc(d.Nombre || base.nombre) + '</h3><div class="nota">' + esc(codigo) + " · " + esc(base.tipo.t) + "</div>" +
-    veredicto(d, base) +
-    '<dl class="tabla">' +
-    "<dt>Comprador</dt><dd>" + esc(c.NombreOrganismo) + (c.NombreUnidad ? "<br><span class='nota'>" + esc(c.NombreUnidad) + "</span>" : "") + "</dd>" +
-    "<dt>Lugar</dt><dd>" + esc([c.ComunaUnidad, (c.RegionUnidad || "").trim()].filter(Boolean).join(", ") || "—") + "</dd>" +
-    "<dt>Presupuesto estimado</dt><dd>" + plata(d.MontoEstimado) + (d.MontoEstimado && d.Moneda && d.Moneda !== "CLP" ? " " + esc(d.Moneda) : "") + "</dd>" +
-    "<dt>Cierre</dt><dd>" + fechaCorta((d.Fechas || {}).FechaCierre || base.cierre) + "</dd>" +
-    competenciaFicha(codigo, c.NombreOrganismo) +
-    "<dt>Adjudicación estimada</dt><dd>" + fechaCorta((d.Fechas || {}).FechaAdjudicacion) + "</dd>" +
-    "<dt>Qué piden</dt><dd>" + esc((d.Descripcion || "").slice(0, 420)) + ((d.Descripcion || "").length > 420 ? "…" : "") + "</dd>" +
-    "<dt>Productos (" + items.length + ")</dt><dd>" + (items.slice(0, 8).map(i => esc(i.NombreProducto) + " <span class='nota'>× " + esc(i.Cantidad) + " " + esc(i.UnidadMedida || "") + "</span>").join("<br>") || "—") + (items.length > 8 ? "<br><span class='nota'>y " + (items.length - 8) + " más</span>" : "") + "</dd>" +
-    precioRef(items) + cuantoCobrar(items, d) +
-    "</dl>" + enSimple(codigo) + tengo(items) + bloqueCumplo() + "<h2>Mi plan para ofertar</h2>" + plan(d, base) +
-    '<div class="acciones"><button class="principal" id="bg">' + (guardadas[codigo] ? "★ Guardada" : "☆ Guardar") + '</button>' +
-    '<button class="sec" id="bno" title="Apto aprende de esto para mostrarte compras más parecidas a lo que vendes">👎 No me sirve</button>' +
-    (c.NombreOrganismo ? '<button class="sec" id="bseg" title="Te avisamos en la campana cuando este comprador publique compras nuevas">' + (siguiendo(c.NombreOrganismo) ? "✓ Sigues a este comprador" : "🏛 Seguir a este comprador") + '</button>' : "") +
-    '<button class="sec" id="bcal">Agregar todos los plazos a mi calendario</button>' +
-    '<a class="sec" style="text-decoration:none;display:inline-block;border:1px solid var(--linea);border-radius:8px;padding:8px 12px" target="_blank" rel="noopener" href="' + FICHA + encodeURIComponent(codigo) + '">Abrir ficha oficial ↗</a></div>' +
-    '<p class="nota" style="margin-bottom:0">El plan es una guía general. Las bases de cada licitación mandan: revisa siempre sus requisitos. ¿Primera vez? <a href="guia.html" target="_blank" rel="noopener">Cómo ofertar, paso a paso</a>.</p>';
-  activarCumplo(D);
-  D.querySelectorAll(".pasos input").forEach(ch => ch.onchange = () => { (hechos[codigo] = hechos[codigo] || {})[ch.dataset.i] = ch.checked; guardar("rp_pasos", hechos); });
-  $("bg").onclick = () => { if(guardadas[codigo]) delete guardadas[codigo]; else { guardadas[codigo] = 1; senal("guardar", codigo); } guardar("rp_guardadas", guardadas); $("bg").textContent = guardadas[codigo] ? "★ Guardada" : "☆ Guardar"; pintar(); };
-  $("bno").onclick = () => { noSirve[codigo] = 1; guardar("rp_nosirve", noSirve); senal("no_sirve", codigo); $("dlg").close(); pintar(); };
-  if($("bseg")) $("bseg").onclick = () => {
-    const n = (c.NombreOrganismo || "").trim(), s = new Set(perfil.compradores || []);
-    if(s.has(n)) s.delete(n); else s.add(n);
-    perfil.compradores = [...s]; cambio();
-    $("bseg").textContent = s.has(n) ? "✓ Sigues a este comprador" : "🏛 Seguir a este comprador";
-    if(window.Notif && Notif.pintar) try{ Notif.pintar(); }catch(e){}
-  };
-  $("bcal").onclick = () => calendario(codigo, d.Nombre || base.nombre, (d.Fechas || {}).FechaCierre || base.cierre, d.Fechas || {});
-}
-// Compradores que el vendedor sigue (perfil.compradores): se comparan por nombre exacto del organismo.
-function siguiendo(nombre){ return (perfil.compradores || []).includes((nombre || "").trim()); }
-// Precio de referencia: a cuánto se adjudicó el mismo producto en licitaciones anteriores (agregados públicos).
-function precioRef(items){
-  const filas = [];
-  for(const i of items){
-    const p = PRE[String(i.CodigoProducto || "")]; if(!p) continue;
-    filas.push(esc(i.NombreProducto) + ": <b>" + plata(p.med) + "</b>" + (p.u ? " por " + esc(p.u) : "") +
-      " <span class='nota'>(mediana de " + p.n + " adjudicaciones; entre " + plata(p.min) + " y " + plata(p.max) + ")</span>");
-    if(filas.length >= 5) break;
-  }
-  return filas.length ? "<dt>Precio de referencia</dt><dd>" + filas.join("<br>") + "<br><span class='nota'>A cuánto se adjudicó este mismo producto en compras anteriores. Úsalo como guía, no como regla.</span></dd>" : "";
-}
-
-// Cuánto cobrar: precio de referencia × cantidad de lo que piden, contra el presupuesto del comprador (solo una guía).
-function cuantoCobrar(items, d){
-  let tot = 0, bajo = 0, n = 0;
-  for(const i of items){
-    const p = PRE[String(i.CodigoProducto || "")], q = Number(i.Cantidad) || 0;
-    if(!p || !q || !p.med) continue;
-    tot += p.med * q; bajo += (p.min || p.med) * q; n++;
-  }
-  if(!n) return "";
-  const pres = Number(d.MontoEstimado) || 0;
-  let h = "<dt>Cuánto cobrar (guía)</dt><dd>Con el precio de referencia, " + (n === 1 ? "este producto" : "los " + n + " productos con precio conocido") + " suma <b>" + plata(Math.round(tot)) +
-    "</b> (lo más bajo que se ha visto: " + plata(Math.round(bajo)) + ").";
-  if(pres) h += tot > pres ? " <b>Ojo:</b> supera el presupuesto del comprador (" + plata(pres) + "); con ese precio podrías quedar fuera." :
-    " Es el " + Math.round(tot / pres * 100) + " % del presupuesto del comprador (" + plata(pres) + ").";
-  return h + "<br><span class='nota'>Agrega tu costo, despacho y margen. Es una guía con compras anteriores, no una promesa de ganar.</span></dd>";
-}
-// Todos los plazos de la compra en un solo archivo de calendario, con avisos antes de cada uno.
-function eventosPlazos(codigo, nombre, F, cierre){
-  const f = x => { const p = n => String(n).padStart(2, "0"); return x.getFullYear() + p(x.getMonth() + 1) + p(x.getDate()) + "T" + p(x.getHours()) + p(x.getMinutes()) + "00"; };
-  const desc = String(nombre || "").replace(/[,;\n]/g, " ") + " - " + FICHA + codigo;
-  const hitos = [
-    [F.FechaVisitaTerreno, "Visita a terreno", "-P1D"],
-    [F.FechaFinal, "Último día para enviar preguntas", "-P1D"],
-    [F.FechaPubRespuestas, "Se publican las respuestas del comprador", "PT0M"],
-    [F.FechaCierre || cierre, "CIERRE: subir la oferta", "-P2D"],
-    [F.FechaAdjudicacion, "Adjudicación estimada", "PT0M"]
-  ].filter(h => h[0] && !isNaN(new Date(h[0])));
-  return hitos.map((h, i) => {
-    const fin = new Date(h[0]), ini = new Date(fin - 36e5);
-    const ev = ["BEGIN:VEVENT","UID:" + codigo + "-" + i + "@apto","DTSTAMP:" + f(new Date()),"DTSTART:" + f(ini),"DTEND:" + f(fin),
-      "SUMMARY:" + h[1] + " · " + codigo,"DESCRIPTION:" + desc,
-      "BEGIN:VALARM","TRIGGER:" + h[2],"ACTION:DISPLAY","DESCRIPTION:" + h[1],"END:VALARM"];
-    if(i === hitos.length - 1 || h[1].startsWith("CIERRE")) ev.push("BEGIN:VALARM","TRIGGER:-PT3H","ACTION:DISPLAY","DESCRIPTION:" + h[1],"END:VALARM");
-    return ev.concat("END:VEVENT").join("\r\n");
-  });
-}
-function descargarIcs(eventos, archivo){
-  if(!eventos.length) return;
-  const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Apto//ES"].concat(eventos, "END:VCALENDAR").join("\r\n");
-  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([ics], {type:"text/calendar"})); a.download = archivo; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-}
-function calendario(codigo, nombre, cierre, F){
-  descargarIcs(eventosPlazos(codigo, nombre, F || {}, cierre), "plazos-" + codigo + ".ics");
-}
-// Calendario con los plazos de todas las compras guardadas (consulta el detalle de cada una).
-async function calendarioGuardadas(){
-  const cods = Object.keys(guardadas);
-  if(!cods.length){ alert("Primero guarda alguna compra con ☆ Guardar."); return; }
-  let ev = [];
-  for(const c of cods){
-    const base = datos.find(x => x.codigo === c) || {nombre:c};
-    try{ const d = await pedirDetalle(c); ev = ev.concat(eventosPlazos(c, d.Nombre || base.nombre, d.Fechas || {}, base.cierre)); }
-    catch(e){ if(base.cierre) ev = ev.concat(eventosPlazos(c, base.nombre, {}, base.cierre)); }
-  }
-  descargarIcs(ev, "apto-mis-plazos.ics");
-}
+function abrir(codigo){ location.href = "facil.html#c=" + encodeURIComponent(codigo); }
 
 // Espera el resultado de un trabajo del motor (catálogo, ¿Cumplo?, productos). Si el motor se reinició (404), dejó de responder
 // o tarda demasiado, termina con un mensaje claro en vez de quedar girando para siempre.
@@ -497,168 +335,8 @@ async function esperarTrabajo(ruta, id, out){
   }
 }
 
-// Catalogo automatico: el motor local busca lo que la empresa ya le vendio al Estado (datos publicos).
-async function catalogoPorRut(){
-  const out = $("rutout"), rut = $("rutcat").value.trim();
-  if(!motorLocal){ out.innerHTML = '<p class="nota">Esta función no está disponible en este momento. Mientras tanto, agrega tus productos a mano.</p>'; return; }
-  if(!rut){ $("rutcat").focus(); return; }
-  $("rutbtn").disabled = true; out.innerHTML = '<p class="nota">Enviando…</p>';
-  try{
-    const r = await fetch(MOTOR + "/catalogo", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({rut})});
-    const j = await r.json(); if(!r.ok) throw new Error(j.error || "No se pudo iniciar.");
-    const e = await esperarTrabajo("/trabajo/", j.id, out);
-    if(e.error) throw new Error(e.error);
-    const R = e.resultado, nuevos = R.productos.filter(p => !catalogo.some(c => norm(c.nombre) === norm(p)));
-    nuevos.forEach(p => catalogo.push({id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), nombre: p, caract: "Agregado desde tus ventas al Estado. Completa medidas, garantía y entrega.", garantia: "", entrega: ""}));
-    guardar("rp_catalogo", catalogo); pintarCatalogo();
-    const ya = Buscar.separar(perfil.extra).filter(Boolean);
-    const pal = R.palabras.map(norm).filter(p => p && !ya.includes(p));
-    if(pal.length){ perfil.extra = ya.concat(pal).join(", "); $("extra").value = perfil.extra; }
-    perfil.cats = [...new Set((perfil.cats || []).concat(R.categorias || []))];
-    cambio();
-    out.innerHTML = '<p class="nota">Listo: revisamos ' + R.compras + " ventas al Estado. Agregamos " + nuevos.length + " productos a tu catálogo y " + pal.length + " palabras clave a tu búsqueda.</p>";
-  }catch(err){ out.innerHTML = '<p class="nota">' + esc(err.message) + "</p>"; }
-  $("rutbtn").disabled = false;
-}
-
 // ---------- Mis productos y revisión "¿Cumplo?" ----------
 let catalogo = leer("rp_catalogo", []);
-let docs = leer("rp_docs", {});
-const UNI = {mm:["largo",1],cm:["largo",10],m:["largo",1000],mt:["largo",1000],mts:["largo",1000],metro:["largo",1000],metros:["largo",1000],
-  g:["peso",1],gr:["peso",1],kg:["peso",1000],kilos:["peso",1000],ml:["volumen",1],cc:["volumen",1],l:["volumen",1000],lt:["volumen",1000],lts:["volumen",1000],litros:["volumen",1000],
-  lm:["luz",1],lumen:["luz",1],lumenes:["luz",1],lumens:["luz",1],w:["potencia",1],watts:["potencia",1],pulgada:["pulgadas",1],pulgadas:["pulgadas",1],gb:["memoria",1],tb:["memoria",1024]};
-const RX_MED = new RegExp("(\\d{1,3}(?:\\.\\d{3})+|\\d+(?:[.,]\\d+)?)\\s*(" + Object.keys(UNI).sort((a, b) => b.length - a.length).join("|") + ")(?![a-z])", "g");
-const STOP = new Set(["para","con","por","los","las","del","una","uno","tipo","modelo","marca","color","tamaño"]);
-function medidas(texto){
-  const s = String(texto ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const out = []; let m; RX_MED.lastIndex = 0;
-  while((m = RX_MED.exec(s))){
-    const n = /^\d{1,3}(\.\d{3})+$/.test(m[1]) ? +m[1].replace(/\./g, "") : +m[1].replace(",", ".");
-    const [fam, f] = UNI[m[2]];
-    if(n > 0) out.push({fam, val: n * f, txt: m[0].replace(/\s+/g, " ")});
-  }
-  return out;
-}
-const fichaDe = p => p.nombre + " " + p.caract;
-const parecido = (a, b) => Math.abs(a - b) / b <= 0.02;
-
-// Compras de ejemplo: requisitos preparados a mano para mostrar la revision. No son compras reales.
-const EJEMPLOS = [
-  {codigo:"EJEMPLO-1b", nombre:"Adquisición de 2 bandas elásticas de resistencia para sala de rehabilitación",
-   pide:"Dos rollos de banda elástica de resistencia, color negro, de 15 cm de ancho y al menos 45 m de largo, con garantía mínima de 6 meses y entrega en 10 días.",
-   reqs:[
-    {t:"palabra", e:"Es una banda elástica de resistencia", v:["banda elastica","bandas elasticas"], c:1},
-    {t:"medida", e:"Ancho de 15 cm", n:15, u:"cm", modo:"igual", c:1},
-    {t:"medida", e:"Largo de 45 m o más", n:45, u:"m", modo:"min", c:1},
-    {t:"garantia", e:"Garantía de 6 meses o más", min:6, c:1},
-    {t:"entrega", e:"Entrega en 10 días o menos", max:10, c:1},
-    {t:"doc", e:"Ficha técnica del producto", c:1},
-    {t:"doc", e:"Compromiso de garantía firmado", c:1},
-    {t:"doc", e:"Cotización con impuestos incluidos", c:1},
-    {t:"palabra", e:"Color negro (o equivalente)", v:["negro","negra"]},
-    {t:"palabra", e:"El precio incluye el despacho", v:["despacho","envio incluido","flete incluido","incluye envio"]}],
-   muestra:{nombre:"Banda elástica de resistencia en rollo", caract:"Rollo de 45,7 m de largo por 15 cm de ancho, color negro, resistencia extra fuerte, sin látex", garantia:"", entrega:"5"}},
-  {codigo:"EJEMPLO-2b", nombre:"Adquisición de 1 proyector para sala de reuniones",
-   pide:"Un proyector de al menos 4.000 lúmenes con entrada HDMI, garantía mínima de 12 meses y entrega en 15 días.",
-   reqs:[
-    {t:"palabra", e:"Es un proyector", v:["proyector"], c:1},
-    {t:"medida", e:"Brillo de 4.000 lúmenes o más", n:4000, u:"lumenes", modo:"min", c:1},
-    {t:"palabra", e:"Entrada HDMI", v:["hdmi"], c:1},
-    {t:"garantia", e:"Garantía de 12 meses o más", min:12, c:1},
-    {t:"entrega", e:"Entrega en 15 días o menos", max:15, c:1},
-    {t:"doc", e:"Ficha técnica del producto", c:1},
-    {t:"doc", e:"Compromiso de garantía firmado", c:1},
-    {t:"palabra", e:"Incluye control remoto", v:["control remoto"]}],
-   muestra:{nombre:"Proyector para sala", caract:"3.600 lúmenes, resolución SVGA, entradas HDMI y VGA, parlante integrado", garantia:"12", entrega:"7"}}
-];
-
-function evaluar(r, p, codigo, i){
-  if(r.t === "palabra"){
-    const t = " " + norm(fichaDe(p)) + " ";
-    return r.v.some(v => t.includes(" " + v + " ") || t.includes(v)) ? {est:"ok", nota:"La ficha de tu producto lo indica."} : {est:"duda", nota:"No lo encontré en la ficha de tu producto. Si lo cumple, agrégalo a sus características."};
-  }
-  if(r.t === "medida"){
-    const [fam, f] = UNI[r.u], meta = r.n * f;
-    const ms = medidas(fichaDe(p)).filter(m => m.fam === fam);
-    if(!ms.length) return {est:"duda", nota:"La ficha de tu producto no indica esta medida."};
-    const sirve = ms.find(m => r.modo === "igual" ? parecido(m.val, meta) : r.modo === "min" ? m.val >= meta * 0.999 : m.val <= meta * 1.001);
-    return sirve ? {est:"ok", nota:"Tu ficha indica " + sirve.txt + "."} : {est:"no", nota:"No encontré una medida que cumpla. Tu ficha indica: " + ms.map(m => m.txt).join(", ") + "."};
-  }
-  if(r.t === "garantia"){
-    if(p.garantia === "" || p.garantia == null) return {est:"duda", nota:"No indicaste la garantía de tu producto."};
-    return +p.garantia >= r.min ? {est:"ok", nota:"Tu producto tiene " + p.garantia + " meses de garantía."} : {est:"no", nota:"Tu producto tiene " + p.garantia + " meses y piden " + r.min + "."};
-  }
-  if(r.t === "entrega"){
-    if(p.entrega === "" || p.entrega == null) return {est:"duda", nota:"No indicaste tu plazo de entrega."};
-    return +p.entrega <= r.max ? {est:"ok", nota:"Entregas en " + p.entrega + " días."} : {est:"no", nota:"Entregas en " + p.entrega + " días y piden " + r.max + " o menos."};
-  }
-  return (docs[codigo] || {})[i] ? {est:"ok", nota:"Lo tienes listo."} : {est:"falta", nota:"Debes adjuntarlo a tu oferta. Márcalo cuando lo tengas."};
-}
-const ET = {ok:["ok","Cumple"], no:["ro","No cumple"], duda:["al","Te falta indicarlo"], falta:["al","Te falta adjuntarlo"]};
-const ETS = {ok:["ok","Cumple"], no:["gr","No lo cumple"], duda:["gr","No lo indica"], falta:["gr","No lo adjunta"]}; // requisitos secundarios: no cambian el veredicto
-function revision(ej){
-  const caja = $("rev"); if(!caja) return;
-  const yaMuestra = catalogo.some(p => p.nombre === ej.muestra.nombre);
-  const boton = yaMuestra ? "" : '<button class="sec" id="bmuestra">Probar con un producto de muestra</button>';
-  if(!catalogo.length){ caja.innerHTML = '<p class="nota">Agrega un producto en «Mis productos» para revisarlo contra estos requisitos, o usa uno de muestra.</p>' + boton; }
-  else{
-    const puntos = x => ej.reqs.filter((r, i) => evaluar(r, x, ej.codigo, i).est === "ok").length;
-    const p = catalogo.find(x => x.id === caja.dataset.p) || catalogo.reduce((a, b) => puntos(b) > puntos(a) ? b : a); // parte por el producto que mas calza
-    const res = ej.reqs.map((r, i) => evaluar(r, p, ej.codigo, i));
-    // Lo esencial (c:1) decide el veredicto; lo secundario queda como recomendacion (aprendizaje de la prueba con ofertas reales).
-    const esen = ej.reqs.map((r, i) => i).filter(i => ej.reqs[i].c), sec = ej.reqs.map((r, i) => i).filter(i => !ej.reqs[i].c);
-    const okE = esen.filter(i => res[i].est === "ok").length, noE = esen.filter(i => res[i].est === "no").length;
-    const faltan = esen.filter(i => res[i].est === "duda" || res[i].est === "falta").length, secPend = sec.filter(i => res[i].est !== "ok").length;
-    const otro = res[0].est !== "ok"; // el primer requisito es el tipo de producto
-    const cl = noE || otro ? "ro" : faltan ? "al" : "ok";
-    const tit = otro ? "Este producto no parece ser lo que piden" : noE ? "Con este producto no cumples lo esencial" :
-      faltan ? "Antes de ofertar, te falta" + (faltan === 1 ? " 1 cosa esencial" : "n " + faltan + " cosas esenciales") : "Puedes ofertar: cumples lo esencial";
-    const sub = "Cumples " + okE + " de " + esen.length + " requisitos esenciales." + (secPend ? " Además, " + secPend + (secPend === 1 ? " detalle recomendado" : " detalles recomendados") + " por mejorar." : "");
-    const fila = (i, tabla) => '<li><span class="et ' + tabla[res[i].est][0] + '">' + tabla[res[i].est][1] + "</span><div>" +
-        (ej.reqs[i].t === "doc" ? '<label style="margin:0;font-weight:400;font-size:inherit"><input type="checkbox" data-i="' + i + '"' + (res[i].est === "ok" ? " checked" : "") + ">" + esc(ej.reqs[i].e) + "</label>" : esc(ej.reqs[i].e)) +
-        "<small>" + esc(res[i].nota) + "</small></div></li>";
-    caja.innerHTML = '<label for="revp">Producto que quiero ofrecer</label><select id="revp">' + catalogo.map(x => '<option value="' + esc(x.id) + '"' + (x.id === p.id ? " selected" : "") + ">" + esc(x.nombre) + "</option>").join("") + "</select>" +
-      '<div class="veredicto ' + cl + '"><b>' + tit + "</b><br>" + sub + "</div>" +
-      '<h2 style="margin-top:16px">Lo esencial</h2><ul class="req">' + esen.map(i => fila(i, ET)).join("") + "</ul>" +
-      (sec.length ? '<h2 style="margin-top:16px">Detalles recomendados</h2><p class="nota" style="margin:0">No te dejan fuera, pero suman puntos o evitan consultas.</p><ul class="req">' + sec.map(i => fila(i, ETS)).join("") + "</ul>" : "") + boton;
-    $("revp").onchange = () => { caja.dataset.p = $("revp").value; revision(ej); };
-    caja.querySelectorAll(".req input").forEach(ch => ch.onchange = () => { (docs[ej.codigo] = docs[ej.codigo] || {})[ch.dataset.i] = ch.checked; guardar("rp_docs", docs); revision(ej); });
-  }
-  if($("bmuestra")) $("bmuestra").onclick = () => { const n = {id: Date.now().toString(36), ...ej.muestra}; catalogo.push(n); guardar("rp_catalogo", catalogo); pintarCatalogo(); caja.dataset.p = n.id; revision(ej); };
-}
-function abrirEjemplo(i){
-  const ej = EJEMPLOS[i];
-  $("det").innerHTML = '<h3 id="dtitulo">' + esc(ej.nombre) + '</h3><div class="nota"><span class="et al">Compra de ejemplo</span> Sirve para mostrar la revisión. No es una compra real.</div>' +
-    '<dl class="tabla"><dt>Qué piden</dt><dd>' + esc(ej.pide) + "</dd></dl><h2>¿Cumplo lo que piden?</h2><div id=\"rev\"></div>" +
-    '<p class="nota" style="margin-bottom:0">En esta versión los requisitos de los ejemplos se prepararon a mano. La meta del proyecto es leerlos automáticamente desde las bases y fichas técnicas de cada compra.</p>';
-  $("dlg").showModal(); revision(ej);
-}
-// En compras reales: cruza los productos que pide la compra con el catalogo, por palabras y medidas.
-function tengo(items){
-  if(!items.length) return "";
-  if(!catalogo.length) return '<h2>¿Tengo lo que piden?</h2><p class="nota">Agrega tus productos en «Mis productos» y aquí verás cuáles de los ' + items.length + " que piden tienes.</p>";
-  let cuenta = 0;
-  const filas = items.slice(0, 12).map(it => {
-    const texto = norm([it.NombreProducto, it.Descripcion, it.Categoria].join(" ")), palabras = texto.split(" ");
-    let mejor = null, nota = 0;
-    for(const p of catalogo){
-      const ws = norm(p.nombre).split(" ").filter(w => w.length > 3 && !STOP.has(w)).map(armar);
-      if(!ws.length) continue;
-      if(!calza(ws[0], texto, palabras)) continue; // la primera palabra del nombre (el tipo de producto) tiene que estar
-      const r = ws.filter(w => calza(w, texto, palabras)).length / ws.length;
-      if(r > nota){ nota = r; mejor = p; }
-    }
-    const linea = esc(it.NombreProducto) + " <span class='nota'>× " + esc(it.Cantidad) + " " + esc(it.UnidadMedida || "") + "</span>";
-    if(!mejor || nota < 0.5) return '<li><span class="et gr">No lo veo</span><div>' + linea + "<small>No está en tu catálogo.</small></div></li>";
-    cuenta++;
-    const pide = medidas([it.NombreProducto, it.Descripcion].join(" ")), tuyas = medidas(fichaDe(mejor));
-    const faltan = pide.filter(a => !tuyas.some(b => b.fam === a.fam && parecido(b.val, a.val))).map(a => a.txt);
-    const extra = faltan.length ? " Pide estas medidas que no vi en tu ficha: " + [...new Set(faltan)].join(", ") + "." : pide.length ? " Las medidas que menciona coinciden con tu ficha." : "";
-    return '<li><span class="et ' + (faltan.length ? "al" : "ok") + '">' + (faltan.length ? "Revisar" : "Lo tienes") + "</span><div>" + linea + "<small>Coincide con tu producto «" + esc(mejor.nombre) + "»." + esc(extra) + "</small></div></li>";
-  }).join("");
-  return "<h2>¿Tengo lo que piden?</h2><p style='margin:0;font-size:14.5px'><b>De los " + Math.min(items.length, 12) + " productos revisados, tienes " + cuenta + " en tu catálogo.</b></p><ul class=\"req\">" + filas + "</ul>" +
-    '<p class="nota">Revisión automática por palabras y medidas. La garantía, los plazos y los documentos exigidos están en las bases: léelas antes de ofertar.</p>';
-}
 function pintarCatalogo(){
   $("catalogo").innerHTML = catalogo.map(p => '<div class="prod"><div><b>' + esc(p.nombre) + "</b><small>" + esc(p.caract.slice(0, 110)) + (p.caract.length > 110 ? "…" : "") + "</small><small>" +
     (p.garantia !== "" ? "Garantía " + esc(p.garantia) + " meses" : "Sin garantía indicada") + " · " + (p.entrega !== "" ? "entrega en " + esc(p.entrega) + " días" : "sin plazo indicado") + '</small></div><button class="sec" data-id="' + esc(p.id) + '" aria-label="Quitar ' + esc(p.nombre) + '">Quitar</button></div>').join("");
@@ -669,6 +347,7 @@ function preparar(filas){
   datos = filas.map(f => { const t = Buscar.expandir(norm(f[1])); return {codigo:f[0], nombre:f[1] || "", cierre:f[2], texto:t, palabras:t.split(" "), tn:t, pn:t.split(" "), tipo:tipoDe(f[0])}; });   // tn/pn: solo el nombre (para dar más peso a lo que está en el título)
   enriquecer();
 }
+
 // Forma B del radar: además del nombre, calza con la descripción y los productos de la compra (detalles.json, nocturno)
 // y con el resumen de la IA. Medido con 999 licitaciones adjudicadas: el nombre solo encuentra 25 %, B 67 %, B o C 72 %.
 function enriquecer(){
@@ -680,9 +359,11 @@ function enriquecer(){
   }
   Buscar.vocabulario(datos.map(d => d.palabras)); // vocabulario real para corregir errores de escritura
 }
+
 // Palabras que por sí solas no dicen qué vende alguien ("mantenimiento", "servicios municipales", "venta")
-const GENERICAS = /^(insum|materia|equip|articul|product|servici|vari|otro|general|element|venta|vend|arriend|alquil|manten|repar|disen|empres|ofici|person|event|municip|tecnic|soport)/; // por raíz
+const GENERICAS = /^(insum|materia|equip|articul|product|servici|vari|otro|general|element|venta|vend|arriend|alquil|manten|repar|disen|empres|ofici|person|event|municip|tecnic|soport)/;   // por raíz
 const generico = t => t.conceptos.every(alts => !/ /.test(alts[0].w || "") && GENERICAS.test(alts[0].raiz || alts[0].w));   // una frase de varias palabras («insumos médicos») no es genérica aunque empiece con una palabra genérica
+
 // Forma C: categorías de producto de Mercado Público (código ONU) que calzan con lo que vende el usuario.
 // Salen de las palabras de su perfil (comparadas con los productos adjudicados de cada categoría) y de su catálogo por RUT.
 let clasesVistas = [];
@@ -708,134 +389,7 @@ function misCategorias(ts){
   (perfil.noCats || []).forEach(c => s.delete(c)); // las que el vendedor quitó con la ✕
   return s;
 }
-// ---------- Resumenes nocturnos y motor ¿Cumplo? (IA local de Apto) ----------
-function enSimple(c){
-  const x = RES[c]; if(!x) return "";
-  const lista = a => "<ul>" + a.slice(0, 8).map(t => "<li>" + esc(t) + "</li>").join("") + "</ul>";
-  return '<h2>En simple</h2><div class="simple"><p style="margin:0 0 8px">' + esc(x.resumen) + "</p>" +
-    (x.piden && x.piden.length ? "<b>Qué piden</b>" + lista(x.piden) : "") +
-    (x.requisitos && x.requisitos.length ? "<b>Requisitos que se ven en la publicación</b>" + lista(x.requisitos)
-      : '<p class="nota" style="margin:4px 0">El detalle está en las bases técnicas: descárgalas en la ficha oficial y revísalas aquí con Apto.</p>') +
-    '<p class="nota" style="margin:6px 0 0">Resumen hecho por la IA de Apto con datos públicos de Mercado Público (' + esc(x.procesado || "") + "). Confírmalo siempre en las bases.</p></div>";
-}
-function bloqueCumplo(){
-  return "<h2>¿Cumplo con la ficha técnica real?</h2>" + (motorLocal ? formCumplo()
-    : '<p class="nota">Descarga la ficha técnica desde la ficha oficial y Apto la revisa contra tu producto, requisito por requisito. Esta función usa el motor de IA de Apto y por ahora está disponible solo en demostraciones.</p>');
-}
-function formCumplo(){
-  const ac = ".pdf,.docx,.png,.jpg,.jpeg,.webp";
-  return '<div class="cumplo"><label>Ficha técnica de la compra (PDF, Word o imagen) <a href="guia.html#ficha" target="_blank" rel="noopener" style="font-weight:400">¿Cómo la descargo?</a></label><input type="file" class="c-eett" accept="' + ac + '">' +
-    '<label>Producto que quieres ofrecer</label><select class="c-prod"><option value="">Ninguno: solo ver los requisitos</option>' +
-    catalogo.map(p => '<option value="' + esc(p.id) + '">' + esc(p.nombre) + "</option>").join("") + "</select>" +
-    '<label>Ficha de tu producto (opcional)</label><input type="file" class="c-of" accept="' + ac + '">' +
-    '<button class="principal c-ir" style="margin-top:12px">Revisar con IA</button><div class="c-out" aria-live="polite"></div>' +
-    '<p class="nota">Los archivos se procesan en el motor de Apto con IA propia y se borran al terminar. No se envían a servicios de IA de terceros. <a href="privacidad.html">Privacidad</a></p></div>';
-}
-function resultadoIA(r){
-  const reqs = r.requisitos || [];
-  if(!r.veredicto) return '<div class="veredicto al"><b>Requisitos que encontró Apto en la ficha</b><br>Elige un producto o sube su ficha para revisar si cumples.</div><ul class="req">' +
-    reqs.map(q => '<li><span class="et ' + (q.critico ? "" : "gr") + '">' + (q.critico ? "Esencial" : "Recomendado") + "</span><div>" + esc(q.texto) + "</div></li>").join("") + "</ul>" + bloquePlantilla(r);
-  const M = {cumple: "ok", no_cumple: "no", no_indica: "duda"};
-  const esen = reqs.filter(q => q.critico && !q.alerta), sec = reqs.filter(q => !q.critico && !q.alerta), alr = reqs.filter(q => q.alerta);
-  const okE = esen.filter(q => q.estado === "cumple").length, falt = esen.filter(q => q.estado === "no_indica").length;
-  const T = {CUMPLE: ["ok", "Puedes ofertar: tu oferta declara todo lo que pide la ficha"], NO_CUMPLE: ["ro", "Con este producto no cumples lo que pide la ficha"],
-    CUMPLE_CON_ALERTA: ["al", "Tu producto cumple la ficha técnica, pero antes de enviar agrega lo que falta abajo"],
-    TE_FALTA: ["al", "Antes de ofertar, te falta" + (falt === 1 ? " declarar 1 cosa" : "n declarar " + falt + " cosas")]}[r.veredicto];
-  // una línea simple con lo que hay que hacer en cada punto que no está resuelto
-  const que = q => q.estado === "cumple" ? "" : q.estado === "no_cumple"
-    ? '<span class="que">Qué hacer: ofrece un producto que sí cumpla este punto, o no ofertes a esta compra.</span>'
-    : '<span class="que">Qué hacer: escribe en tu oferta «' + esc(q.texto.replace(/^Indicar (que )?/i, "").slice(0, 90)) + '» con el número y la unidad.</span>';
-  const fila = (q, tab) => '<li><span class="et ' + tab[M[q.estado] || "duda"][0] + '">' + tab[M[q.estado] || "duda"][1] + "</span><div>" + esc(q.texto) +
-    (q.frecuente && q.estado !== "cumple" ? ' <span class="et poca">Causa frecuente de rechazo</span>' : "") + "<small>" + esc(q.motivo || "") + "</small>" + que(q) + "</div></li>";
-  const nPend = reqs.filter(q => q.estado !== "cumple" && !q.alerta ? q.critico : q.alerta && q.estado !== "cumple").length;
-  const proximo = '<div class="proximo"><b>Tu próximo paso</b><ol>' + (nPend ? "<li>Completa " + (nPend === 1 ? "el punto marcado" : "los " + nPend + " puntos marcados") + " abajo.</li>" : "") +
-    "<li>Copia el texto listo para tu oferta.</li><li>Compáralo con la ficha oficial y envía tu oferta tú mismo.</li></ol></div>";
-  const pct = esen.length ? Math.round(100 * okE / esen.length) : 0;
-  // en corto, qué falta o qué no calza (lo primero que necesita saber antes de ofertar)
-  const pend = esen.filter(q => q.estado !== "cumple");
-  const resumen = pend.length ? '<div class="pendientes"><b>Por qué todavía no puedes ofertar:</b><ul>' +
-    pend.map(q => "<li>" + esc((q.motivo || ("Falta especificar: " + q.texto)).replace(/\s*\(la ficha pide:[^)]*\)\.?$/, "")) + "</li>").join("") + "</ul></div>" : "";
-  return '<div class="veredicto ' + T[0] + '"><b>' + T[1] + "</b><br>Tu oferta declara " + okE + " de " + esen.length + " requisitos (" + pct + " %). " +
-    (pct < 100 ? "Las comisiones rechazan ofertas que no escriben el 100 % de la ficha, con número y unidad: completa lo que falta. " : "") +
-    "Revisión hecha con IA y reglas fijas: confírmala con las bases.</div>" + proximo + resumen +
-    (alr.some(q => q.estado !== "cumple") ? '<div class="alerta-rechazo"><b>⚠️ Si no lo ingresas en tu oferta, te la van a rechazar:</b><ul>' +
-      alr.filter(q => q.estado !== "cumple").map(q => "<li>" + esc(q.estado === "no_cumple" ? (q.motivo || q.texto) : "Falta indicar: " + q.texto.replace(/^Indicar (que )?/i, "")) + "</li>").join("") + "</ul></div>" : "") +
-    '<h2 style="margin-top:16px">Ficha técnica</h2><ul class="req">' + esen.map(q => fila(q, ET)).join("") + "</ul>" +
-    (alr.length ? '<h2 style="margin-top:16px">Plazo, garantía, envío y armado</h2><ul class="req">' + alr.map(q => fila(q, ET)).join("") + "</ul>" : "") +
-    (sec.length ? '<h2 style="margin-top:16px">Detalles recomendados</h2><ul class="req">' + sec.map(q => fila(q, ETS)).join("") + "</ul>" : "") + bloquePlantilla(r);
-}
-// Texto para pegar en la oferta técnica: cada requisito de la ficha, con huecos [__] donde falta el valor exacto
-function bloquePlantilla(r){
-  if(!r.plantilla) return "";
-  return '<h2 style="margin-top:16px">Texto para tu oferta técnica</h2><p class="nota">Cópialo, completa lo que está entre [corchetes] con el valor exacto de tu producto y pégalo en tu oferta. Así no se te queda nada afuera.</p>' +
-    '<textarea class="c-plantilla" rows="10" style="width:100%;font-family:inherit">' + esc(r.plantilla) + '</textarea><button type="button" class="sec c-copiar" style="margin-top:6px">Copiar texto</button>';
-}
-function activarCumplo(raiz){
-  const b = raiz.querySelector(".c-ir"); if(!b) return;
-  b.onclick = async () => {
-    const out = raiz.querySelector(".c-out"), f = raiz.querySelector(".c-eett").files[0];
-    if(!f){ out.innerHTML = '<p class="nota" style="color:var(--rojo)">Elige primero la ficha técnica de la compra.</p>'; return; }
-    const fd = new FormData(); fd.append("eett", f, f.name);
-    const of = raiz.querySelector(".c-of").files[0]; if(of) fd.append("oferta", of, of.name);
-    const p = catalogo.find(x => x.id === raiz.querySelector(".c-prod").value);
-    if(p) fd.append("producto", p.nombre + ". " + p.caract + (p.garantia !== "" ? ". Garantía: " + p.garantia + " meses" : "") + (p.entrega !== "" ? ". Plazo de entrega: " + p.entrega + " días" : ""));
-    if(!sesion){
-      out.innerHTML = '<p class="nota">Para revisar si cumples crea tu cuenta gratis: incluye <b>5 revisiones ¿Cumplo?</b>, el radar y el calendario.</p><button type="button" class="principal" id="irCuenta">Crear mi cuenta gratis</button>';
-      out.querySelector("#irCuenta").onclick = () => { try{ $("dlg").close(); }catch(e){} verVista("negocio"); const c = $("cuenta"); if(c){ c.scrollIntoView({behavior: "smooth", block: "center"}); const k = $("correo"); if(k) k.focus(); } };
-      return;
-    }
-    b.disabled = true; out.innerHTML = '<p class="nota">Enviando a la IA de Apto…</p>';
-    try{
-      if(Date.now() > sesion.vence - 60e3) await renovar();
-      const r = await fetch(MOTOR + "/cumplo", {method: "POST", body: fd, headers: {"Authorization": "Bearer " + sesion.access_token}}); const j = await r.json();
-      if(!r.ok){ const er = new Error(j.error || "Error del motor"); er.cuenta = r.status === 401 || r.status === 402; throw er; }
-      const e = await esperarTrabajo("/cumplo/", j.id, out);
-      out.innerHTML = e.error ? '<p class="nota" style="color:var(--rojo)">' + esc(e.error) + "</p>" : resultadoIA(e.resultado);
-      if(!e.error && e.restante != null) out.insertAdjacentHTML("afterbegin", '<p class="nota">Plan gratis: te quedan <b>' + e.restante + " de 5</b> revisiones ¿Cumplo?.</p>");
-      cargarPrueba();
-      if(!e.error) pedirOpinion(out, "cumplo");
-      const cp = out.querySelector(".c-copiar");
-      if(cp) cp.onclick = async () => { const t = out.querySelector(".c-plantilla"); try{ await navigator.clipboard.writeText(t.value); }catch(_){ t.select(); document.execCommand("copy"); } cp.textContent = "¡Copiado!"; setTimeout(() => cp.textContent = "Copiar texto", 1800); };
-    }catch(err){ out.innerHTML = err.cuenta ? '<p class="nota" style="color:var(--rojo)">' + esc(err.message) + "</p>" : '<p class="nota" style="color:var(--rojo)">No se pudo conectar con el motor de Apto. ' + esc(err.message) + "</p>"; }
-    b.disabled = false;
-  };
-}
-function abrirFichaReal(){
-  $("det").innerHTML = '<h3 id="dtitulo">Revisa una ficha técnica real</h3><p class="nota">Descarga la ficha técnica de cualquier compra desde Mercado Público, súbela aquí y elige tu producto. La IA de Apto lista los requisitos y te dice cuáles cumples.</p>' + formCumplo();
-  $("dlg").showModal(); activarCumplo($("det"));
-}
-function conectarIA(){
-  fetch("resumenes.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => { if(j && j.items){ RES = j.items; enriquecer(); pintar(); } }).catch(() => {});
-  fetch("sinonimos.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => { if(j && j.grupos){ Buscar.sumarSinonimos(j.grupos); pintar(); } }).catch(() => {});
-  fetch("detalles.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => { if(j && j.items){ DET = j.items; enriquecer(); pintar(); } }).catch(() => {});
-  fetch("diccionario.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => { if(j && j.clases){ Buscar.cargarDiccionario(j.clases); DICC_OK = true; pintar(); } }).catch(() => {});
-  fetch("aprendido.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => { if(j){ Buscar.cargarAprendido(j); pintar(); } }).catch(() => {});
-  fetch("competencia.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => { if(j && j.clases){ COMP = j; pintar(); } }).catch(() => {});
-  fetch("compra_agil.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => { if(j && j.clases){ CA = j; pintar(); } }).catch(() => {});
-  fetch("categorias.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => { if(j && j.categorias){ CATMAP = j.categorias; pintar(); } }).catch(() => {});
-  fetch("precios.json", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => { if(j && j.productos) PRE = j.productos; }).catch(() => {});
-  // Motor ¿Cumplo?: primero el del PC de Apto (GPU, rápido); si no está encendido, el de la nube (Hugging Face, CPU, más lento)
-  const probar = (url, ms) => { const ctl = new AbortController(); setTimeout(() => ctl.abort(), ms); return fetch(url + "/estado", {signal: ctl.signal}).then(r => r.json()).then(j => j && j.ok); };
-  const activar = (url, nube) => {
-    MOTOR = url; motorLocal = true; motorNube = nube;
-    $("motorEstado").textContent = "Lectura de documentos: en línea.";
-    if(!$("bficha")){ $("ejemplos").insertAdjacentHTML("beforeend", '<button class="principal" id="bficha">Revisar una ficha técnica real</button>'); $("bficha").onclick = abrirFichaReal; }
-  };
-  // si no se está en el PC de Apto, se usa el mismo motor a través del túnel de Cloudflare (dirección en motor.json)
-  const porTunel = () => fetch("motor.json", {cache: "no-store"}).then(r => r.json()).then(m => {
-    if(!m || !/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(m.url)) throw 0;
-    return probar(m.url, 12000).then(ok => { if(ok) activar(m.url, false); else throw 0; });
-  });
-  // al motor del PC solo se le habla directo en pruebas locales: en la página pública el navegador le pediría
-  // al cliente un permiso de "red local", y el cliente no debe configurar nada
-  const local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-  (local ? probar(MOTOR_PC, 1500) : Promise.resolve(false)).then(ok => { if(ok) return activar(MOTOR_PC, false); throw 0; })
-    .catch(() => porTunel())
-    .catch(() => { $("motorEstado").textContent = "Lectura de documentos: en mantención breve. Todo lo demás sigue funcionando; vuelve a intentar en unos minutos."; setTimeout(() => porTunel().catch(() => {}), 30000); }); // el túnel pudo cambiar de dirección: se reintenta
-}
-
 async function cargar(){
-  if(PAGINA === "app") conectarIA();
   const copia = window.SNAPSHOT;
   if(copia && copia.listado){ preparar(copia.listado); origen = "Copia guardada del " + new Date(copia.fecha).toLocaleString("es-CL",{dateStyle:"medium",timeStyle:"short"}); avisar(); pintar(); }
   // enlace directo a una compra (lo usan los correos de aviso): ?c=código
@@ -883,51 +437,13 @@ const visto = "IntersectionObserver" in window ? new IntersectionObserver(es => 
   if(e.target.id === "tnum" && $("hnum").dataset.meta) contar($("hnum"), +$("hnum").dataset.meta);
 }), {threshold: .15, rootMargin: "0px 0px -40px 0px"}) : null;
 document.querySelectorAll(".rv").forEach(el => visto ? visto.observe(el) : el.classList.add("in"));
+
 // Respaldo: lo que ya esta en pantalla aparece al cargar, y si el navegador no avisa del scroll, se muestra todo.
 requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll(".rv").forEach(el => { if(el.getBoundingClientRect().top < innerHeight) el.classList.add("in"); })));
 function mostrarTodo(){ document.querySelectorAll(".rv:not(.in)").forEach(el => el.classList.add("in")); if($("hnum").dataset.meta) contar($("hnum"), +$("hnum").dataset.meta); }
 let quietos = 0;
 addEventListener("scroll", () => { clearTimeout(quietos); quietos = setTimeout(() => document.querySelectorAll(".rv:not(.in)").forEach(el => { if(el.getBoundingClientRect().top < innerHeight - 40){ el.classList.add("in"); if(el.id === "tnum" && $("hnum").dataset.meta) contar($("hnum"), +$("hnum").dataset.meta); } }), 120); }, {passive: true});
 setTimeout(() => { if(!document.querySelector(".rv.in")) mostrarTodo(); }, 3000);
-
-// ---------- Controles ----------
-function iniciar(){
-  $("rubros").innerHTML = Object.keys(RUBROS).map(r => '<button type="button" class="chip" aria-pressed="' + perfil.rubros.includes(r) + '">' + esc(r) + "</button>").join("");
-  const resumenRubros = () => { const n = perfil.rubros.length; $("rubrosResumen").innerHTML = "<span>" + (n ? esc(perfil.rubros.slice(0, 2).join(", ")) + (n > 2 ? " y " + (n - 2) + " más" : "") : "Elegir rubros") + "</span>"; };
-  $("rubros").onclick = e => { const b = e.target.closest(".chip"); if(!b) return; const r = b.textContent; const i = perfil.rubros.indexOf(r); if(i >= 0) perfil.rubros.splice(i, 1); else perfil.rubros.push(r); b.setAttribute("aria-pressed", i < 0); resumenRubros(); cambio(); };
-  resumenRubros();
-  document.addEventListener("click", e => { const m = $("menuRubros"); if(m && m.open && !m.contains(e.target)) m.open = false; });   // se cierra al tocar fuera
-  $("region").innerHTML = '<option value="">Todo Chile</option>' + REGIONES.map(r => "<option>" + esc(r) + "</option>").join("");
-  ["extra","excluir","region","tamano"].forEach(k => { $(k).value = perfil[k] || (k === "tamano" ? "5" : ""); $(k).oninput = () => { perfil[k] = $(k).value; cambio(); }; });
-  $("plazo").value = perfil.plazo || ""; $("plazo").onchange = () => { perfil.plazo = $("plazo").value; cambio(); };
-  $("soloRegion").checked = !!perfil.soloRegion; $("soloRegion").onchange = () => { perfil.soloRegion = $("soloRegion").checked; cambio(); };
-  $("clases").onclick = e => {
-    const q = e.target.closest("[data-quitar]"), rp = e.target.closest("[data-reponer]");
-    if(q){ perfil.noCats = [...new Set((perfil.noCats || []).concat(q.dataset.quitar))]; cambio(); }
-    if(rp){ perfil.noCats = []; cambio(); }
-  };
-  $("orden").onchange = pintar;
-  $("vista").onchange = () => { perfil.vistaGuardadas = $("vista").value === "guardadas"; mostrar = INI; pintar(); };
-  $("mas").onclick = () => { mostrar += 20; pintar(); };
-  $("calguard").onclick = calendarioGuardadas;
-  $("rutbtn").onclick = catalogoPorRut;
-  if($("dondeApto")) $("dondeApto").onclick = e => { const a = e.target.closest(".op"); if(a) abrir(a.dataset.c); };
-  $("lista").onclick = e => { const a = e.target.closest(".op"); if(a) abrir(a.dataset.c); };
-  $("lista").onkeydown = e => { if(e.key === "Enter" || e.key === " "){ const a = e.target.closest(".op"); if(a){ e.preventDefault(); abrir(a.dataset.c); } } };
-  $("dlg").onclick = e => { if(e.target === $("dlg")) $("dlg").close(); };
-  $("cerrarDlg").onclick = () => $("dlg").close();
-  perfil.vistaGuardadas = false;
-  pintarCatalogo();
-  $("catalogo").onclick = e => { const b = e.target.closest("button[data-id]"); if(!b) return; catalogo = catalogo.filter(p => p.id !== b.dataset.id); guardar("rp_catalogo", catalogo); pintarCatalogo(); };
-  $("pguardar").onclick = () => {
-    const nombre = $("pnombre").value.trim(); if(!nombre){ $("pnombre").focus(); return; }
-    catalogo.push({id: Date.now().toString(36), nombre, caract: $("pcaract").value.trim(), garantia: $("pgar").value.trim(), entrega: $("pent").value.trim()});
-    guardar("rp_catalogo", catalogo); pintarCatalogo();
-    ["pnombre","pcaract","pgar","pent"].forEach(k => $(k).value = ""); $("nuevoProd").open = false;
-  };
-  $("ejemplos").onclick = e => { const b = e.target.closest("button[data-i]"); if(b) abrirEjemplo(+b.dataset.i); };
-  cargar();
-}
 let espera;
 function cambio(){ const {vistaGuardadas, ...p} = perfil; guardar("rp_perfil", p); mostrar = INI; clearTimeout(espera); espera = setTimeout(pintar, 180); }
 
@@ -953,7 +469,7 @@ async function renovar(){
   try{ guardarSesion(await sb("/auth/v1/token?grant_type=refresh_token", {method: "POST", body: JSON.stringify({refresh_token: sesion.refresh_token})}, false)); }
   catch(e){ guardarSesion(null); pintarCuenta(); }
 }
-const datosCuenta = () => { const {vistaGuardadas, ticket, ...p} = perfil; return {perfil: p, catalogo, guardadas, pasos: hechos}; }; // el ticket de la API queda solo en este navegador
+const datosCuenta = () => { const {vistaGuardadas, ticket, ...p} = perfil; return {perfil: p, catalogo, guardadas, pasos: hechos}; };   // el ticket de la API queda solo en este navegador
 function subirCuenta(){
   if(!sesion) return;
   clearTimeout(subida);
@@ -975,6 +491,7 @@ async function bajarCuenta(){
 }
 const nota = t => { const n = $("cuentaNota"); if(n) n.textContent = t; };
 let avisosPref = "diario";   // los avisos por correo vienen marcados por defecto; la persona puede desmarcarlos cuando quiera
+
 // ---------- Entrada por plan: la herramienta se abre al elegir un plan e ingresar los datos ----------
 // (Solo es la puerta de entrada de la página; el límite de revisiones ¿Cumplo? lo exige el servidor.)
 const NOMBRES_PLAN = {gratis: "Plan Gratis", radar: "Plan Radar", apto: "Plan Apto"};
@@ -993,34 +510,12 @@ function irAlPanel(plan){
   const g = document.querySelector(".planes");
   location.href = "facil.html#plan=" + plan + (g && g.dataset.ciclo === "anio" ? "&ciclo=anio" : "");
 }
+
 // Pestañas del panel en pantallas angostas (en escritorio se ven las dos columnas)
 function verVista(v){
   const m = document.querySelector("main[data-vista]"); if(!m) return;
   m.dataset.vista = v;
   document.querySelectorAll("#apTabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.vista === v)));
-}
-function iniciarPanel(){
-  let plan = new URLSearchParams(location.search).get("plan");
-  if(!NOMBRES_PLAN[plan]){ try{ plan = localStorage.getItem("apto_plan_elegido"); }catch(e){} }
-  if(!NOMBRES_PLAN[plan]) plan = "gratis";
-  $("apPlan").textContent = NOMBRES_PLAN[plan];
-  $("apSub").textContent = plan === "apto" ? "Sube las cotizaciones de tus productos y mira dónde puedes postular."
-    : plan === "radar" ? "Dinos qué vendes y te mostramos las compras que te sirven." : "Prueba el Radar: dinos qué vendes y mira las compras que te sirven.";
-  document.title = "Apto · " + NOMBRES_PLAN[plan];
-  document.querySelectorAll("#apTabs button").forEach(b => b.onclick = () => verVista(b.dataset.vista));
-  verVista((perfil.extra && perfil.extra.trim()) || (perfil.rubros && perfil.rubros.length) ? "oportunidades" : "negocio");
-  pedirEntrada(plan, false);
-}
-function pedirEntrada(plan, conScroll){
-  const H = $("herramienta"); if(!H) return;
-  if(!H.hidden){ $("app").scrollIntoView({behavior: "smooth", block: "start"}); return; }
-  try{ localStorage.setItem("apto_plan_elegido", plan); }catch(e){}
-  const E = $("entrada"); E.inert = false; E.classList.add("abierta");
-  $("entradaPlan").textContent = NOMBRES_PLAN[plan] || NOMBRES_PLAN.gratis;
-  $("entradaNota").textContent = plan === "gratis" ? "Crea tu cuenta con tu correo y registra el RUT de tu empresa. Tienes 5 revisiones ¿Cumplo? gratis, sin tarjeta."
-    : "Los planes de pago aún no se cobran: empiezas con el plan gratis (5 revisiones ¿Cumplo?) y te avisamos cuando se active el " + NOMBRES_PLAN[plan] + ".";
-  $("entradaCuenta").appendChild($("cuenta"));
-  if(conScroll) setTimeout(() => E.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center"}), 200);   // espera a que empiece a desplegarse
 }
 document.addEventListener("click", e => { const b = e.target.closest && e.target.closest(".plan-btn"); if(b) irAlPanel(b.dataset.plan);
   const cc = e.target.closest && e.target.closest(".ciclo button"); if(cc){   // Mensual / Anual
@@ -1028,7 +523,6 @@ document.addEventListener("click", e => { const b = e.target.closest && e.target
     document.querySelectorAll(".ciclo button").forEach(x => { const on = x === cc; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); });
     try{ localStorage.setItem("apto_ciclo", cc.dataset.ciclo); }catch(_){}
   } });
-if(/[?&](demo|abierto)=/.test(location.search)) desbloquear(false);   // modo demostración y pruebas internas
 
 // ---------- Plan gratis: 5 revisiones ¿Cumplo? por empresa (RUT) ----------
 // El conteo vive en Supabase (funciones registrar_empresa / consumir_cumplo): una prueba por RUT, y el motor la descuenta con tu sesión.
@@ -1079,6 +573,7 @@ async function cargarPrueba(){
     $("siEmp").onclick = () => registrar(n);
   };
 }
+
 // ---------- Plan Apto: cargas documentos de tus productos y Apto te dice dónde postular ----------
 // Los documentos (cotizaciones, fichas) los lee el motor de Apto, devuelve los productos y borra los archivos: no se guardan.
 const docProds = () => catalogo.filter(p => p.doc);
@@ -1105,6 +600,7 @@ function panelApto(D){
     $("docsIr").disabled = false;
   };
 }
+
 // Paso de revisión: la IA puede equivocarse al leer; la persona corrige y confirma antes de que los productos entren al catálogo.
 function revisarProductos(R, out){
   const n = v => (v === "" || v == null) ? "" : v;
@@ -1130,6 +626,7 @@ function revisarProductos(R, out){
     verVista("oportunidades"); const d = $("dondeApto"); if(d && d.scrollIntoView) d.scrollIntoView({behavior: "smooth", block: "start"});
   };
 }
+
 // Compras abiertas donde puedes ofertar según los productos de tus documentos: más productos tuyos = más arriba; a igual, cierra antes.
 function dondePostular(){
   const ps = docProds(), tope = +perfil.tamano;
@@ -1161,7 +658,8 @@ function pintarDonde(){
       r.porque.map(q => "tu <b>" + esc(q.p) + "</b> coincide con «" + esc(q.t) + "» en esta compra").join("; ") + ".</p></div>" + '<div class="cierre"><b>' + (r.cierre ? new Date(r.cierre).toLocaleDateString("es-CL", {day: "numeric", month: "short"}) : "—") +
       '</b><span class="et ' + cl + '">' + tx + "</span></div></article>"; }).join("") + '<p class="nota">Abre una compra para ver si cumples con ¿Cumplo?.</p>'
     : '<p class="nota">Hoy no hay compras abiertas que calcen con tus productos. Te avisamos cuando aparezcan.</p>') + "</div>";
-};
+}
+;
 function pintarCuenta(){
   const C = $("cuenta"); if(!C) return;
   if(sesion){
@@ -1212,15 +710,8 @@ function pintarCuenta(){
     catch(e){ nota("Código incorrecto o vencido. Pide uno nuevo si pasaron más de 10 minutos."); }
   };
 }
+cargar();   // portada: contador de compras abiertas
 
-if(PAGINA === "app"){
-  iniciar();
-  iniciarPanel();
-  pintarCuenta();
-  if(sesion) bajarCuenta().catch(() => {});
-}else{
-  cargar();   // portada: solo el contador de compras abiertas
-}
 // Demo de "Cómo funciona": cada vuelta de 15 s muestra un producto distinto (deportes, ferretería, imprenta y aseo). Son ejemplos ilustrativos.
 (function(){
   const demo = document.getElementById("demo"); if(!demo) return;
@@ -1258,7 +749,6 @@ if(PAGINA === "app"){
   document.querySelectorAll("[data-uf]").forEach(el => { el.textContent = clp(Math.round(+el.dataset.uf * UF_CLP * (el.dataset.iva ? 1.19 : 1) / 100) * 100); });
   document.querySelectorAll("[data-ufval]").forEach(el => { el.textContent = clp(UF_CLP); });
 })();
-
 
 // Ventanitas de ayuda: al acercar el puntero (o enfocar con el teclado, o tocar el "?" en el celular) a una tarjeta con data-ayuda,
 // aparece una ventanita que explica en simple y con un ejemplo de qué se habla.
@@ -1299,59 +789,4 @@ if(PAGINA === "app"){
   document.addEventListener("keydown", e => { if(e.key === "Escape") ocultar(); });
   document.addEventListener("click", e => { if(actual && !e.target.closest("[data-ayuda]")) ocultar(); });
   addEventListener("scroll", () => { if(actual) ocultar(); }, {passive: true});
-})();
-
-
-// ---------- Opinión al terminar un proceso: estrellas de 1 (insatisfecho) a 5 (muy satisfecho) y un comentario opcional ----------
-const ETIQ_ESTRELLAS = ["", "Muy insatisfecho", "Insatisfecho", "Más o menos", "Satisfecho", "Muy satisfecho"];
-function pedirOpinion(contenedor, proceso){
-  if(!sesion || !contenedor || contenedor.querySelector(".opinion")) return;
-  const d = document.createElement("div"); d.className = "opinion";
-  d.innerHTML = '<p class="op-t"><b>¿Qué te pareció el servicio?</b></p>' +
-    '<div class="op-est" role="radiogroup" aria-label="Calificación de 1 a 5 estrellas">' + [1,2,3,4,5].map(n => '<button type="button" role="radio" aria-checked="false" data-n="' + n + '" aria-label="' + n + " de 5: " + ETIQ_ESTRELLAS[n] + '">★</button>').join("") + '</div>' +
-    '<p class="op-eq nota"><span>1 = insatisfecho</span><span>5 = muy satisfecho</span></p>' +
-    '<label class="op-c">Cuéntanos tu opinión (opcional)<textarea maxlength="600" rows="3" placeholder="¿Qué te sirvió? ¿Qué mejorarías? No escribas datos personales."></textarea></label>' +
-    '<div class="acciones"><button type="button" class="op-env" disabled>Enviar opinión</button><button type="button" class="sec op-no">Ahora no</button></div><p class="nota op-msg" role="status"></p>';
-  contenedor.appendChild(d);
-  let n = 0; const est = d.querySelectorAll(".op-est button"), env = d.querySelector(".op-env"), msg = d.querySelector(".op-msg");
-  const pintarEst = v => est.forEach(b => { const on = +b.dataset.n <= v; b.classList.toggle("on", on); b.setAttribute("aria-checked", +b.dataset.n === n); });
-  est.forEach(b => { b.onclick = () => { n = +b.dataset.n; pintarEst(n); env.disabled = false; msg.textContent = ETIQ_ESTRELLAS[n]; }; b.onmouseenter = () => pintarEst(+b.dataset.n); b.onfocus = () => pintarEst(+b.dataset.n); });
-  d.querySelector(".op-est").onmouseleave = () => pintarEst(n);
-  d.querySelector(".op-no").onclick = () => d.remove();
-  env.onclick = async () => {
-    if(!n) return; env.disabled = true;
-    try{
-      await sb("/rest/v1/opiniones", {method: "POST", headers: {"Prefer": "return=minimal"}, body: JSON.stringify({proceso, estrellas: n, comentario: d.querySelector("textarea").value.trim().slice(0, 600) || null})});
-      d.innerHTML = '<p class="op-t"><b>¡Gracias por tu opinión!</b> Nos ayuda a mejorar Apto.</p>';
-    }catch(err){ msg.textContent = "No se pudo enviar: " + err.message; env.disabled = false; }
-  };
-}
-
-
-// Los cuadros de RUT aceptan solo dígitos y K, y se escriben con puntos y guion automáticos
-function formatearRut(v){
-  let t = String(v).replace(/[^0-9kK]/g, "").toUpperCase();
-  t = t.replace(/K(?=.)/g, "").slice(0, 9);            // la K solo puede ir al final
-  if(t.length < 2) return t;
-  const cuerpo = t.slice(0, -1).replace(/\B(?=(\d{3})+(?!\d))/g, "."), dv = t.slice(-1);
-  return cuerpo + "-" + dv;
-}
-document.addEventListener("input", e => {
-  const el = e.target; if(!el || (el.id !== "rutEmp" && el.id !== "rutcat")) return;
-  const f = formatearRut(el.value); if(f !== el.value) el.value = f;
-});
-
-// Modo demo para grabar el video: ?demo=1 (o ?demo=aseo, ?demo=computacion). Llena un perfil de ejemplo sin guardar nada del visitante.
-(function(){
-  const m = /[?&]demo=([\w-]*)/.exec(location.search); if(!m) return;
-  const EJ = {"1": ["notebook, computadores, tóner", "Araucanía"], computacion: ["notebook, computadores, tóner", "Araucanía"], aseo: ["servicio de aseo, insumos de limpieza", "Araucanía"], jardines: ["mantención de áreas verdes", "Araucanía"]};
-  const e = EJ[m[1] || "1"] || EJ["1"];
-  try{ localStorage.removeItem("rp_perfil"); }catch(x){}
-  setTimeout(() => {
-    const t = $("extra"), r = $("region"); if(!t) return;
-    t.value = e[0]; perfil.extra = e[0]; t.dispatchEvent(new Event("input", {bubbles: true}));
-    if(r){ const o = [...r.options].find(x => x.textContent.includes(e[1])); if(o){ r.value = o.value; perfil.region = o.value; r.dispatchEvent(new Event("input", {bubbles: true})); } }
-    const b = document.createElement("div"); b.textContent = "Modo demostración · datos de ejemplo"; b.style.cssText = "position:fixed;bottom:10px;left:10px;background:#1D4E9E;color:#fff;padding:4px 10px;border-radius:8px;font-size:12px;z-index:50";
-    document.body.appendChild(b);
-  }, 2500);
 })();

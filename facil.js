@@ -85,10 +85,8 @@
     pantalla.innerHTML = html;
     pantalla.classList.toggle("ancha", !!pantalla.querySelector("ul.compras")); // tarjetas: usan todo el ancho
     abrirFiltros();
-    // en un plan o su pago, el botón rojo sirve para volver al inicio
-    var rojo = document.querySelector("header .cta"), enPlan = /^#(plan|pagar)=/.test(location.hash);
-    rojo.textContent = enPlan ? "Volver al inicio" : "Ver los planes";
-    rojo.setAttribute("href", enPlan ? "index.html" : "index.html#planes");
+    // en un plan o su pago no va el botón rojo: ya se está en los planes y arriba está «Volver»
+    document.querySelector("header .cta").hidden = /^#(plan|pagar)=/.test(location.hash);
     document.title = titulo + " · Apto fácil";
     var h = pantalla.querySelector("h1");
     h.tabIndex = -1;

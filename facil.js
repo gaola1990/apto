@@ -9,7 +9,7 @@
   var VISIBLES = 20; // compras por tanda; la persona puede pedir 50, 100 o 200
 
   var pantalla = document.getElementById("pantalla");
-  var datos = [], DET = {}, RES = {}, mostrar = VISIBLES;
+  var datos = [], DET = {}, RES = {}, pagina = 0;
   var vista = "", pasos = 0; // última compra abierta y cuántas pantallas se avanzó dentro de la página
 
   var norm = Buscar.norm || function (s) {
@@ -301,7 +301,7 @@
   }
   var ninguna = '<p class="nota ojo">Ninguna compra calza con esos filtros.</p>';
   function refiltrar(foco) {
-    mostrar = porTanda();
+    pagina = 0;
     repintarLista();
     var e = pantalla.querySelector(foco);
     if (e) e.focus();
@@ -555,12 +555,11 @@
     repintarLista = misCompras;
     pintar(volverApto + "<h1>" + (vivas.length ? "Puedes postular a " + (res.length < vivas.length ? res.length + " de " + vivas.length + " compras" : res.length + (res.length === 1 ? " compra" : " compras")) : "Hoy no hay compras para tus productos") + "</h1>" +
       (vivas.length ? "<p>Toca una para verla.</p>" + controles(vivas) + (res.length ? "" : ninguna) : "<p>Vuelve mañana: se publican compras nuevas cada día.</p>") +
-      '<ul class="compras">' + res.slice(0, mostrar).map(function (x) { return tarjeta(x.d, "Calza con: <b>" + esc(x.mios.join(", ")) + "</b>"); }).join("") + "</ul>" +
-      (res.length > mostrar ? '<button type="button" id="mas">Ver más compras</button>' : "") + avisoQuitadas(todas) +
+      '<ul class="compras">' + tramo(res).map(function (x) { return tarjeta(x.d, "Calza con: <b>" + esc(x.mios.join(", ")) + "</b>"); }).join("") + "</ul>" +
+      paginas(res.length) + avisoQuitadas(todas) +
       '<button type="button" data-ir="postular">Preparar una cotización</button><button type="button" data-ir="subir">Subir otra cotización</button>' + ayuda("Hola, usé Apto y quiero ayuda para postular."), "Dónde postular");
     contador();
     activarQuitadas(misCompras);
-    verMas(misCompras);
     restaurar();
   }
 
@@ -639,7 +638,7 @@
       this.disabled = true;
       await sumarCatalogo(nuevos);
       if (mio !== turno) return;
-      mostrar = porTanda();
+      pagina = 0;
       if (location.hash === "#apto") ruta(); else location.hash = "apto";
     });
   }
@@ -709,15 +708,20 @@
     });
   }
 
-  function verMas(repintar) {
-    var mas = document.getElementById("mas");
-    if (mas) mas.addEventListener("click", function () {
-      var desde = mostrar;
-      mostrar += porTanda();
-      repintar();
-      var nuevo = pantalla.querySelectorAll(".compra")[desde];
-      if (nuevo) nuevo.focus();
-    });
+  // La lista va por páginas; si se acorta (filtro o «No me sirve»), queda en la última que exista.
+  function tramo(res) {
+    var n = porTanda();
+    pagina = Math.max(0, Math.min(pagina, Math.ceil(res.length / n) - 1));
+    return res.slice(pagina * n, (pagina + 1) * n);
+  }
+  function paginas(total) {
+    var hay = Math.ceil(total / porTanda());
+    if (hay < 2) return "";
+    var boton = function (a, texto) {
+      return '<button type="button"' + (a < 0 || a >= hay ? " disabled" : "") + ' data-pagina="' + a + '">' + texto + "</button>";
+    };
+    return '<nav class="paginas" aria-label="Páginas">' + boton(pagina - 1, "← Anterior") +
+      "<span>Página " + (pagina + 1) + " de " + hay + "</span>" + boton(pagina + 1, "Siguiente →") + "</nav>";
   }
   function restaurar() { // al volver del detalle, queda en la misma compra
     if (!vista) return;
@@ -740,12 +744,11 @@
     pintar(
       "<h1>" + (res.length < vivas.length ? res.length + " de " + vivas.length + " compras" : res.length + (uno ? " compra" : " compras")) + " para «" + esc(q) + "»</h1>" +
       "<p>Toca una para ver de qué se trata.</p>" + controles(vivas) + (!res.length && vivas.length ? ninguna : "") +
-      '<ul class="compras">' + res.slice(0, mostrar).map(function (d) { return tarjeta(d); }).join("") + "</ul>" +
-      (res.length > mostrar ? '<button type="button" id="mas">Ver más compras</button>' : "") + avisoQuitadas(todas) + cambiar +
+      '<ul class="compras">' + tramo(res).map(function (d) { return tarjeta(d); }).join("") + "</ul>" +
+      paginas(res.length) + avisoQuitadas(todas) + cambiar +
       ayuda("Hola, vendo " + q + " y quiero ayuda para venderle al Estado."),
       "Compras para " + q);
     activarQuitadas(function () { lista(q); });
-    verMas(function () { lista(q); });
     restaurar();
   }
 
@@ -799,7 +802,7 @@
     vista = "";
     verQuitadas = false;
     filtro = { ver: filtro.ver }; // cuántas ver es una preferencia: se mantiene entre búsquedas
-    mostrar = porTanda();
+    pagina = 0;
     abierto = false;
     pasos++;
     if (location.hash.slice(1) === hash) ruta(); else location.hash = hash;
@@ -809,6 +812,7 @@
     var b = ev.target.closest("button");
     if (!b) return;
     if (b.id === "sinfiltros") { filtro = { orden: filtro.orden, ver: filtro.ver }; refiltrar('[data-f="orden"]'); }
+    else if (b.dataset.pagina !== undefined) { pagina = +b.dataset.pagina; repintarLista(); } // pintar() vuelve arriba
     else if (b.dataset.marca) tocarMarca(b);
     else if (b.dataset.q) ir("q=" + encodeURIComponent(b.dataset.q));
     else if (b.dataset.volver !== undefined) {

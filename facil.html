@@ -109,6 +109,10 @@ dd button{margin:0 0 0 .6rem;padding:0;background:none;box-shadow:none;text-deco
 :focus-visible{outline:3px solid var(--marca);outline-offset:3px}
 [hidden]{display:none}
 @media (max-width:359px),(max-height:500px){header{position:static}html{scroll-padding-top:0}}
+.paginas{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;margin:1.2rem 0}
+.paginas button{margin:0}
+@media (max-width:420px){.paginas{gap:6px;font-size:.85rem}.paginas button{padding:.45rem .75rem;font-size:.88rem}}
+.paginas button:disabled{opacity:.4;cursor:default}
 @media (min-width:900px){
 main.ancha{max-width:calc(1180px + 32px)}
 .puertas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -135,9 +139,9 @@ ul.compras li{margin:0}
 </main>
 <noscript><p style="padding:1rem">Para usar esta página activa JavaScript, o escríbenos por <a href="https://wa.me/56982944893">WhatsApp</a>.</p></noscript>
 <script src="datos.js"></script>
-<script src="buscar.js?v=202612102212"></script>
+<script src="buscar.js?v=202612102237"></script>
 <script src="postular.js?v=202612102300"></script>
-<script src="facil.js?v=202612102212"></script>
+<script src="facil.js?v=202612102237"></script>
 <script src="visitas.js"></script>
 </body>
 </html>

@@ -7108,6 +7108,7 @@
 {"codigo": "4316-6-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["851222"], "organismo": "Ilustre Municipalidad de Curepto", "region": "Región del Maule"}
 {"codigo": "2735-186-LP26", "fecha": "2026-12-11", "oferentes": 6, "tipo": "LP", "clases": ["801416"], "organismo": "I MUNICIPALIDAD LO BARNECHEA", "region": "Región Metropolitana de Santiago"}
 {"codigo": "3512-40-LE26", "fecha": "2026-12-11", "oferentes": 3, "tipo": "LE", "clases": ["501615"], "organismo": "I MUNICIPALIDAD DE ILLAPEL", "region": "Región de Coquimbo"}
+{"codigo": "1658-287-LE26", "fecha": "2026-12-10", "oferentes": 1, "tipo": "LE", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE TEMUCO", "region": "Región de la Araucanía"}
 {"codigo": "3712-92-LE26", "fecha": "2026-12-11", "oferentes": 1, "tipo": "LE", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE LOS VILOS", "region": "Región de Coquimbo"}
 {"codigo": "2793-157-LE26", "fecha": "2026-12-10", "oferentes": 10, "tipo": "LE", "clases": ["311623"], "organismo": "Municipalidad de Huechuraba", "region": "Región Metropolitana de Santiago"}
 {"codigo": "554734-23-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["901516"], "organismo": "I MUNICIPALIDAD DE PEUMO", "region": "Región del Libertador General Bernardo O´Higgins"}
@@ -7135,6 +7136,7 @@
 {"codigo": "1057547-407-LR26", "fecha": "2026-12-07", "oferentes": 3, "tipo": "LR", "clases": ["851222"], "organismo": "SERVICIO DE SALUD VALDIVIA HOSPITAL BASE", "region": "Región de Los Ríos"}
 {"codigo": "5147-57-LE26", "fecha": "2026-12-11", "oferentes": 1, "tipo": "LE", "clases": ["151015"], "organismo": "ILUSTRE MUNICIPALIDAD DE TIMAUKEL", "region": "Región de Magallanes y de la Antártica"}
 {"codigo": "1195-39-L126", "fecha": "2026-12-11", "oferentes": 1, "tipo": "L1", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "region": "Región Aysén del General Carlos Ibáñez del Campo"}
+{"codigo": "554734-20-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["601410"], "organismo": "I MUNICIPALIDAD DE PEUMO", "region": "Región del Libertador General Bernardo O´Higgins"}
 {"codigo": "3756-55-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["601410"], "organismo": "I MUNICIPALIDAD DE PELARCO", "region": "Región del Maule"}
 {"codigo": "4190-37-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["421215"], "organismo": "I MUNICIPALIDAD DE CALDERA", "region": "Región de Atacama"}
 {"codigo": "3810-25-LE26", "fecha": "2026-12-09", "oferentes": 8, "tipo": "LE", "clases": ["251725"], "organismo": "ILUSTRE MUNICIPALIDAD DE PICHILEMU", "region": "Región del Libertador General Bernardo O´Higgins"}
@@ -7223,7 +7225,6 @@
 {"codigo": "3474-87-LE26", "fecha": "2026-12-11", "oferentes": 1, "tipo": "LE", "clases": ["451216"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región Metropolitana de Santiago"}
 {"codigo": "1079650-87-LE26", "fecha": "2026-12-09", "oferentes": 8, "tipo": "LE", "clases": ["421820", "422918", "422942", "422948"], "organismo": "SERVICIO DE SALUD CONCEPCION", "region": "Región del Biobío"}
 {"codigo": "730736-43-CO26", "fecha": "2026-12-11", "oferentes": 3, "tipo": "CO", "clases": ["601410"], "organismo": "I MUNICIPALIDAD DE PAREDONES", "region": "Región del Libertador General Bernardo O´Higgins"}
-{"codigo": "4301-79-LE26", "fecha": "2026-12-11", "oferentes": 5, "tipo": "LE", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE ZAPALLAR", "region": "Región de Valparaíso"}
 {"codigo": "3326-65-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["781801"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región Metropolitana de Santiago"}
 {"codigo": "1057492-146-LP26", "fecha": "2026-12-11", "oferentes": 4, "tipo": "LP", "clases": ["921019"], "organismo": "HOSPITAL ORIENTE DR LUIS TISNE BROUSSE", "region": "Región Metropolitana de Santiago"}
 {"codigo": "1057500-79-LE26", "fecha": "2026-12-11", "oferentes": 20, "tipo": "LE", "clases": ["851219"], "organismo": "SERVICIO DE SALUD METROPOLITANO SUR ORIENTE", "region": "Región Metropolitana de Santiago"}
@@ -7428,6 +7429,7 @@
 {"codigo": "1978-113-LE26", "fecha": "2026-12-11", "oferentes": 19, "tipo": "LE", "clases": ["511416", "511417", "511518", "511919", "851218"], "organismo": "SERVICIO DE SALUD DEL MAULE", "region": "Región del Maule"}
 {"codigo": "3568-38-L126", "fecha": "2026-12-10", "oferentes": 4, "tipo": "L1", "clases": ["461615"], "organismo": "I MUNICIPALIDAD DE PANGUIPULLI", "region": "Región de Los Ríos"}
 {"codigo": "1057402-197-LP26", "fecha": "2026-12-11", "oferentes": 1, "tipo": "LP", "clases": ["422015"], "organismo": "HOSPITAL CLINICO DE MAGALLANES DR. LAUTARO NAVARRO AVARIA", "region": "Región de Magallanes y de la Antártica"}
+{"codigo": "1162-10-LE26", "fecha": "2026-12-10", "oferentes": 1, "tipo": "LE", "clases": ["811416"], "organismo": "SERVICIO AGRICOLA Y GANADERO", "region": "Región de Magallanes y de la Antártica"}
 {"codigo": "3017-88-L126", "fecha": "2026-12-11", "oferentes": 2, "tipo": "L1", "clases": ["151015"], "organismo": "I MUNICIPALIDAD DE LOTA", "region": "Región del Biobío"}
 {"codigo": "685103-9-LE26", "fecha": "2026-12-10", "oferentes": 1, "tipo": "LE", "clases": ["731521"], "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA", "region": "Región del Biobío"}
 {"codigo": "2585-189-LE26", "fecha": "2026-12-09", "oferentes": 4, "tipo": "LE", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE ARICA", "region": "Región de Arica y Parinacota"}

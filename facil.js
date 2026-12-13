@@ -95,7 +95,34 @@
     window.scrollTo(0, 0);
   }
 
+  // ---------- Descargar las compras marcadas «Voy a postular» (CSV con punto y coma y BOM: Excel en español lo abre bien) ----------
+  function fechaCsv(f) {
+    var d = new Date(f), dos = function (n) { return (n < 10 ? "0" : "") + n; };
+    return isNaN(d) ? "" : dos(d.getDate()) + "-" + dos(d.getMonth() + 1) + "-" + d.getFullYear() + " " + dos(d.getHours()) + ":" + dos(d.getMinutes());
+  }
+  function celdaCsv(s) {
+    s = String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+    if (/^[=+\-@]/.test(s)) s = "'" + s; // que Excel no lo lea como fórmula
+    return '"' + s.replace(/"/g, '""') + '"';
+  }
+  function descargarPostulaciones() {
+    var filas = [["Código", "Nombre", "Fecha de cierre"]].concat(Object.keys(marcas("rp_voy")).map(function (c) {
+      var d = datos.filter(function (x) { return x.codigo === c; })[0];
+      return [c, d ? legible(d.nombre) : "", d ? fechaCsv(d.cierre) : ""];
+    }));
+    var texto = "﻿" + filas.map(function (f) { return f.map(celdaCsv).join(";"); }).join("\r\n") + "\r\n";
+    var url = URL.createObjectURL(new Blob([texto], { type: "text/csv;charset=utf-8" }));
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "mis-postulaciones.csv";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  }
+
   function inicio(error) {
+    var hayVoy = Object.keys(marcas("rp_voy")).length > 0;
     pintar(
       volverApto + "<h1>¿Qué vendes?</h1>" +
       "<p>Te mostramos qué está comprando el Estado. Es gratis y sin registrarte.</p>" +
@@ -104,7 +131,8 @@
       (error ? '<p class="error" id="e">Escribe una palabra, por ejemplo: pan, muebles o fletes.</p>' : "") +
       '<button class="principal" type="submit">Buscar compras</button></form>' +
       '<h2>O toca un ejemplo</h2><div class="ejemplos">' +
-      EJEMPLOS.map(function (e) { return '<button type="button" data-q="' + esc(e) + '">' + esc(e) + "</button>"; }).join("") + "</div>",
+      EJEMPLOS.map(function (e) { return '<button type="button" data-q="' + esc(e) + '">' + esc(e) + "</button>"; }).join("") + "</div>" +
+      (hayVoy ? '<button type="button" id="descargar">Descargar mis postulaciones</button>' : ""),
       "Radar");
     if (error) document.getElementById("q").focus();
     document.getElementById("f").addEventListener("submit", function (ev) {
@@ -828,7 +856,8 @@
   pantalla.addEventListener("click", function (ev) {
     var b = ev.target.closest("button");
     if (!b) return;
-    if (b.id === "sinfiltros") { filtro = { orden: filtro.orden, ver: filtro.ver }; refiltrar('[data-f="orden"]'); }
+    if (b.id === "descargar") descargarPostulaciones();
+    else if (b.id === "sinfiltros") { filtro = { orden: filtro.orden, ver: filtro.ver }; refiltrar('[data-f="orden"]'); }
     else if (b.dataset.pagina !== undefined) { pagina = +b.dataset.pagina; repintarLista(); } // pintar() vuelve arriba
     else if (b.dataset.marca) tocarMarca(b);
     else if (b.dataset.q) ir("q=" + encodeURIComponent(b.dataset.q));

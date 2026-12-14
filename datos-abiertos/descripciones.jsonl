@@ -54933,3 +54933,795 @@
 {"cat": "801117", "prod": "80111715", "t": "Profesionales Ingeniero/a Eléctrico/a conforme a términos de referencia adjuntos."}
 {"cat": "801117", "prod": "80111715", "t": "Profesionales Topógrafo/a conforme a términos de referencia adjuntos."}
 {"cat": "801117", "prod": "80111715", "t": "Profesionales Ingeniero/a Comercial conforme a términos de referencia adjuntos."}
+{"cat": "432115", "prod": "43211508", "t": "Computadores personales Arriendo de 22 PC All In One, 3 Notebooks y Plataforma Gestión de Requerimientos por 48 Meses"}
+{"cat": "511422", "prod": "51142215", "t": "Clorhidrato de buprenorfina Buprenorfina, parche transdérmico 35\r\nmicrogramos/hora."}
+{"cat": "511018", "prod": "51101815", "t": "Nistatina Nistatina, suspensión oral 100.000 UI/ml. Frasco con gotario de 24 ml. Vía oral"}
+{"cat": "511716", "prod": "51171631", "t": "Preparado laxante de polietilenglicol Picosulfato de sodio, solución oral gotas 7,5\r\nmg/ml. Frasco con gotario de 10 ml. Vía Oral."}
+{"cat": "511817", "prod": "51181704", "t": "Dexametasona Dexametasona 4 mg. Comprimidos, administración oral"}
+{"cat": "121622", "prod": "12162207", "t": "Melatonina Melatonina 3 mg, con registro sanitario ISP vigente. Comprimidos o cápsula, administración oral."}
+{"cat": "511422", "prod": "51142206", "t": "Sulfato de morfina Morfina en gotas 20 mg/ml. Frasco de vidrio ámbar, de 20 ml con\r\ngotario y tapa de polietileno."}
+{"cat": "511422", "prod": "51142206", "t": "Sulfato de morfina Morfina 30 mg, de liberación prolongada. Cápsulas de administración oral. De liberación prolongada."}
+{"cat": "511718", "prod": "51171816", "t": "Ondansetrón Ondansetron 8 mg. Comprimidos SL"}
+{"cat": "511716", "prod": "51171631", "t": "Preparado laxante de polietilenglicol Polietilenglicol 17 g, con registro sanitario ISP\r\nvigente. Sobre, administración oral\r\n\r\n"}
+{"cat": "511422", "prod": "51142235", "t": "Clorhidrato de tramadol Tramadol 100 mg. Cápsula de administración oral\r\n"}
+{"cat": "461716", "prod": "46171621", "t": "Grabadoras de sonido o vídeo de vigilancia La Escuela de Música del Campus Talca requiere fortalecer la seguridad de sus dependencias. "}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas MONITOR DESFIBRILADOR, SEGÚN ESPECIFICACIONES TÉCNICAS EN ANEXO N°4 LÍNEA N°1."}
+{"cat": "422725", "prod": "42272504", "t": "Sets o kits de anestesia BOMBAS DE INFUSIÓN DE JERINGA CON SISTEMA TCI, SEGÚN ESPECIFICACIONES TÉCNICAS EN ANEXO N°4 LÍNEA N°2."}
+{"cat": "422719", "prod": "42271907", "t": "Productos o accesorios de aspirador respiratorio BOMBA DE ASPIRACIÓN PORTÁTIL, SEGÚN ESPECIFICACIONES TÉCNICAS EN ANEXO N°4 LÍNEA N°3."}
+{"cat": "931316", "prod": "93131608", "t": "Servicios de suministro de alimentos CONTRATACIÓN DE SERVICIOS DE ALIMENTACIÓN PARA ACTIVIDAD DENOMINADA “GIRA RECREATIVA PARA PERSONAS MAYORES, AÑO 2026”"}
+{"cat": "521415", "prod": "52141535", "t": "Parrillas eléctricas de interior de uso doméstico Parrilla eléctrica portátil, fabricada en metal de color negro, potencia de 1.500 W, superficie antiadherente con dos espacios de cocción, termómetro integrado para control de temperatura y tapa de vidrio. Dimensiones de 45 cm de ancho por 33 cm de profun"}
+{"cat": "521517", "prod": "52151709", "t": "Set de cubiertos Set de 4 utensilios para asado, compuesto por pinza de 33 cm para manipulación de alimentos, espátula de 34 cm con diseño ergonómico y filo integrado, tenedor robusto para carne de 34,5 cm y cuchillo de 36 cm con mango de madera. Productos nuevos y sin us"}
+{"cat": "831115", "prod": "83111501", "t": "Servicio telefónico local "}
+{"cat": "421316", "prod": "42131608", "t": "Uniformes para el personal sanitario 133 funcionarios (distribuidos en 112 mujeres y 21 hombres). El requerimiento contempla un total de 532 prendas, correspondientes a 266 conjuntos compuestos por dos (2) pantalones y dos (2) tops por cada funcionario"}
+{"cat": "921019", "prod": "92101902", "t": "Servicios de ambulancia SERVICIO DE ARRIENDO DE VEHÍCULO TIPO AMBULANCIA PARA LA DIRECCIÓN DE DIALISIS.\"SERVICIO DE TRASLADO DE PACIENTES EN SITUACIÓN DE EMERGENCIA DESDE EL CENTRO DE DIÁLISIS AL CENTRO DE URGENCIA MÁS CERCANO\". SE ADJUNTAN AGES."}
+{"cat": "411161", "prod": "41116105", "t": "Reactivos o soluciones químicos SACAROSA (2 unidad)"}
+{"cat": "411161", "prod": "41116105", "t": "Reactivos o soluciones químicos TUBOS CÓNICOS DE CENTRIFUGACIÓN DE 15 ML (20 unidad)"}
+{"cat": "411161", "prod": "41116105", "t": "Reactivos o soluciones químicos PLACAS DE CULTIVO CELULAR DE 12 POCILLOS (200 unidad)"}
+{"cat": "411161", "prod": "41116105", "t": "Reactivos o soluciones químicos TUBOS DE CITOMETRÍA DE 5 ML (2 unidad)"}
+{"cat": "411161", "prod": "41116105", "t": "Reactivos o soluciones químicos GENTAMYCIN (1 unidad.)"}
+{"cat": "411161", "prod": "41116105", "t": "Reactivos o soluciones químicos PUNTA PARA MICROPIPETA DE 0,1- 10 L. (20 unidad.)"}
+{"cat": "411161", "prod": "41116105", "t": "Reactivos o soluciones químicos SUERO FETAL BOVINO GRADO INVESTIGACIÓN MED (SFB) (1 unidad.)"}
+{"cat": "411161", "prod": "41116105", "t": "Reactivos o soluciones químicos M-MLV REVERSE TRANSCRIPTAS (2 unidad)"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias Adquisición de dominio adicional para Licencia Sitefinity Professional. Ofertar por el valor neto total de la adquisición, en dólares e indicar el detalle en el Anexo N°3 “Oferta Económica y Plazo de activación”"}
+{"cat": "221016", "prod": "22101610", "t": "Distribuidoras de áridos MATERIAL GRANULAR CANTO VIVO Tmax 1 1/2\". Puesto sobre piso en Recinto Fiscal de Rauco en Ruta J-60 km 5,200 de la Dirección de Vialidad Provincia de Curicó"}
+{"cat": "421524", "prod": "42152425", "t": "Resinas de base para dentaduras Materiales de odontología restauradora, preventiva y rehabilitación oral (REQUISITOS INDICADOS EN LINEA 1) (Presupuesto disponible Línea 1: $8.700.000 IVA INCLUIDO)"}
+{"cat": "411220", "prod": "41122004", "t": "Jeringas de toma de muestras Insumos clínicos para procedimientos odontológicos y quirúrgicos (REQUISITOS INDICADOS EN LINEA 2) (Presupuesto disponible Línea 2: $3.850.000 IVA INCLUIDO)"}
+{"cat": "421322", "prod": "42132205", "t": "Guantes quirúrgicos Insumos de bioseguridad, desinfección e higiene clínica (REQUISITOS INDICADOS EN LINEA 3) (Presupuesto disponible Línea 3: $2.950.000 IVA INCLUIDO)"}
+{"cat": "301019", "prod": "30101918", "t": "Acero perforado Bits T38 retráctil. Grupo 1"}
+{"cat": "201213", "prod": "20121305", "t": "Zapatas guía Zapata de 700 mm. Grupo 2"}
+{"cat": "311616", "prod": "31161601", "t": "Pernos de anclaje Perno zapata con tuerca. Grupo 2"}
+{"cat": "311717", "prod": "31171711", "t": "Engranajes de anillo Orings N.° 225-7738. Grupo 2"}
+{"cat": "311717", "prod": "31171711", "t": "Engranajes de anillo Orings N.° 225-7739. Grupo 2"}
+{"cat": "251720", "prod": "25172009", "t": "Buje de automotor Bujes de balde N.° 228-5615. Grupo 2"}
+{"cat": "311624", "prod": "31162414", "t": "Calzo Porta calza esquinera KH30. Grupo 3"}
+{"cat": "311624", "prod": "31162414", "t": "Calzo Porta calzas centrales KH30. Grupo 3"}
+{"cat": "311624", "prod": "31162414", "t": "Calzo Calzas KH30 HEAVY DUTY. Grupo 3"}
+{"cat": "311816", "prod": "31181604", "t": "Sello mecánico Seguros de calzas KH30. Grupo 3"}
+{"cat": "401420", "prod": "40142007", "t": "Mangueras especiales Manguera radiador bote superior radiador. Grupo 3"}
+{"cat": "311617", "prod": "31161705", "t": "Tuerca tapa Tapa radiador 15 PSI. Grupo 3"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos CONTRATACIÓN DE SERVICIOS DE LOCUTOR DEPORTIVO RADIO MUNICIPALIDAD DE REQUINOA"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos CONTRATACIÓN DE SERVICIOS DE LOCUTOR CAMPESINO RADIO MUNICIPALIDAD DE REQUINOA"}
+{"cat": "311624", "prod": "31162413", "t": "Cierre de presión Precinto de seguridad desechable de polímero de alta resistencia térmica Autoclavable entre 121° y 134°, con pistón resistente de 5 a 7cm de longitud."}
+{"cat": "411161", "prod": "41116105", "t": "Reactivos o soluciones químicos Kit analizador de dureza (Debe incluir: 100 tabletas indicadoras de dureza, 100ml solución amoniacal, 1 frasco de reacción de 40ml y equivalente complex 1 ó complex 10)"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias Renovación de licencia sistema Gestión de Filas integrado con AVIS para el Hospital San José de Casablanca"}
+{"cat": "731811", "prod": "73181104", "t": "Servicios de Pintar MANTENIMIENTO Y PINTADO INTERIOR DE VIVIENDAS FISCALES"}
+{"cat": "911115", "prod": "91111503", "t": "Limpieza en seco CONTRATACIÓN DEL SERVICIO DE ASEO Y LIMPIEZA PARA LAS DEPENDENCIAS DEL CONSULTORIO VÍCTOR DOMINGO SILVA, AÑO 2027"}
+{"cat": "451215", "prod": "45121504", "t": "Cámaras digitales CAMARA DE SEGURIDAD SOLAR PT 24/7 HIKVISION 4G 4 AMP PD66 BAT 9000 AUTOFOCO"}
+{"cat": "391213", "prod": "39121303", "t": "Cajas eléctricas CAJA ESTANCA 100*100"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PERFIL CUADRADO 40 X 40, 2 MM"}
+{"cat": "111017", "prod": "11101704", "t": "Acero PLANCHA NEGRA DE METAL 3.0 X 1,0 MT 1.2 MM"}
+{"cat": "311616", "prod": "31161601", "t": "Pernos de anclaje PERNOS CON TURCAS Y GOLILLAS DE APRETE 3 HILO COMPLETO"}
+{"cat": "432119", "prod": "43211903", "t": "Monitores de pantalla táctil MONITOR DIRECCION MEDIO AMBIENTE"}
+{"cat": "432016", "prod": "43201602", "t": "Gabinete, rack, chasis o bastidores para equipos de red RACK TV 55\""}
+{"cat": "111017", "prod": "11101704", "t": "Acero POSTE METALICO"}
+{"cat": "221016", "prod": "22101614", "t": "Revestimientos de pavimento de hormigón HORMIGON H20"}
+{"cat": "411065", "prod": "41106514", "t": "Líneas celulares estables de mamíferos PLAN DE DATOS MOVILES PARA 10 CAMARAS POR 12 MESES"}
+{"cat": "321016", "prod": "32101622", "t": "Memoria flash TARJETA DE MEMORIA 64 GB"}
+{"cat": "811121", "prod": "81112105", "t": "Web Hosting SERVICIO HOSTING PLATAFORMA GESTION DOCUMENTAL, 2FA, RESPALDO, SOPORTE, MANTENCION Y ACTUALIZACION. CONTRATO POR 12 MESES. SEGUN ANEXO TECNICO ADJUNTO."}
+{"cat": "432315", "prod": "43231505", "t": "Software de gestión de recursos humanos CONTRATO DE SERVICIO DE SOFTWARE DE GESTIÓN DE PERSONAL CON SOPORTE Y ACCESORIOS PARA EL CONTROL DE ASISTENCIA PARA LA CCM CONCEPCIÓN Y SUB CENTROS MÉDICOS DEPENDIENTES "}
+{"cat": "521415", "prod": "52141523", "t": "Hervidores y teteras ADQUISICION DE TERMO HERVIDOR, TAZAS, PLATILLOS, PLATO RECTANGULAR, CUCHARAS DE TE, AZUCARERA. PRESUPUESTO DISPONIBLE $300.000"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria Servicio completo de Branding, según especificaciones técnicas adjuntas. (Monto máximo disponible para línea $3.000.000 IVA incluido)"}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria Adquisición de 2 pendones roller de 80 x 200 cm, según especificaciones técnicas. Monto máximo total de la línea: $100.000 IVA incluido. Las ofertas que superen este monto serán declaradas inadmisibles para esta línea."}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria Impresión de 6.000 flyers de 15 x 20 cm, en tres diseños de 2.000 unidades cada uno, a color por una cara, en papel couché de 170 gramos por metro cuadrado. Monto máximo de la línea: $500.000 IVA incluido."}
+{"cat": "821215", "prod": "82121505", "t": "Impresión promocional o publicitaria Adquisición de 2 pendones roller de 80 x 200 cm, según especificaciones técnicas. Monto máximo total de la línea: $100.000 IVA incluido. Las ofertas que superen este monto serán declaradas inadmisibles para esta línea."}
+{"cat": "731811", "prod": "73181104", "t": "Servicios de Pintar MANTENIMIENTO Y PINTADO INTERIOR DE VIVIENDAS FISCALES, SEGUN BASES\nADMINISTRATIVAS Y ANEXO TÉCNICO ADJUNTO"}
+{"cat": "301036", "prod": "30103601", "t": "Vigas de madera Piezas de coigue de 2x4\" x 3,60 mts"}
+{"cat": "301036", "prod": "30103601", "t": "Vigas de madera Piezas de coigue de 4x4\" x 3,60 mts"}
+{"cat": "301036", "prod": "30103601", "t": "Vigas de madera Piezas de coigue de 2x8\" x 3,60 mts"}
+{"cat": "301036", "prod": "30103601", "t": "Vigas de madera Piezas de coigue de 4x8\" x 3,60 mts"}
+{"cat": "301036", "prod": "30103601", "t": "Vigas de madera Piezas de coigue de 4x8\" x 5,00 mts"}
+{"cat": "301036", "prod": "30103601", "t": "Vigas de madera Piezas de coigue de 3x10\" x 3,60 mts"}
+{"cat": "301036", "prod": "30103601", "t": "Vigas de madera Piezas de coigue de 3x10\" x 5,00 mts"}
+{"cat": "301036", "prod": "30103601", "t": "Vigas de madera Piezas de coigue de 8x8\" x 5,00 mts"}
+{"cat": "301036", "prod": "30103601", "t": "Vigas de madera Piezas de coigue de 14x14\" x 5,00 mts"}
+{"cat": "411044", "prod": "41104423", "t": "Incubadoras refrigeradas 02-007-002-0231 @ INCUBADORA CO₂"}
+{"cat": "312313", "prod": "31231313", "t": "Tubería de plástico Tubería según detalle en anexo económico adjunto"}
+{"cat": "501015", "prod": "50101545", "t": "Verduras deshidratadas CONTRATO SUMINISTRO ALIMENTACIÓN, ARTÍCULOS ASEO, BEBESTIBLES FRUTAS Y VERDURAS PARA LAS DIFERENTES ACTIVIDADES MUNICIPALES YA SEAN CON FONDOS PROPIOS Y/O DE ORGANISMO EXTERNOS QUE FINANCIAN PROGRAMAS GUBERNAMENTALES” PERIODO ENERO 2027 A DICIEMBRE 2028, "}
+{"cat": "841315", "prod": "84131501", "t": "Seguros de edificios o de su contenido Contratacion Seguros a 16 Establecimientos Educacionales Urbanos y Departamento de Educacion desde 30 Diciembre del 2026 al 31 Diciembre del 2027."}
+{"cat": "401515", "prod": "40151510", "t": "Bombas de agua Servicio de mantenimiento de bombas de impulsión de agua potable de los centros que conforman la red de salud de Hualaihué. Se adjunta especificaciones técnicas de cada sistema de impulsión de los diferentes centros"}
+{"cat": "421616", "prod": "42161631", "t": "Sistemas de purificación de agua de la unidad de hemodiálisis Servicio de sanitizado y lavado de estanques de acopio de agua de potable de los diferentes centros de salud de la comuna de Hualaihué."}
+{"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios TROCAR TORAX C/CANULA 8 FR"}
+{"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios TROCAR TORAX C/CANULA 10 FR"}
+{"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios TROCAR TORAX C/CANULA 12 FR"}
+{"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios TROCAR TORAX C/CANULA 14 FR"}
+{"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios TROCAR TORAX C/CANULA 16 FR"}
+{"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios TROCAR TORAX C/CANULA 20 FR"}
+{"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios TROCAR TORAX C/CANULA 24 FR"}
+{"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios TROCAR TORAX C/CANULA 28 FR"}
+{"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios TROCAR TORAX C/CANULA 32 FR"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios CAJA PRÓTESIS TOTAL CODO"}
+{"cat": "411158", "prod": "41115830", "t": "Analizadores de glucosa 294.000 Cintas o Tiras reactivas de Glicemia.\r\nAdemás debe considerar en comodato:\r\n294.000 Lancetas\r\n641 Tomadores de Glicemia\r\n641 Lanceteros\r\nDeberá considerar el valor unitario por Frasco o Paquete de Cintas el valor asociado del resto de dispositivos"}
+{"cat": "761217", "prod": "76121701", "t": "Tratamiento de aguas servidas convenio servicio retiro de lodos planta de tratamiento de aguas servidas Laraquete"}
+{"cat": "432326", "prod": "43232609", "t": "Software de biblioteca SUSCRIPCIÓN DE BASES DE DATOS ACADÉMICAS"}
+{"cat": "301022", "prod": "30102203", "t": "Plancha de hierro PLANCHA RECUBRIMIENTO AZM 150 ZINC 5V 0.3 MM (0,895 x 3,50 M) COLOR GRIS."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje CABALLETE / CUMBRERA DE ZINC (LARGO 2,00 M)."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje PLANCHA OSB ESTRUCTURAL 9.5 MM (1.22 x 2.44 M)."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje LISTÓN PINO CEPILLADO (2 x 2\" x 3,2 M)."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje TORNILLO PUNTA BROCA TECHO 2\" (CAJA 100 UNIDADES)."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje TORNILLO FIJACIÓN OSB / MADERA 1 5/8\" (CAJA 500 UNIDADES)."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje FIELTRO ASFÁLTICO CORRUGADO 15 LB (ROLLO DE 40 M2 - BARRERA HUMEDAD) MARCA DYNAFLEX O SIMILAR."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje SELLADOR POLIURETANO ELÁSTICO DE ALTO MÓDULO (300/600 ML)."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje PINTURAS CARROCERÍAS CHASIS - PU 2K - TINETA 10 L NARANJA TRÁFICO."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje PINTURAS CARROCERÍAS CHASIS - PU 2K - TINETA 10 L BLANCO TRÁFICO."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje GALÓN WASH PRIMER / IMPRIMANTE DE ADHERENCIA PARA ZINC."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje SET PARA PINTAR PREMIUM RODILLO + BOCHAS (7 PIEZAS) MARCA CONDOR O SIMILAR."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje ÁNGULO LAMINADO ACERO 65x5 MM 6 M (REFUERZO PERIMETRAL)."}
+{"cat": "311623", "prod": "31162301", "t": "Perfiles de montaje GALÓN DILUYENTE POLIURETANO GRADO TÉCNICO."}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos SERVICIO BANQUETERIA PROGRAMA PEQUEÑAS LOCALIDADES DE QUEPE. PRESUPUESTO $700.000 IMPUESTO NCLUIDO"}
+{"cat": "531018", "prod": "53101802", "t": "Abrigos y chaquetas para hombre PARKA 3 EN 1"}
+{"cat": "531018", "prod": "53101804", "t": "Abrigos y chaquetas para mujer PARKA 3 EN 1"}
+{"cat": "781803", "prod": "78180302", "t": "Estacionamientos El objetivo de la contratación es establecer las directrices para otorgar en concesión vías consideradas Bienes Nacionales de Uso Público, destinadas a la explotación comercial del servicio de estacionamientos controlados, conforme a los TTR."}
+{"cat": "261417", "prod": "26141703", "t": "Sistemas de dosimetría de patrón secundario Dosimetría Personal para Funcionarios"}
+{"cat": "411048", "prod": "41104809", "t": "Unidad de análisis sedimentológico ANÁLISIS DE TOMA DE MUESTRA PRODUCTOS PESQUEROS PARA CERTIFICACIÓN DE CALIDAD DE LA PLANTA EN PRODUCTOS. SEGÚN ANEXO TECNICO ADJUNTO."}
+{"cat": "141116", "prod": "14111610", "t": "Cartulina •10  Estuches de Goma EVA colores varios 20*30 cm /•10estuches de Cartulina 26.5*37.5 cm /•04 Cajas de Apretadores doble clip negro/•10 Estuches de Lápices scripto  de 36 /*2 pack resmas de 500 hojas/*2 pack tintas impresora (ver especificaciones en bases"}
+{"cat": "441028", "prod": "44102801", "t": "Plastificadoras 01 Termolaminadora Plastificadora Profesional , según la siguiente especificación:\r\n•4 Rodillos 600 W con Temperatura regulable 100-200°C y 100Micas \r\n"}
+{"cat": "601017", "prod": "60101705", "t": "Materiales de recursos de pensamiento analítico 01 Carta conectados / 01 Cartas yo y mi autoestima/ 01 Cartas yo y mis miedos/ 01 Cartas yo y mis relaciones sociales/01 Cartas yo y mis pensamientos/ 01 Cartas crianzas SOS/ 01 Plenamente/ 01 Bingo Antiestrés /(ver bases administrativas adjuntas)"}
+{"cat": "251726", "prod": "25172602", "t": "Parachoques para automóviles adquisicion de Perno cuchilla (bulón anclaje) Nro. 5J4773\nCuchilla moto de 15 perforaciones Nro. 7D1577\nTuerca Nro. 2J3506\npara Motoniveladora marca Caterpillar Modelo 140K\n"}
+{"cat": "251726", "prod": "25172602", "t": "Parachoques para automóviles adquisicion de Pernos cuchilla 5/8x2-1/4\nCuchilla moto 500BH 7 pies de 15 perforaciones\nTuerca 5/8 GRD8 \npara Motoniveladora John Deere Modelo 770 d\n"}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal EJECUCIÓN DEL PROYECTO HABITABITABILIDAD 2025"}
+{"cat": "391115", "prod": "39111515", "t": "Artefactos para lámpara proyectada hacia abajo LÁMPARA UV PARA RESINA PPESULK O SIMILAR, 34 LED, INALÁMBRICA, PLEGABLE, CON PANTALLA LCD"}
+{"cat": "271117", "prod": "27111712", "t": "Extractores EXTRACTOR DE AIRE EN LÍNEA PARA DUCTO 4 / 100 MM HZ-100P - 55W - 330 M/H (IMPRESORA DE RESINA)"}
+{"cat": "271117", "prod": "27111712", "t": "Extractores EXTRACTOR DE AIRE PROFAN TT 100 (LASER) O SIMILAR"}
+{"cat": "451116", "prod": "45111603", "t": "Pantallas de proyección PANTALLA PROFESIONAL SAMSUNG O SIMILAR 55 PULGADAS 4K UHD 2160P 24/7, WIFI, DP, HDMI (DEBE SER ESTE MODELO EXACTO"}
+{"cat": "432119", "prod": "43211903", "t": "Monitores de pantalla táctil MARCOS TÁCTILES IR TOUCH 55 PULGADA"}
+{"cat": "721028", "prod": "72102801", "t": "Renovación de edificios, casas, señales y monumentos En el marco de la ejecución del Programa Habitabilidad 2025, se requiere ejecutar intervenciones y mejoras en las viviendas de las familias beneficiarias, a fin de optimizar sus condiciones básicas de habitabilidad y bienestar."}
+{"cat": "911116", "prod": "91111603", "t": "Servicios de cocina o preparación de comidas SERVICIO DE ALIMENTACIÓN CONTRATADA PARA LA DOTACIÓN DE LA ALCALDÍA DE MAR DE PARGUA PARA EL AÑO 2027"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir Aciclovir 5% crema/ungüento. Según TTAR N°211"}
+{"cat": "512412", "prod": "51241201", "t": "Ácido salicílico Ácido acetilsalicílico 500 mg comprimido. Según TTAR N°211"}
+{"cat": "511015", "prod": "51101572", "t": "Azitromicina Azitromicina 200 mg/5 mL jarabe. Según TTAR N°211"}
+{"cat": "111015", "prod": "11101522", "t": "Carbón activado Carbón activado en polvo. Según TTAR N°211."}
+{"cat": "511015", "prod": "51101504", "t": "Clindamicina Clindamicina 600 mg comprimido. Según TTAR N°211."}
+{"cat": "511420", "prod": "51142001", "t": "Acetaminofen Clonixinato de lisina 100mg/2mL ampolla. Según TTAR N°211."}
+{"cat": "511421", "prod": "51142121", "t": "Diclofenaco Diclofenaco 1,5% o 15 mg/ml gotas frasco 15 a 20 mL. Según TTAR N°211."}
+{"cat": "511421", "prod": "51142121", "t": "Diclofenaco Diclofenaco 12,5 mg supositorio. Según TTAR N°211"}
+{"cat": "511517", "prod": "51151703", "t": "Epinefrina Epinefrina 2,25% solución para nebulizar. Según TTAR N°211."}
+{"cat": "511017", "prod": "51101715", "t": "Antiparasitario tópico Permetrina Permetrina 1% loción, frasco 100 a 120 mL. Según TTAR N°211."}
+{"cat": "511017", "prod": "51101715", "t": "Antiparasitario tópico Permetrina Permetrina 1% shampoo, frasco 100 a 120 mL. Según TTAR N°211."}
+{"cat": "511716", "prod": "51171622", "t": "Fosfato sódico Fosfato de sodio enema rectal 133 ml. Según TTAR N°211."}
+{"cat": "511417", "prod": "51141709", "t": "Flufenazina Flufenazina 25 mg/2 ml ampolla. Según TTAR N°211."}
+{"cat": "512123", "prod": "51212303", "t": "Fluoresceína sódica Fluoresceina 1% sol oftálmica o en tiras. Según TTAR N°211."}
+{"cat": "511217", "prod": "51121752", "t": "Clorhidrato de hidralazina Hidralazina 20 mg/ml ampolla. Según TTAR N°211."}
+{"cat": "511018", "prod": "51101811", "t": "Ketoconazol Ketoconazol 2% shampoo, frasco de 100 a 150 mL. Según TTAR N°211."}
+{"cat": "511421", "prod": "51142123", "t": "Ketorolaco trometamol Ketorolaco 10 mg comprimido. Según TTAR N°211."}
+{"cat": "511429", "prod": "51142904", "t": "Lidocaína Lidocaína 3% sin vasoconstrictor ampolla. Según TTAR N°211."}
+{"cat": "511718", "prod": "51171806", "t": "Metoclopramida Metoclopramida 2 mg/ml gotas. Según TTAR N°211."}
+{"cat": "511719", "prod": "51171908", "t": "Misoprostol Misoprostol 200 mcg/dosis óvulo. Según TTAR N°211."}
+{"cat": "511018", "prod": "51101815", "t": "Nistatina Nistatina 100.000 UI suspensión oral. Según TTAR N°211."}
+{"cat": "511618", "prod": "51161812", "t": "Combinación clorfeniramina-acetaminofeno Paracetamol 125 mg supositorio. Según TTAR N°211."}
+{"cat": "511618", "prod": "51161812", "t": "Combinación clorfeniramina-acetaminofeno Paracetamol 80 mg o 160 mg comprimido. Según TTAR N°211."}
+{"cat": "511015", "prod": "51101513", "t": "Neomicina Ungüento neomicina-bacitracina 15 gramos dérmico. Según TTAR N°211."}
+{"cat": "511015", "prod": "51101513", "t": "Neomicina Ungüento neomicina-bacitracina 10 gramos endonasal. Según TTAR N°211."}
+{"cat": "911119", "prod": "91111901", "t": "Jardines infantiles o salas cunas SERV. SALA CUNA PARA UN MENOR DE 2 AÑOS, PERIODO ENE.27 A JUL.28. EN LA LINEA DE OFERTA DE MERCADO PUBLICO POSTULAR CON EL VALOR NETO TOTAL DEL SERVICIO Y COMPLETAR EN SU TOTALIDAD Y ADJUNTAR ANEXO N°1 ECONOMICO. VER MAS DETALLES EN BASES ADJUNTA"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados SERVICIO DE MOVILIZACIÓN PARA PROGRAMA RUTA MÉDICA"}
+{"cat": "521615", "prod": "52161535", "t": "Grabadoras digitales CANASTA N°1 – LICEO CACIQUE COLIN\r\n"}
+{"cat": "432117", "prod": "43211708", "t": "Trackballs y mouse de computador CANASTA N°2 – ESCUELA POLONIA GUTIERREZ"}
+{"cat": "431915", "prod": "43191510", "t": "Comunicaciones bilaterales por radio CANASTA N°3 – LICEO BICENTENARIO DE BATUCO \r\n"}
+{"cat": "432115", "prod": "43211503", "t": "Notebook, laptop o computador portátil excepto Tablet PC CANASTA N°4 – LICEO BICENTENARIO DE BATUCO "}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos ARRIENDO DE CAMION RECOLECTOR PARA EJECUTAR EL SERVICIO DE RECOLECCIÓN DE RESIDUOS DOMICILIARIOS, GENERADOS EN EL LITORAL COSTERO LA TEMPORADA ESTIVAL 2027, COMUNA DE HUASCO."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios \"SERVICIO DE ASEO PARA LAS OFICINAS DE LA DELEGACIÓN Y DE LA COMPIN ARAUCO\"  DE LA SEREMI DE SALUD REGIÓN DEL BIOBIO (SC15)"}
+{"cat": "261417", "prod": "26141703", "t": "Sistemas de dosimetría de patrón secundario CONVENIO SERVICIOS DE DOSIMETRÍA CON LECTURA E INFORME TRIMESTRAL PARA EL HOSPITAL DE   SALAMANCA AÑO 2027"}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia “COMPRA DE SERVICIOS DE SEGURIDAD PARA EL HOSPITAL COMUNITARIO SALUD FAMILIAR DR. EDUARDO CONTRERAS TRABUCCO DE COELEMU”"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales CONTRATACION DE SERVICIOS PROFESIONALES DE ABOGADO"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales CONTRATACION DE SERVICIOS DE ABOGADO ASESOR"}
+{"cat": "432217", "prod": "43221721", "t": "Equipo de comunicación de datos de radiofrecuencia ARRIENDO, PROVISIÓN Y MANTENCIÓN DE EQUIPOS DE COMUNICACIÓN RADIAL PARA LA\r\nDIRECCIÓN DE SEGURIDAD PÚBLICA DE LA COMUNA DE SAN RAMÓN"}
+{"cat": "411018", "prod": "41101802", "t": "Generadores de rayos X Servicio de mantención preventiva y correctiva del equipo de Rayos X osteopulmonar digital Samsung GF50 del SAR Ancud, años 2026-2028, según Bases Administrativas y Especificaciones Técnicas adjuntas."}
+{"cat": "821018", "prod": "82101801", "t": "Campañas publicitarias "}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal CONSERVACIÓN ZONAS DE SERVICIO COLEGIO SAN RAFAEL"}
+{"cat": "801117", "prod": "80111701", "t": "Servicios de contratación de personal CONTRATACIÓN DE 2 TÉCNICOS EN PÁRVULOS PARA EL CLUB ESCOLAR DEL HOSPITAL COMUNITARIO DE QUEILEN."}
+{"cat": "721315", "prod": "72131502", "t": "Construcción de casas ADQUISICION DE MATERIALES PARA CONSTRUCCION, INSUMOS ELECTRICOS Y SANITARIOS PARA BENEFICIARIOS DEL PROGRAMA DE HABITABILIDAD, DE ACUERDO A LO INDICADO EN BASES ADMINISTRATIVAS Y TECNICAS ADJUTOS A LA PRESENTE LICITACION."}
+{"cat": "731521", "prod": "73152102", "t": "Servicio de reparación de equipo de fabricación Servicios de mano de obra especializada para la instalación de componentes previamente adquiridos, con pruebas de puesta en marcha y comprobación operativa de Perforadora Hidráulica Furukawa, conforme se detalla en las bases técnicas."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, PARA FURGON FIAT MODELO MAXI CARGO AÑO 2013, PATENTE DWHW-16, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) PARA FURGON FIAT MODELO MAXI CARGO AÑO 2013, PATENTE DWHW-16, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, PARA CAMIONETA TOYOTA MODELO HILUX DLX AÑO 2010, PATENTE CJDP-14, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) PARA CAMIONETA TOYOTA MODELO HILUX DLX AÑO 2010, PATENTE CJDP-14, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, PARA CAMIONETA MAHINDRA MODELO PIK UP AÑO 2015, PATENTE GXRR-33, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) PARA CAMIONETA MAHINDRA MODELO PIK UP AÑO 2015, PATENTE GXRR-33, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS"}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, PARA AMBULANCIA MERCEDES BENZ MODELO SPRINTER 315 AÑO 2014, PATENTE GFPX-40, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) PARA AMBULANCIA MERCEDES BENZ MODELO SPRINTER 315 AÑO 2014, PATENTE GFPX-40, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, PARA CAMION MERCEDES BENZ MODELO ATEGO 1016 AÑO 2014, PATENTE DWHW-26, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) PARA CAMION MERCEDES BENZ MODELO ATEGO 1016 AÑO 2014, PATENTE DWHW-26, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, PARA AMBULANCIA MERCEDES BENZ MODELO SPRINTER 415 AÑO 2017, PATENTE JHFS-34, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) PARA AMBULANCIA MERCEDES BENZ MODELO SPRINTER 415 AÑO 2017, PATENTE JHFS-34, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, PARA MINI BUS VOLKSWAGEN MODELO 9.160 OD AÑO 2022, PATENTE RFJZ-72, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (30) PARA MINI BUS VOLKSWAGEN MODELO 9.160 OD AÑO 2022, PATENTE RFJZ-72, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, PARA MINI BUS MAXUS MODELO G10 MINIBUS AÑO 2024, PATENTE SXVD-21, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (10) PARA MINI BUS MAXUS MODELO G10 MINIBUS AÑO 2024, PATENTE SXVD-21, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, CAMIONETA TOYOTA MODELO HILUX AÑO 2025, PATENTE VGZJ-82, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) CAMIONETA TOYOTA MODELO HILUX AÑO 2025, PATENTE VGZJ-82, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, CAMIONETA TOYOTA MODELO HILUX AÑO 2025, PATENTE VGZK-60, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) CAMIONETA TOYOTA MODELO HILUX AÑO 2025, PATENTE VGZK-60, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, CAMIONETA TOYOTA MODELO HILUX AÑO 2025, PATENTE VGZK-84, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) CAMIONETA TOYOTA MODELO HILUX AÑO 2025, PATENTE VGZK-84, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, CAMIONETA TOYOTA MODELO HILUX AÑO 2025, PATENTE VGZK-95, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) CAMIONETA TOYOTA MODELO HILUX AÑO 2025, PATENTE VGZK-95, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, CAMIONETA TOYOTA MODELO HILUX AÑO 2027, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) CAMIONETA TOYOTA MODELO HILUX AÑO 2027, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, CAMIONETA TOYOTA MODELO HILUX AÑO 2027, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (5) CAMIONETA TOYOTA MODELO HILUX AÑO 2027, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA DE SEGURO VEHICULAR, MINIBUS HYUNDAI STARIA AÑO 2027, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones POLIZA ASIENTO PASAJERO (11) MINIBUS HYUNDAI STARIA AÑO 2027, DE ACUERDO A EETT., SE SOLICITA COMPLETAR ANEXOS ADMINISTRATIVOS Y TECNICOS OBLIGATORIOS."}
+{"cat": "841017", "prod": "84101704", "t": "Servicios de cobranzas Servicio de Cobranza Prejudicial ."}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos Servicio de Arriendo de Vehículos para el año 2027\r\n•Grupo N.º 1: Camionetas, comprende las líneas N.º 1, 2 y 3, correspondientes al arriendo de tres camionetas"}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos Servicio de Arriendo de Vehículos para el año 2027\r\n•Grupo N.º 2: Furgones, comprende las líneas N.º 4 y 5, correspondientes al arriendo de un furgón con capacidad para 10+1 personas y un furgón con capacidad para 14+1 personas"}
+{"cat": "601241", "prod": "60124102", "t": "Productos de artesanía multicultural 1\tLAB-0057\tPALOS DE HELADOS (UD) 10 mm ancho app \t8000"}
+{"cat": "511015", "prod": "51101507", "t": "Penicilina 2\tLAB-1009\tSensidiscos de Aztreonam 30 µg, para pruebas de susceptibilidad antimicrobiana por difusión en disco.\tUNIDAD\t1000"}
+{"cat": "511015", "prod": "51101507", "t": "Penicilina 3\tLAB-1010\tSensidiscos de Ceftazidima/Avibactam 30/20 µg, para pruebas de susceptibilidad antimicrobiana por difusión en disco.\tUNIDAD\t1000"}
+{"cat": "411221", "prod": "41122108", "t": "Asas o agujas de inoculación microbiológica 4\tLAB-0076\tAsas de inoculación metálicas calibradas de 1 µL, desechables, estériles, para uso microbiológico.\tUNIDAD\t50"}
+{"cat": "121716", "prod": "12171605", "t": "Pigmentos orgánicos 5\tLAB-0184\tSafranina presentación botella de 2.5 lts.\tBOTELLA"}
+{"cat": "411156", "prod": "41115607", "t": "Tiras para ensayos selectivos de iones 6\tLAB-0734\tTiras indicadoras redox de anaerobiosis, para uso en jarras de cultivo microbiológico, con cambio de color indicativo de condiciones aeróbicas y anaeróbicas. Presentación en envase de 50 a 100 unidades.\tCAJA\t12"}
+{"cat": "411041", "prod": "41104112", "t": "Contenedores de recogida de orina 7\tLAB-0802\tFrascos con medio de transporte para muestras destinadas al estudio microbiológico de microorganismos anaerobios, que permitan mantener la viabilidad de los microorganismos durante el transporte hasta su procesamiento en el laboratorio. Sistema"}
+{"cat": "411162", "prod": "41116205", "t": "Kits de exámenes rápidos 8\tLAB-0726\tTest Rapido Hanta IgM en Suero o Plasma, todo Incluido para realizacion de la tecnica. Debe cumplir requisitos informados por el ISP.\tUNIDAD\t6"}
+{"cat": "421415", "prod": "42141502", "t": "Palitos con casquillo de fibra 9\tLAB-0889\tTórulas estériles con vástago metálico, con dracón y/o dralón y/o nylon para pcr.\tUNIDAD\t6000"}
+{"cat": "411161", "prod": "41116129", "t": "Kits de ensayo microbiológicos o bacteriológicos, o suministros 10\tLAB-0949\tTest para detección de Leptospira en muestras clínicas, con reactivos y materiales necesarios para su realización.\tUNIDAD\t1200"}
+{"cat": "411228", "prod": "41122808", "t": "Bandejas de uso general 11\tLab-0563\tBandejas plastica  Porta  objeto de 5cm x3cm aprox. para 10 laminas\tUNIDAD\t10"}
+{"cat": "411221", "prod": "41122104", "t": "Matraces de cultivo de tejidos 12\tLAB-0318\tMEDIO DE CULTIVO PARA CARIOTIPO EN SANGRE PERIFERICA *ENVIO DE 1 UD MUESTRA\tUNIDAD\t60"}
+{"cat": "411228", "prod": "41122804", "t": "Soportes para tubos de ensayo 13\tLAB-0549\tGRADILLAS PLASTICAS PARA 40 TUBOS DE DIAMETRO DE 25 MM\tUNIDAD\t50"}
+{"cat": "123523", "prod": "12352302", "t": "Sales metálicas inorgánicas 14\tLAB-0164\tdi-sodio hidrogenofosfato dihidratado P.A NA2HPO4*2H2O 1000G\tUNIDAD\t1"}
+{"cat": "121715", "prod": "12171506", "t": "Tintes naturales 15\tLAB-0696 \tTINCIÓN MAY GRUNWALD LTS \tUNIDAD\t5"}
+{"cat": "411218", "prod": "41121805", "t": "Probetas graduadas de laboratorio 16\tLAB-0498 \tPROBETAS DE VIDRIO 1000 CC GRADUADAS CON ESCALA DE ESMALTE CONTRASTANTE \tUNIDAD\t10"}
+{"cat": "411221", "prod": "41122101", "t": "Placas o cajas Petri 17\tLAB-0098 \tPlacas Petri plásticas desechables medida aproximada de 90 mm diametro y 15 mm de alto, estériles.\tUNIDAD\t2000"}
+{"cat": "411216", "prod": "41121607", "t": "Puntas de pipeta universales 18\tLAB-0694 \tPUNTAS AMARILLA CON CORONA. DESECHABLE \tUNIDAD\t30000"}
+{"cat": "411216", "prod": "41121607", "t": "Puntas de pipeta universales 19\tLAB-0482 \tPUNTAS DESECHABLES AMARILLAS SIN CORONA \tUNIDAD\t30000"}
+{"cat": "411226", "prod": "41122605", "t": "Aceite de inmersión para microscopio 20\tLAB-0107\t ACEITE DE INMERSIÓN PARA MICROSCOPIA. APTO PARA FLUORESCENCIA, ≤ 1500PPB A 365 NM. CON ÍNDICE DE REFRACCIÓN ≤ 1.515, PRESENTACIÓN FCO 100 ML. UNIDAD 50\tUNIDAD\t40"}
+{"cat": "411130", "prod": "41113036", "t": "Microplacas 21\tLAB-0521\tMICROPLACAS CON POCILLO EN U PARA TÉCNICA ELISA, 96 POCILLOS POR PLACA, TRANSPARENTES, NO ESTÉRILES, QUE INCLUYAN TAPA INDIVIDUAL\tDETERMINACION\t200"}
+{"cat": "411161", "prod": "41116129", "t": "Kits de ensayo microbiológicos o bacteriológicos, o suministros 22\tLAB-0648\tTEST DE CHAGAS CON EQUIPO EN COMODATO, QUE CUMPLA CON LOS REQUISITOS EXIGIDOS POR EL ISP. \tUNIDAD\t5000"}
+{"cat": "411161", "prod": "41116129", "t": "Kits de ensayo microbiológicos o bacteriológicos, o suministros 23\tLAB-0950\tTest para detección de Helicobacter pylori en muestras fecales, con reactivos y materiales necesarios para su realización.\tUNIDAD\t1200"}
+{"cat": "411062", "prod": "41106215", "t": "Reactivos para la preparación de levaduras competentes 24\tLAB-1006 \tReactivo de aglutinación por látex para detección de antígeno de Cryptococcus spp., incluyendo C. neoformans y C. gattii.\tUNIDAD\t500"}
+{"cat": "811117", "prod": "81111705", "t": "Arquitectura de sistemas Creacion sistema integral que resuma solicitudes de BT"}
+{"cat": "811117", "prod": "81111704", "t": "Diseño de base de datos Creacion de BD propia"}
+{"cat": "811121", "prod": "81112103", "t": "Servicios de diseño de sitio Web Plataforma interactiva que muestra resultados del proyecto"}
+{"cat": "811120", "prod": "81112001", "t": "Proceso de datos online Codigos para ejecutar procesos solicitados para obtener resultados del proyecto"}
+{"cat": "811118", "prod": "81111801", "t": "Seguridad para computadores, redes e Internet asegurar protocolos de funcionamiento del sistema para evitar filtracion de datos no deseado"}
+{"cat": "421427", "prod": "42142716", "t": "Pesario Segun formulario N°4"}
+{"cat": "422417", "prod": "42241707", "t": "Soportes para caminar (PRO0003) ANDADOR DE PASEO FIJO.-"}
+{"cat": "261116", "prod": "26111601", "t": "Generadores diesel Generador 50HZ diesel de potencia 36 Kva/400 V, se considera sistema trifásico de 380 V, insonorizado\r\n\r\nEspecificaciones técnicas completas en el TDR adjunto"}
+{"cat": "811415", "prod": "81141504", "t": "Ensayo y calibrado de equipos SERVICIO DE VERIFICACIÓN Y/O CALIBRACIÓN A DIFERENTES EQUIPOS DE LABORATORIO DE LA UNIVERSIDAD DEL BÍO-BÍO"}
+{"cat": "311624", "prod": "31162404", "t": "Grapas de ferretería Contrato de suministro para artículos de ferretaría y productos relacionados."}
+{"cat": "511420", "prod": "51142002", "t": "Ácido acetilsalicílico ÁCIDO ACETILSALICÍLICO 100MG COMPRIMIDO"}
+{"cat": "511218", "prod": "51121818", "t": "Atorvastatina ATORVASTATINA 20MG COMPRIMIDO"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias AMLODIPINO 10MG COMPRIMIDO"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias AMLODIPINO 5MG COMPRIMIDO"}
+{"cat": "511518", "prod": "51151801", "t": "Atenolol ATENOLOL 50MG COMPRIMIDO"}
+{"cat": "511217", "prod": "51121709", "t": "Carvedilol CARVEDILOL 6,25 MG COMPRIMIDO"}
+{"cat": "511217", "prod": "51121709", "t": "Carvedilol CARVEDILOL 12,5 MG COMPRIMIDO"}
+{"cat": "511217", "prod": "51121709", "t": "Carvedilol CARVEDILOL 25 MG COMPRIMIDO"}
+{"cat": "511217", "prod": "51121715", "t": "Enalapril ENALAPRIL 10MG COMPRIMIDO"}
+{"cat": "511915", "prod": "51191507", "t": "Espironolactona ESPIRONOLACTONA 25MG COMPRIMIDO"}
+{"cat": "511915", "prod": "51191510", "t": "Furosemida FUROSEMIDA 40MG COMPRIMIDO"}
+{"cat": "511915", "prod": "51191515", "t": "Hidroclorotiazida HIDROCLOROTIAZIDA 50MG COMPRIMIDO"}
+{"cat": "511217", "prod": "51121710", "t": "Losartan potásico LOSARTÁN 50MG COMPRIMIDO"}
+{"cat": "511815", "prod": "51181517", "t": "Clorhidrato de metformina METFORMINA 850MG COMPRIMIDO"}
+{"cat": "511815", "prod": "51181517", "t": "Clorhidrato de metformina METFORMINA 1000MG COMPRIMIDO DE LIBERACIÓN PROLONGADA"}
+{"cat": "721023", "prod": "72102305", "t": "Servicios de reparación, mantenimiento o reparación de aire acondicionado MANTENIMIENTO INICIAL Y MENSUAL (12 MESES) DEL SISTEMA DE AIRE ACONDICIONADO PARA EL NIVEL CENTRAL DE LA SUBSECRETARÍA DE LA MUJER Y LA EQUIDAD DE GÉNERO"}
+{"cat": "721022", "prod": "72102201", "t": "Instalación o servicio de sistemas de energía eléctrica SERVICIO DE ELÉCTRICO PARA SEDE CURICÓ\n"}
+{"cat": "801116", "prod": "80111618", "t": "Servicios temporales de construcción SERVICIO DE INSTALACIÓN DE NUEVAS REDES DE AGUA CALIENTE Y FRIA EN EL ÁREA DE PREPARACIÓN DE ALIMENTOS Y SEDILE "}
+{"cat": "821215", "prod": "82121503", "t": "Impresión digital IMPRESIÓN Y FOTOCOPIADO MONOCROMÁTICO DE 500.000 (QUINIENTAS MIL) CON PROVISIÓN DE SIETE (7) EQUIPOS MULTIFUNCIONALES, MANTENCIÓN, SOPORTE TÉCNICO Y SUMINISTRO DE INSUMOS. "}
+{"cat": "422815", "prod": "42281508", "t": "Esterilizadores o autoclaves de vapor MANTENCION PREVENTIVA, CORRECTIVA, CALIBRACIÓN Y VERIFICACION DE AUTOCLAVE MARCA STEELCO"}
+{"cat": "422815", "prod": "42281508", "t": "Esterilizadores o autoclaves de vapor MANTENCION PREVENTIVA, CORRECTIVA, CALIBRACIÓN Y VERIFICACION DE AUTOCLAVE MARCA GETINGE"}
+{"cat": "422815", "prod": "42281508", "t": "Esterilizadores o autoclaves de vapor MANTENCION PREVENTIVA Y CORRECTIVA DE EQUIPOS DE SOPORTE"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación CONVENIO DE MANTENCIÓN PREVENTIVA Y CORRECTIVA DE EQUIPOS DE HEMODIÁLISIS MODELO 4008S DEL HOSPITAL DE ARICA POR UN PERÍODO DE 36 MESES"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles ADQUISICIÓN E INSTALACIÓN DE MÓDULOS DE SKATE PARK PARQUE DEPORTIVO QUILAMAPU CHILLÁN"}
+{"cat": "761219", "prod": "76121901", "t": "Eliminación de residuos médicos Servicio de retiro, transporte, tratamiento y disposición final de residuos (REAS) por 36 meses. Ofertar valor neto mensual base; cobro por kg excedente según Bases Técnicas y Anexo Económico."}
+{"cat": "422951", "prod": "42295119", "t": "Láser quirúrgicos o accesorios Servicio de láser para “cistolitotomia endoscópica” \r\nServicio de láser para cálculos “ureteroscopía rígida”\r\nServicio de láser de para cálculos “ureteroscopía flexible”\r\nServicio de “litotriptor intracorpóreo pneumático” \r\nServicio de láser para “mininef"}
+{"cat": "781416", "prod": "78141603", "t": "Inspecciones de control de plagas “SERVICIO DE ASESORÍA A LA INSPECCIÓN\r\nTÉCNICA DEL CONTRATO DE ESTERILIZACIONES - PROGRAMA CONTROL DE\r\nSOBREPOBLACIÓN Y EDUCACIÓN DE TENENCIA RESPONSABLE DE\r\nMASCOTAS – PR 3101020213"}
+{"cat": "422941", "prod": "42294102", "t": "Dispositivos de tracción del cráneo o productos relacionados 1\tPAB-0266\tPAQUETE ROPA NEUROCIRUGIA. ESTÉRIL DESECHABLE QUE INCLUYE: 1 CUBIERTA ARSENALERA 200 X 200 CM APROX, 1 BATA LARGE REFORZADA CON TOALLA ENVOLTORIO INDIVIDUAL, 3 TOALLAS DE MANO, 3 BATAS EXTRA-LARGE REFORZADAS IMPERMEABLES, 1 FUNDA MESA MAYO, 1 S"}
+{"cat": "422941", "prod": "42294102", "t": "Dispositivos de tracción del cráneo o productos relacionados 2\tPAB-0267\tSABANA DE CRANIECTOMIA C/BOLSA RECOLECTORA PARA CIRUGÍA NEUROQUIRÚRGICAS. CAMPO PERFORADO CON VENTANA TRANSPARENTE ADHESIVA Y BOLSA RECOLECTORA CON FILTRO. ESTÉRIL, DESECHABLE.\tUNIDAD \t264"}
+{"cat": "422941", "prod": "42294102", "t": "Dispositivos de tracción del cráneo o productos relacionados 3\tPAB-0276\tFUNDA PARA MICROSCOPIO 120 X300 CM APROX, DESECHABLE, COMPATIBLE PARA ZEISS MODELO PENTERO 900 Y MODELO ZEISS VARIO. DOBLE EMPAQUE UNITARIO. QUE INCLUYA: CINTA ADHESIVA Y ELASTICOS\tUNIDAD \t336"}
+{"cat": "422941", "prod": "42294102", "t": "Dispositivos de tracción del cráneo o productos relacionados 4\tPAB-1890\tFUNDA PARA MICROSCOPIO 132 X340 CM , DESECHABLE, COMPATIBLE PARA MICROSCOPIO ZEISS MODELO KINEVO 900 DEL HFRZ. DOBLE EMPAQUE UNITARIO. ESTERIL.LIBRE DE LATEX.DEBE INCLUIR TECNOLOGÍA DE IDENTIFICACIÓN POR RADIO FRECUENCIA.\tUNIDAD \t264"}
+{"cat": "411158", "prod": "41115810", "t": "Accesorios o suministros de analizadores de coagulación 1\tPAB-0562\tELECTRODO DE COAGULACIÓN Y DISECCIÓN EN FORMA DE BOLITA O ESFERA, MONOPOLAR, LONGITUD 36 CENTÍMETROS, DIÁMETRO 5 MILÍMETROS, VAINA AISLANTE, SIN CANAL DE ASPIRACIÓN, COMPATIBLE CON CABLE STORZ MONOPOLAR 26006 M DEL HDFRZ, REUTILIZABLE, AUTOCLAV"}
+{"cat": "411158", "prod": "41115810", "t": "Accesorios o suministros de analizadores de coagulación 2\tPAB-0563\tELECTRODO DE COAGULACIÓN Y DISECCIÓN EN FORMA DE ESPÁTULA O PALETA, MONOPOLAR, LONGITUD 36 CENTÍMETROS, DIÁMETRO 5 MILÍMETROS, VAINA AISLANTE, SIN CANAL DE ASPIRACIÓN, COMPATIBLE CON CABLE STORZ MONOPOLAR 26006 M DEL HDFRZ, REUTILIZABLE, AUTOCL"}
+{"cat": "411158", "prod": "41115810", "t": "Accesorios o suministros de analizadores de coagulación 3\tPAB-0564\tELECTRODO DE COAGULACIÓN Y DISECCIÓN EN FORMA DE PUNTA EN L TIPO HOOK , MONOPOLAR, LONGITUD 36 CENTÍMETROS, DIÁMETRO 5 MILÍMETROS, VAINA AISLANTE, SIN CANAL DE ASPIRACIÓN, COMPATIBLE CON CABLE STORZ MONOPOLAR 26006 M DEL HDFRZ, REUTILIZABLE, AU"}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones Contratación de Seguros para los Vehículos Motorizados y Equipos Móviles Municipales Talca. 4to llamado"}
+{"cat": "801015", "prod": "80101504", "t": "Asesorías en planificación estratégica De acuerdo a lo indicado en los Términos Técnicos de Referencia"}
+{"cat": "302018", "prod": "30201803", "t": "Unidades para contenedores Arriendo de 10 módulos tipo oficina para la atención de público del proceso de Permisos de Circulación 2027."}
+{"cat": "461716", "prod": "46171610", "t": "Cámaras de seguridad CONTRATACIÓN SERVICIO DE IMPLEMENTACIÓN DE UN SISTEMA DE TELEPROTECCIÓN QUE CONSIDERA LA PROVISIÓN E INSTALACIÓN DE POSTACIÓN, CÁMARAS DE TELEVIGILANCIA Y SISTEMA DE INTEGRACIÓN DE DATOS SEGÚN PROYECTO IPSI-0003"}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos LINEA N° 1 VEHICULO CAPACIDAD 4 PERSONAS"}
+{"cat": "251015", "prod": "25101505", "t": "Mini-furgonetas o furgonetas LINEA N° 2 VAN CAPACIDAD 14 PERSONAS "}
+{"cat": "781118", "prod": "78111802", "t": "Servicios de autobuses regulares, recorridos fijos o servicios programados LINEA N°3 MINIBUS PARA 25 PERSONAS "}
+{"cat": "781118", "prod": "78111802", "t": "Servicios de autobuses regulares, recorridos fijos o servicios programados LINEA N° 4 BUS PARA 45 PERSONAS"}
+{"cat": "271115", "prod": "27111508", "t": "Sierras Herramientas manuales según detalle anexo lineal 1 "}
+{"cat": "312115", "prod": "31211501", "t": "Pinturas al esmalte Pinturas y barniz según anexo adjunto línea 2"}
+{"cat": "301317", "prod": "30131701", "t": "Azulejos o baldosas de cemento Bolardos y baldosas podotáctiles, según detalle de anexo Línea N° 3 "}
+{"cat": "241121", "prod": "24112110", "t": "Contenedores intermedios a granel Basureros y bicicleteros , según detalle de anexo línea n° 4"}
+{"cat": "301023", "prod": "30102301", "t": "Perfiles de aleaciones ferrosas Materiales de construcción , según detalla de anexo línea 5"}
+{"cat": "801416", "prod": "80141617", "t": "Capacitaciones directas en el concesionario SE SOLICITA EL SERVICIO DE CAPACITACION GIRA TECNICA EN YUMBEL \r\nCON CAPACITACION EN \r\nAGROACOLOGIA Y \r\nRECURSOS RENOVABLES"}
+{"cat": "111416", "prod": "11141608", "t": "Residuos o desperdicios peligrosos Residuos peligrosos"}
+{"cat": "432115", "prod": "43211507", "t": "Computadores de escritorio SEGÚN BASES DE LICITACIÓN."}
+{"cat": "801115", "prod": "80111504", "t": "Formación, capacitación y entrenamiento de personal Curso en asociatividad comunitaria con enfoque de género."}
+{"cat": "432121", "prod": "43212110", "t": "Impresoras multifunción o multifuncionales ARRIENDO EQUIPOS MULTIFUNCIONAL PARA OFICINAS DEL DEPTO. DE SALUD DE HUECHURABA 2027-2028"}
+{"cat": "911116", "prod": "91111603", "t": "Servicios de cocina o preparación de comidas SERVICIO DE ALIMENTACIÓN CONTRATADA PARA LA DOTACIÓN DE LA CAPITANÍA DE PUERTO DE COCHAMÓ PARA EL AÑO 2027, SEGÚN EE.TT. Y ADMINISTRATIVAS ADJUNTAS."}
+{"cat": "801116", "prod": "80111618", "t": "Servicios temporales de construcción ADQUISICION DE SUMINISTROS Y REPARACIONES DE VIVIENDAS, PROGRAMA HABITABILIDAD 2025, DIDECO SEGUN BASES Y ARCHIVOS ADJUNTOS."}
+{"cat": "422949", "prod": "42294924", "t": "Instrumentos endoscópicos manuales bipolares o monopolares o accesorios y productos relacionados PINZA BIPOLAR TIPO MARYLAND LARGA // 340-1461"}
+{"cat": "911116", "prod": "91111603", "t": "Servicios de cocina o preparación de comidas SERVICIO DE ALIMENTACIÓN CONTRATADA PARA LA DOTACIÓN DE LA CAPITANÍA DE PUERTO RIO NEGRO HORNOPIREN PARA EL AÑO 2027, conforme a bases técnicas  y administrativas adjuntas al presente proceso licitatorio."}
+{"cat": "781018", "prod": "78101801", "t": "Servicios de transporte local en camión Retiro de tambor con restos de emulsión asfáltica vencida, en estado semi líquido o semi sólido. \r\nIncluye el tratamiento del tambor. \r\nConsidera contenido entre 20 y 100 litros.\r\n"}
+{"cat": "781018", "prod": "78101801", "t": "Servicios de transporte local en camión Retiro de tambor con restos de emulsión asfáltica vencida, en estado semi líquido o semi sólido. \r\nIncluye el tratamiento del tambor. \r\nConsidera contenido entre 101 y 180 litros.\r\n"}
+{"cat": "421828", "prod": "42182804", "t": "Básculas de silla de paciente Balanza silla de ruedas (Equipamiento)"}
+{"cat": "432332", "prod": "43233205", "t": "Software de protección antivirus y de seguridad de transacciones LICENCIAS DE SOFTWARE ANTIVIRUS EDR CORPORATIVO. 12 MESES"}
+{"cat": "301032", "prod": "30103201", "t": "Enrejado de acero CIERROS  PERIMETRALES  PARA  CENTROS  DE  SALUD  MUNICIPAL  DE  CARTAGENA,  SEGÚN  BASES  DE  LICITACIÓN ADJUNTAS."}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación SERVICIO DE MANTENIMIENTO CON REPUESTOS INCLUIDOS DE MÁQUINAS DE DIÁLISIS (según ficha técnica)"}
+{"cat": "423115", "prod": "42311511", "t": "Vendas de gasa HOSDIP CN1306. GASA ESTERIL 5 X 70 CM, GASA 100% ALGODÓN HIDRÓFILO, TEJIDO RECTILÍNEO, BORDES PLEGADOS, COLOR BLANCO, CON HILO RADIOPACO ENTRETEJIDO AL CENTRO, ATRAUMÁTICO. ENVASADO ESTÉRIL, TERMOSELLADO CON APERTURA EN PESTAÑA."}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI  ROLAND KOCH  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI COLIBRÍ SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI COELEMU  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI COPIHUITO SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI EL CARACOL SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI SANTA RITA  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI ZAÑARTU SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI OHIGGINS SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI CENTRAL  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI BRASIL SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI EL MONITO  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI LAS MARIPOSAS SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI MI CABAÑA SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI BLANCA NIEVES SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI PETETIN  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI GIRASOL  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI SANTA INES SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI RAYO DE LUNA SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI LA HORMIGUITA SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI ARCOIRIS SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI ACUARELA SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI LOS CONEJITOS SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI LOS SARMIENTOS  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI TIERRA Y SOL  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI LOS PINITOS SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI CAPERUCITA SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI MARTIN RUIZ SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI IRENE CERDA  SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI Y S.C LOS ENANITOS SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI MANZANITO SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI MI CASITA SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI EL AMANECER SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI ROSITA OHIGGINS SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI EL OSITO SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI MIS PASITOS SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI LOS VOLCANES SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "921217", "prod": "92121703", "t": "Alarmas SERVICIO DE ALARMA JI VIENTOS MAGICOS SEGÚN LO ESTABLECIDO EN BASES ADMINISTRATIVAS"}
+{"cat": "432330", "prod": "43233001", "t": "Software de sistema de archivos Software\r\ncomo Servicio (SaaS) para proveer un Gestor documental de nivel corporativo."}
+{"cat": "801016", "prod": "80101604", "t": "Asesorías en gestión de proyectos LPRIV 199-2026 PLAN DE ACOMPAÑAMIENTO SOCIAL, ETAPA CONFORMACION DEL NUEVO BARRIO (PAS CNB), CONJUNTO HABITACIONAL VALLE VERDE, COMUNA DE SANTA MARÍA"}
+{"cat": "721030", "prod": "72103004", "t": "Servicios de excavación Servicios arqueológicos y monitoreo arqueológico  Obra Reposición Pavimentos Plaza de la República"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias Servicio integral para el desarrollo, implementación, soporte y mantención de una plataforma tecnológica y aplicación móvil que facilite la participación ciudadana en los programas, talleres, actividades y recintos deportivos administrados por la Corporac"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Desarrollar a nivel de factibilidad y diseño definitivo de \r\ningeniero, los sistemas de recolección, evacuación y disposición de aguas lluvias poro el sector de Angol Bojo de lo comuna de Concepción, garantizando lo seguridad de la población, la protecció"}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones SE REQUIERE LA CONTRATACIÓN DE SEGUROS PARA VEHÍCULOS DAEM POR EL PERIODO DE 12 MESES"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo para la oficina de proyecto del INE Dirección Regional Valparaíso, por un periodo de 13 Meses, dotada de los conocimientos, formación y comprobada experiencia, capaz de velar por el cumplimiento de las normas sanitarias de aseo."}
+{"cat": "801116", "prod": "80111618", "t": "Servicios temporales de construcción CONSTRUCCIÓN BODEGA CLUB DEPORTIVO LO PATRICIO PELARCO"}
+{"cat": "801116", "prod": "80111618", "t": "Servicios temporales de construcción REPOSICIÓN PUENTE ACCESO SANTA MARGARITA PELARCO"}
+{"cat": "801116", "prod": "80111618", "t": "Servicios temporales de construcción MEJORAMIENTO PLAZA Y CIERRE PERIMETRAL SANTA ROSA PELARCO"}
+{"cat": "731017", "prod": "73101701", "t": "Servicios de producción de medicamentos o medicinas 217-5550 CREMA O EMULSIÓN EMOLIENTE PH FISIOLÓGICO SIN FRAGANCIA 150-500 GR O ML"}
+{"cat": "121419", "prod": "12141904", "t": "Oxígeno O “Convenio de Suministro de Oxigeno Medicinal (Cilindros) del Hospital San Antonio de Putaendo” Servicios Adicionales.\r\nsegún Especificaciones Técnicas Adjuntas"}
+{"cat": "441031", "prod": "44103116", "t": "Kits para impresoras CONVENIO SUMINISTRO DE INSUMOS, ACCESORIOS, SUMINISTROS COMPUTACIONALES Y OTROS."}
+{"cat": "831016", "prod": "83101604", "t": "Servicios de gasoductos RENOVACIÓN INTEGRAL RED DE GLP CASINO LOS NOTROS, DE ACUERDO A REQUERIMIENTO ADJUNTO."}
+{"cat": "411161", "prod": "41116101", "t": "Kits de ensayo de banco de sangre o suministros 014-0851 Estudio de clasificación sanguínea de grupo ABO Rh-D adulto con prueba inversa y confirmación Rh débil"}
+{"cat": "411161", "prod": "41116101", "t": "Kits de ensayo de banco de sangre o suministros 014-0852 Estudio de clasificación sanguínea de grupo ABO Rh-D en recién nacido y test de Coombs Directo"}
+{"cat": "411161", "prod": "41116101", "t": "Kits de ensayo de banco de sangre o suministros 014-0853 Estudio test de Coombs directo poliespecífico en pacientes receptores"}
+{"cat": "411161", "prod": "41116101", "t": "Kits de ensayo de banco de sangre o suministros 014-0854 Estudio de detección de anticuerpos irregulares en pacientes receptores"}
+{"cat": "411161", "prod": "41116101", "t": "Kits de ensayo de banco de sangre o suministros 014-0855 Estudios de compatibilidad donante – paciente"}
+{"cat": "421425", "prod": "42142504", "t": "Agujas de biopsia AGUJA PARA BIOPSIA CITOLÓGICA TIPO CHIBA 20G X 10CM, ACERO INOXIDABLE GRADO MÉDICO, EMPUÑADURA TRANSPARENTE, CENTIMETRADA, PUNTA ECOGÉNICA, TOPE DESLIZANTE, ESTÉRIL."}
+{"cat": "421425", "prod": "42142504", "t": "Agujas de biopsia AGUJA PARA BIOPSIA CITOLÓGICA TIPO CHIBA 20G X 20CM, ACERO INOXIDABLE GRADO MÉDICO, EMPUÑADURA TRANSPARENTE, CENTIMETRADA, PUNTA ECOGÉNICA, TOPE DESLIZANTE, ESTÉRIL."}
+{"cat": "421425", "prod": "42142503", "t": "Agujas arteriales AGUJA ESCLEROTERAPIA 23G X 4MM, DIÁMETRO 0.6MM, ACERO GRADO MÉDICO BISELADA, INYECTOR 2.3MM DIÁMETRO PARA CANAL DE TRABAJO DE 2.8 A 4.2MM, LARGO 2300MM, ESTÉRIL."}
+{"cat": "421425", "prod": "42142503", "t": "Agujas arteriales HEMOCLIP PREMONTADO REPOSICIONABLE, LONGITUD 2300MM APROX, COMPATIBLE CON CANAL DE TRABAJO DE 2.8MM, DIÁMETRO DEL TUBO 2.4-2.6MM, APERTURA DEL CLIP DE 14-16MM, ESTÉRIL."}
+{"cat": "421425", "prod": "42142503", "t": "Agujas arteriales ASA POLIPECTOMÍA FRÍA ACERO GRADO MÉDICO 10-15MM DIÁMETRO APERTURA DEL LAZO, HEXAGONAL, COMPATIBLE CON CANAL DE TRABAJO DE 2.8 A 4.2MM, DIÁMETRO DEL TUBO 2.3MM, LARGO 2300MM, ESTÉRIL."}
+{"cat": "421425", "prod": "42142503", "t": "Agujas arteriales ASA POLIPECTOMÍA ROTABLE A 360°, ACERO GRADO MÉDICO 35MM APERTURA DEL LAZO, OVALADO, COMPATIBLE CON CANAL DE TRABAJO DE 2.8 A 4.2MM, DIÁMETRO DEL TUBO 2.3MM, LARGO 2300MM, ESTÉRIL."}
+{"cat": "421425", "prod": "42142503", "t": "Agujas arteriales ASA POLIPECTOMÍA ROTABLE A 360° USO DUAL, ACERO GRADO MÉDICO 10MM APERTURA DEL LAZO, OVALADO, COMPATIBLE CON CANAL DE TRABAJO DE 2.8 A 4.2MM, DIÁMETRO DEL TUBO 2.3MM, LARGO 2300MM, ESTÉRIL."}
+{"cat": "421425", "prod": "42142503", "t": "Agujas arteriales ASA POLIPECTOMÍA ROTABLE A 360° USO DUAL, ACERO GRADO MÉDICO 15MM APERTURA DEL LAZO, OVALADO, COMPATIBLE CON CANAL DE TRABAJO DE 2.8 A 4.2MM, DIÁMETRO DEL TUBO 2.3MM, LARGO 2300MM, ESTÉRIL."}
+{"cat": "421425", "prod": "42142503", "t": "Agujas arteriales ASA MALLA RED DE RECUPERACIÓN DE PÓLIPOS 7FR, DIÁMETRO DE ASA 30MM, CANAL MÍNIMO DE 2.8MM, LONGITUD DE TRABAJO DE 2300MM, MANGO ROTABLE, ESTÉRIL."}
+{"cat": "422949", "prod": "42294909", "t": "Dilatores o dispositivos de inflación o productos relacionados BALÓN DILATADOR PROGRESIVO 7-8FR DE 3 ETAPAS, PARA DILATACIÓN ESOFÁGICA, PILÓRICA, COLÓNICA Y BILIAR, LARGO BALÓN 30-80MM APROX, PARA CANAL DE TRABAJO MÍNIMO DE 2.8MM, LARGO 180-300CM, RADIOPACO, PARA GUÍA 0.035”, ESTÉRIL. OFERTAR DISTINTOS DIÁMETROS DE B"}
+{"cat": "422949", "prod": "42294953", "t": "Extractores endoscópicos CANASTILLO DE DORMIA DE EXTRACCIÓN DE 4 ALAMBRES, ROTATORIO 360°, APERTURA 22MM, PARA CANAL DE TRABAJO MÍNIMO 2.8MM, LARGO 1900MM APROX, PUERTO DE INYECCIÓN, CAMISA TEFLÓN, ESTÉRIL. COMPATIBLE CON LITOTRIPTOR OLYMPUS."}
+{"cat": "422949", "prod": "42294905", "t": "Cepillos endoscópicos de limpiar y productos relacionados CEPILLO DE LIMPIEZA DOBLE PARA ENDOSCOPIO, CERDAS 6MM DIÁMETRO APROX, LARGO 230CM, ALAMBRE TRENZADO RECUBIERTO DE PLÁSTICO, DIÁMETRO TUBO DE 2.0 A 2.3MM, PARA CANAL DE TRABAJO DE 2.8 A 4.8MM."}
+{"cat": "422949", "prod": "42294922", "t": "Ligadores endoscópicos MULTILIGADOR DE VÁRICES ESOFÁGICAS, BARRIL CON 7 CARGAS, CATÉTER DIÁMETRO 2.2MM, 1500MM LONGITUD, ESTÉRIL. COMPATIBLE CON ENDOSCOPIOS DE 8.5 A 13MM, SIN LÁTEX."}
+{"cat": "422949", "prod": "42294908", "t": "Grapas o disectores o abrazaderas o fórceps o ligadores endoscópicos PINZA BIOPSIA CON ESTILETE, REUTILIZABLE, ACERO QUIRÚRGICO GRADO MÉDICO, MANDÍBULAS 4MM LARGO Y 7MM APERTURA APROX, TUBO 2.3MM DIÁMETRO PARA CANAL DE TRABAJO DE 2.8 A 4.2MM, 1600MM LONGITUD, AUTOCLAVABLE."}
+{"cat": "422949", "prod": "42294908", "t": "Grapas o disectores o abrazaderas o fórceps o ligadores endoscópicos PINZA BIOPSIA LISA CON ESTILETE, DESECHABLE, MANDÍBULAS 4MM LARGO Y 7MM APERTURA APROX, DIÁMETRO PINZA 2.3MM PARA CANAL DE TRABAJO DE 2.8MM, 1600MM LONGITUD CATÉTER, ESTÉRIL."}
+{"cat": "422949", "prod": "42294908", "t": "Grapas o disectores o abrazaderas o fórceps o ligadores endoscópicos PINZA BIOPSIA LISA CON ESTILETE, DESECHABLE, MANDÍBULAS 4MM LARGO Y 7MM APERTURA APROX, DIÁMETRO PINZA 2.3MM PARA CANAL DE TRABAJO DE 2.8MM, 2300MM LONGITUD CATÉTER, ESTÉRIL."}
+{"cat": "422949", "prod": "42294931", "t": "Dispositivos o fórceps de recuperación de especímenes endoscópicos PINZA TRÍPODE ACERO INOXIDABLE REUTILIZABLE, MANDÍBULA 3 PUNTAS 2.3MM DIÁMETRO, PARA CANAL DE TRABAJO DE 2.8MM, LARGO 230CM. AUTOCLAVABLE."}
+{"cat": "422949", "prod": "42294908", "t": "Grapas o disectores o abrazaderas o fórceps o ligadores endoscópicos PINZA PARA EXTRACCIÓN DE TEJIDO Y CUERPO EXTRAÑO, DIENTE DE RATÓN, APERTURA MANDÍBULAS DE 7MM APROX, CANAL DE TRABAJO MÍNIMO 2.8MM, LONGITUD DE TRABAJO 2300MM, ESTÉRIL."}
+{"cat": "422949", "prod": "42294908", "t": "Grapas o disectores o abrazaderas o fórceps o ligadores endoscópicos PINZA PARA EXTRACCIÓN DE TEJIDO Y CUERPO EXTRAÑO, DIENTE DE COCODRILO, APERTURA MANDÍBULAS DE 8MM APROX, CANAL DE TRABAJO MÍNIMO 2.8MM, LONGITUD DE TRABAJO 2300MM, ESTÉRIL."}
+{"cat": "422949", "prod": "42294908", "t": "Grapas o disectores o abrazaderas o fórceps o ligadores endoscópicos PINZA PARA EXTRACCIÓN DE TEJIDO Y CUERPO EXTRAÑO COMBINADA, DIENTE DE RATÓN Y COCODRILO, APERTURA MANDÍBULAS DE 8MM APROX, CANAL DE TRABAJO MÍNIMO 2.8MM, LONGITUD DE TRABAJO 2300MM, ESTÉRIL."}
+{"cat": "422949", "prod": "42294933", "t": "Puntas endoscópicas de irrigación o succión o sondas de coagulación o accesorios SONDA ARGÓN AXIAL MONOPOLAR, COMPATIBLE CON ELECTROBISTURÍ ERBE, DIÁMETRO 2.3MM, LARGO 2.2MTS, FLEXIBLE, FILTRO INTEGRADO."}
+{"cat": "422949", "prod": "42294933", "t": "Puntas endoscópicas de irrigación o succión o sondas de coagulación o accesorios SONDA ARGÓN CIRCUNFERENCIAL MONOPOLAR, COMPATIBLE CON ELECTROBISTURÍ ERBE, DIÁMETRO 2.3MM, LARGO 2.2MTS, FLEXIBLE, FILTRO INTEGRADO."}
+{"cat": "422954", "prod": "42295420", "t": "Catéteres, kits de cateterización o bolsas de drenaje para cirugía o endoscopia SONDA NASOYEYUNAL CON LASTRE DE TUNGSTENO 16FR, 100% SILICONA, RADIOPACA, MARCACIÓN CADA 10CM, EXTREMO DISTAL CERRADO CON 4 ORIFICIOS LATERALES, LONGITUD 120CM APROX, ESTÉRIL."}
+{"cat": "423119", "prod": "42311903", "t": "Drenaje médico de incisión SONDA T KEHR PARA DRENAJE 10FR LÁTEX, 15-20 CM X 30-40CM APROX, RADIOPACO, CON CONECTOR, ESTÉRIL."}
+{"cat": "423119", "prod": "42311903", "t": "Drenaje médico de incisión SONDA T KEHR PARA DRENAJE 12FR LÁTEX, 15-20 CM X 30-40CM APROX, RADIOPACO, CON CONECTOR, ESTÉRIL."}
+{"cat": "423119", "prod": "42311903", "t": "Drenaje médico de incisión SONDA T KEHR PARA DRENAJE 14FR LÁTEX, 15-20 CM X 30-40CM APROX, RADIOPACO, CON CONECTOR, ESTÉRIL."}
+{"cat": "423119", "prod": "42311903", "t": "Drenaje médico de incisión SONDA T KEHR PARA DRENAJE 16FR LÁTEX, 15-20 CM X 30-40CM APROX, RADIOPACO, CON CONECTOR, ESTÉRIL."}
+{"cat": "423119", "prod": "42311903", "t": "Drenaje médico de incisión SONDA T KEHR PARA DRENAJE 18FR LÁTEX, 15-20 CM X 30-40CM APROX, RADIOPACO, CON CONECTOR, ESTÉRIL."}
+{"cat": "423119", "prod": "42311903", "t": "Drenaje médico de incisión SONDA T KEHR PARA DRENAJE 20FR LÁTEX, 15-20 CM X 30-40CM APROX, RADIOPACO, CON CONECTOR, ESTÉRIL."}
+{"cat": "423119", "prod": "42311903", "t": "Drenaje médico de incisión SONDA T KEHR PARA DRENAJE 22FR LÁTEX, 15-20 CM X 30-40CM APROX, RADIOPACO, CON CONECTOR, ESTÉRIL."}
+{"cat": "423119", "prod": "42311903", "t": "Drenaje médico de incisión SONDA T KEHR PARA DRENAJE 24FR LÁTEX, 15-20 CM X 30-40CM APROX, RADIOPACO, CON CONECTOR, ESTÉRIL."}
+{"cat": "422949", "prod": "42294954", "t": "Dispositivos o accesorios endoscópicos para la extracción de muestras o tejidos TRAMPA MÚLTIPLE PARA PÓLIPOS DESECHABLE, 4-5 CÁMARAS, MANGUERA PARA CONECTAR A DISPOSITIVO DE SUCCIÓN, DIVISIONES DE TRAMPAS SELECCIONABLES."}
+{"cat": "422951", "prod": "42295137", "t": "Equipo, suministros o accesorios de gastroenterología MARCADOR ENDOSCÓPICO LÍQUIDO PARA LESIONES EN TRACTO GASTROINTESTINAL, JERINGA PRELLENADA 10 ML CON TAPA, ESTÉRIL."}
+{"cat": "422949", "prod": "42294941", "t": "Sets de drenaje biliar por endoscopia PRÓTESIS AUTOEXPANDIBLE PILORO DUODENAL, MALLA NITINOL EXTREMOS ATRAUMÁTICOS, ALTA RADIOPACIDAD, HILOS DE EXTRACCIÓN, GUÍA 0.035”, DISTINTAS MEDIDAS DE DIÁMETRO, LONGITUD Y CANAL DE TRABAJO. INDICAR MEDIDAS OFERTADAS."}
+{"cat": "411161", "prod": "41116129", "t": "Kits de ensayo microbiológicos o bacteriológicos, o suministros TEST RÁPIDO DE UREASA PARA HELICOBACTER PYLORI, ESTABLE A TEMPERATURA AMBIENTE, INDICAR TIEMPO DE PRIMERA LECTURA Y RESULTADO FINAL. INDICAR SENSIBILIDAD Y ESPECIFICIDAD."}
+{"cat": "461716", "prod": "46171610", "t": "Cámaras de seguridad CONTRATACIÓN DE UN SERVICIO INTEGRAL DE INFRAESTRUCTURA DE TELEVIGILANCIA Y OTROS, PARA DEPENDENCIAS DE SALUD Y CASA CENTRAL"}
+{"cat": "421427", "prod": "42142702", "t": "Catéteres urinarios uretrales 1\tPAB-0236\tCATÉTER URETERAL DOBLE LUMEN 6 FR X 65 CM APROX. PUNTA CURVA , CON CONECTOR LUER LOCK.\tUNIDAD \t24"}
+{"cat": "421427", "prod": "42142702", "t": "Catéteres urinarios uretrales 2\tPAB-0557\tSET DE NEFROSTOMIA. INCLUYE: AGUJA PUNCIÓN RENAL, SET DE DILATACIÓN, GUIA, FOLEY DE 10 A 12 FR CON BALON, DISCO RETENCIÓN Y BOLSA RECOLECTORA.\tUNIDAD\t288"}
+{"cat": "422929", "prod": "42292902", "t": "Porta agujas de láser quirúrgicas específicas 3\tPAB-0619\tPINZA AGARRE CALCULO 8X340 CM CON BOCA DIENTE CAIMÁN CON MANGO PROTECCIÓN, GIRATORIO 360°, AUTOCLAVABLE PARA NEFROSCOPIO.\tUNIDAD\t6"}
+{"cat": "422929", "prod": "42292902", "t": "Porta agujas de láser quirúrgicas específicas 4\tPAB-0620\tPINZA AGARRE CÁLCULO COMPATIBLE CON URETEROSCOPIO FLEXIBLE DE 3 X920MM. AUTOCLAVABLE\tUNIDAD \t8"}
+{"cat": "422929", "prod": "42292902", "t": "Porta agujas de láser quirúrgicas específicas 5\tPAB-0621\tPINZA AGARRE CUERPO EXTRAÑO. 7X380 A 400 LARGO. FLEXIBLE PARA CISTO-NEFROSCOPIO FLEXIBLE\tUNIDAD\t6"}
+{"cat": "421427", "prod": "42142715", "t": "Kits de catéter urinario o accesorios 6\tPAB-0657\tSET IRRIGACION EN Y RTU. EQUIPO DE ADMINISTRACIÓN DE SOLUCIONES CON CÁMARA, DE LONGITUD APROX DE 300 CM, ESTÉRIL, DESECHABLE.\tUNIDAD\t1440"}
+{"cat": "421427", "prod": "42142702", "t": "Catéteres urinarios uretrales 7\tPAB-0680\tGOMAS CON PERFORACIÓN 1.2 MM COMPATIBLE CON CISTOSCOPIO STORZ DEL HDFRZ\tUNIDAD \t200"}
+{"cat": "421427", "prod": "42142702", "t": "Catéteres urinarios uretrales 8\tPAB-0682\tJUNTA PARA PUERTO ENTRADA COMPATIBLE CON URETERORENOSCOPIO STORZ DEL HDFRZ.\tUNIDAD \t70"}
+{"cat": "421427", "prod": "42142702", "t": "Catéteres urinarios uretrales 9\tPAB-0684\tJUNTA DE LABIO DE SILICONA 5,5 MM COMPATIBLE CON NEFROSCOPIO STORZ DEL HDFRZ.\tUNIDAD \t110"}
+{"cat": "421427", "prod": "42142702", "t": "Catéteres urinarios uretrales 10\tPAB-0685\tDISCO OBTURACION COMPATIBLE CON NEFROSCOPIO STORZ DEL HDFRZ. \tUNIDAD \t100"}
+{"cat": "421427", "prod": "42142702", "t": "Catéteres urinarios uretrales 11\tPAB-1766\tGUIA DE BIOPSIA ENDOCAVITARIA, COMPATIBLE CON TRANSDUCTOR E8 CS DEL HFRZ\tUNIDAD \t240"}
+{"cat": "422035", "prod": "42203501", "t": "Accesorios o desfibriladores implantables o generadores de marcapasos cardíacos 1\tPAB-0356\tMARCAPASO UNICAMERAL, VIDA ÚTIL DE MAYOR A 4 AÑOS CON TERAPIAS PARA PROMOVER LA ACTIVACIÓN INTRÍNSECA. BATERÍA DE YODO-LITIO DE 2,5 V -  2,8V. CON SERVICIO DE ASISTENCIA TÉCNICA CERTIFICA Y PROGRAMADOR DURANTE INSTALACIÓN. \tUNIDAD\t120"}
+{"cat": "422035", "prod": "42203501", "t": "Accesorios o desfibriladores implantables o generadores de marcapasos cardíacos 2\tPAB-0357\tMARCAPASO BICAMERAL, VIDA ÚTIL DE MAYOR A 4 AÑOS CON TERAPIAS PARA PROMOVER LA ACTIVACIÓN INTRÍNSECA. BATERÍA DE YODO-LITIO DE 2,5V -2,8V. CON SERVICIO DE ASISTENCIA TÉCNICA CERTICADA Y PROGRAMADOR DURANTE INSTALACIÓN.\tUNIDAD\t120"}
+{"cat": "422035", "prod": "42203501", "t": "Accesorios o desfibriladores implantables o generadores de marcapasos cardíacos 3\tPAB-0358\tELECTRODO VENTRICULAR ACTIVO BIPOLAR 58-60 CENTÍMETROS APROX. PARA MARCAPASO, 100% DE SILICONA. QUE INCLUYA: INTRODUCTOR 7 FR  PARA SU INSTALACIÓN. CON SERVICIO DE ASISTENCIA TÉCNICA CERTICADA Y PROGRAMADOR DURANTE INSTALACIÓN.\tUNIDAD\t180"}
+{"cat": "422035", "prod": "42203501", "t": "Accesorios o desfibriladores implantables o generadores de marcapasos cardíacos 4\tPAB-0359\tELECTRODO AURICULAR ACTIVO 52 -53 CENTÍMETROS APROX. PARA MARCAPASO 100% DE SILICONA. QUE INCLUYA: INTRODUCTOR 7 FR PARA SU INSTALACIÓN. CON SERVICIO DE ASISTENCIA TÉCNICA CERTICADA Y PROGRAMADOR DURANTE INSTALACIÓN.\tUNIDAD\t96"}
+{"cat": "422035", "prod": "42203501", "t": "Accesorios o desfibriladores implantables o generadores de marcapasos cardíacos 5\tPAB-0725\tINTRODUCTOR 7 FR. PARA MARCAPASO COMPATIBLE CON ELECTRODO AURICULAR Y VENTRICULAR 8  CON SERVICIO DE ASISTENCIA TÉCNICA CERTICADA Y PROGRAMADOR DURANTE INSTALACIÓN.\tUNIDAD\t324"}
+{"cat": "422929", "prod": "42292904", "t": "Sutura quirúrgica o agarradores de alambre o productos relacionados 1\tPAB-0184\tGRAPADORA CIRCULAR 25MM TECNOLOGIA GRAPA B, ALTURA DE GRAPA AJUSTABLE, ALTURA GRAPA ABIERTA 5,2 MILIMETROS, GRAPA CERRADA DE 1,5 MM A 2,2 MM, LIBRE DE LATEX, LARGO 26CMS\tUNIDAD 23"}
+{"cat": "422929", "prod": "42292904", "t": "Sutura quirúrgica o agarradores de alambre o productos relacionados 2\tPAB-0188\tGRAPADORA MOTORIZADA 60MM DE MANDÍBULA, LONGITUD DE VÁSTAGO 44 CMS, DIAMETRO 12MM, ROTACION 360 GRADOS, ARTICULACION 45° POR LADO, DISPARO DINÁMICO MOTORIZADO, LIBRE DE LATEX\tUNIDAD 47"}
+{"cat": "422929", "prod": "42292904", "t": "Sutura quirúrgica o agarradores de alambre o productos relacionados 3\tPAB-0189\tGRAPADORA MOTORIZADA 60MM DE MANDÍBULA, LONGITUD DE VÁSTAGO 34 CMS, DIAMETRO 12MM, ROTACION 360 GRADOS, ARTICULACION 45° POR LADO, DISPARO DINÁMICO MOTORIZADO, LIBRE DE LATEX\tUNIDAD 175"}
+{"cat": "422929", "prod": "42292904", "t": "Sutura quirúrgica o agarradores de alambre o productos relacionados 4\tPAB-0812\tRECARGA 60MM LONGITUD, 6 FILAS DE GRAPAS, ALTURA DE GRAPA ABIERTA 2,6MM, RANGO TEJIDO 1.0 A 2.0 MM, ALTURA GRAPA CERRADA 1.0MM LIBRE DE LATEX\tUNIDAD 105"}
+{"cat": "422929", "prod": "42292904", "t": "Sutura quirúrgica o agarradores de alambre o productos relacionados 5\tPAB-0813\tRECARGA 60MM LONGITUD, 6 FILAS DE GRAPAS, ALTURA DE GRAPA ABIERTA 3,6MM, RANGO TEJIDO 1.5 A 2.4 MM, ALTURA GRAPA CERRADA 1.5MM LIBRE DE LATEX\tUNIDAD 420"}
+{"cat": "422929", "prod": "42292904", "t": "Sutura quirúrgica o agarradores de alambre o productos relacionados 6\tPAB-1722\tRECARGA 60MM LONGITUD, 6 FILAS DE GRAPAS, ALTURA DE GRAPA ABIERTA 2,6MM, RANGO TEJIDO 1.0 A 2.0 MM, ALTURA GRAPA CERRADA 1.0MM LIBRE DE LATEX\tUNIDAD 30"}
+{"cat": "422929", "prod": "42292904", "t": "Sutura quirúrgica o agarradores de alambre o productos relacionados 7\tPAB-1723\t\"\t\r\nRECARGA 60MM LONGITUD, 6 FILAS DE GRAPAS, ALTURA DE GRAPA ABIERTA 2,6MM, RANGO TEJIDO 1.0 A 2.0 MM, ALTURA GRAPA CERRADA 1.0MM LIBRE DE LATEX\"\tUNIDAD 59"}
+{"cat": "422929", "prod": "42292904", "t": "Sutura quirúrgica o agarradores de alambre o productos relacionados 8\tPAB-1763\tGRAPADORA CIRCULAR 25MM TECNOLOGIA GRAPA B, ALTURA DE GRAPA AJUSTABLE, ALTURA GRAPA ABIERTA 5,2 MILIMETROS, GRAPA CERRADA DE 1,5 MM A 2,2 MM, LIBRE DE LATEX, LARGO 26CMS\tUNIDAD 14"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles REPOSICIÓN DE ZONAS DE PARADAS SECTOR ORIENTE"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CONSTRUCCIÓN Y REPOSICIÓN REDUCTORES DE VELOCIDAD, COMUNA DE FREIRE Código 1-C-2025-871, según bases administrativas generales y especificaciones técnicas."}
+{"cat": "841315", "prod": "84131501", "t": "Seguros de edificios o de su contenido Servicio de seguros para bienes municipales (área municipal, salud y educación)"}
+{"cat": "781415", "prod": "78141502", "t": "Servicios de agencia aduanera Servicio de manejo y transporte de carga en puertos y aeropuertos nacionales para el Ejército de Chile,año 2027"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Mantención y Aseo \"INSTALACIONES PRINCIPALES\", de acuerdo a bases administrativas, técnicas y anexos adjuntos."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios    Servicio de Mantención y Aseo \"CASINO DE OFICIALES\", de acuerdo a bases administrativas, técnicas y anexos adjuntos."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Mantención y Aseo \"CASINO DE SUBOFICIALES\", de acuerdo a bases administrativas, técnicas y anexos adjuntos."}
+{"cat": "422955", "prod": "42295507", "t": "Implantes ortopédicos o alambres quirúrgicos 267-2717\tINJERTO HUESO TRICORTICAL PRESERVONADO 6 MM. DISTINTOS ANCHOS Y LONGITUD DE 25 A 35MM APROXIMADAMENTE."}
+{"cat": "422955", "prod": "42295507", "t": "Implantes ortopédicos o alambres quirúrgicos 267-2718\tINJERTO HUESO TRICORTICAL PRESERVONADO 8 MM DISTINTOS ANCHOS Y LONGITUD DE 25 A 35MM APROXIMADAMENTE."}
+{"cat": "422955", "prod": "42295507", "t": "Implantes ortopédicos o alambres quirúrgicos 267-2713\tINJERTO HUESO TRICORTICAL PRESERVONADO 10 MM DISTINTOS ANCHOS Y LONGITUD DE 25 A 35MM APROXIMADAMENTE."}
+{"cat": "422955", "prod": "42295507", "t": "Implantes ortopédicos o alambres quirúrgicos 267-2714\tINJERTO HUESO TRICORTICAL PRESERVONADO 15 MM DISTINTOS ANCHOS Y LONGITUD DE 25 A 35MM APROXIMADAMENTE."}
+{"cat": "422955", "prod": "42295507", "t": "Implantes ortopédicos o alambres quirúrgicos 267-2716\tINJERTO HUESO TRICORTICAL PRESERVONADO 20 MM DISTINTOS ANCHOS Y LONGITUD DE 25 A 35MM APROXIMADAMENTE."}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 267-0129\tKIT CLAVO ENDOMEDULAR PARA ALARGAMIENTO MOTORIZADO"}
+{"cat": "811015", "prod": "81101510", "t": "Ingeniería de carreteras DISEÑO DE INGENIERIA PAVIMENTACIÓN CALLE ARTURO SEREY (ENTRE AV. SEGUNDA - CAMILO HENRÍQUEZ)”"}
+{"cat": "811015", "prod": "81101510", "t": "Ingeniería de carreteras DISEÑO DE INGENIERIA PAVIMENTACIÓN PASAJES CARMEN, FLORES, ESPINO Y COLONIA"}
+{"cat": "422216", "prod": "42221612", "t": "Distribuidores, llaves de cierre o puertos de inyección sin aguja de tubería arterial o intravenosa 339040016\tALARGADOR VENOSO CON LLAVE DE TRES PASOS, ESTERIL, LIBRE DE LATEX,  PARA ADMINISTRACION DE FLUIDOS INTRAVENOSOS Y COMPATIBLE CON EMULSIONES LIPIDICAS E IRRITATIVAS, DE 100 CM"}
+{"cat": "422216", "prod": "42221612", "t": "Distribuidores, llaves de cierre o puertos de inyección sin aguja de tubería arterial o intravenosa 339040015\tALARGADOR VENOSO CON LLAVE DE TRES PASOS, ESTERIL, LIBRE DE LATEX,  PARA ADMINISTRACION DE FLUIDOS INTRAVENOSOS Y COMPATIBLE CON EMULSIONES LIPIDICAS E IRRITATIVAS, DE 30 CM"}
+{"cat": "422216", "prod": "42221612", "t": "Distribuidores, llaves de cierre o puertos de inyección sin aguja de tubería arterial o intravenosa 339040014\tALARGADOR VENOSO CON LLAVE DE TRES PASOS, ESTERIL, LIBRE DE LATEX,  PARA ADMINISTRACION DE FLUIDOS INTRAVENOSOS Y COMPATIBLE CON EMULSIONES LIPIDICAS E IRRITATIVAS, DE 10 CM"}
+{"cat": "422216", "prod": "42221612", "t": "Distribuidores, llaves de cierre o puertos de inyección sin aguja de tubería arterial o intravenosa 339040017\tLLAVE DE TRES PASOS RESISTENTE A SOLUCIONES LIPIDICAS E IRRITATIVAS, ROTACION 360°, LIBRE DE LATEX, ESTERIL."}
+{"cat": "601049", "prod": "60104904", "t": "Kits de electricidad CONVENIO DE SUMINISTRO DE “INSUMOS ELÉCTRICOS, ELECTRÓNICOS Y COMPUTACIONALES”"}
+{"cat": "251727", "prod": "25172702", "t": "Sistemas de control medioambiental espacial SSOP0174 ARRIENDO MENSUAL EQUIPO DE CLIMATIZACIÓN ROOFTOP"}
+{"cat": "511015", "prod": "51101511", "t": "Amoxicilina 213-0005  AMOXICILINA/AC CLAV CM 875/ 125MG ENVASADO EN BLISTER"}
+{"cat": "511015", "prod": "51101512", "t": "Cloxacilina 213-0020 FLUCLOXACILINA CP 500 MG ENVASADO EN BLISTER"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir 213-0111 ACICLOVIR CM 400 MG ENVASADO EN BLISTER"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir 213-0115 ACICLOVIR CM 800 MG ENVASADO EN BLISTER"}
+{"cat": "511015", "prod": "51101511", "t": "Amoxicilina 213-0388 AMOXICILINA CP 500 MG ENVASADO EN BLISTER"}
+{"cat": "511015", "prod": "51101512", "t": "Cloxacilina 213-1325 CLOXACILINA SODICA CP 500 MG ENVASADO EN BLISTER"}
+{"cat": "511015", "prod": "51101570", "t": "Eritromicina 213-2583 ERITROMICINA CM 500 MG ENVASADO EN BLISTER"}
+{"cat": "511817", "prod": "51181713", "t": "Prednisona 213-6800 PREDNISONA CM 20 MG ENVASADO EN BLISTER"}
+{"cat": "511817", "prod": "51181713", "t": "Prednisona 213-6910 PREDNISONA CM 5 MG ENVASADO EN BLISTER"}
+{"cat": "511817", "prod": "51181738", "t": "Acetato de fludrocortisona 213-P008 FLUDROCORTISONA (ACETATO) CM 0,1 MG ENVASADO EN BLISTER"}
+{"cat": "511015", "prod": "51101504", "t": "Clindamicina 213-P021 CLINDAMICINA  CP 300 MG ENVASADO EN BLISTER"}
+{"cat": "511015", "prod": "51101522", "t": "Claritromicina 213-P059 CLARITROMICINA CM 500 MG ENVASADO EN BLISTER"}
+{"cat": "511415", "prod": "51141517", "t": "Gabapentina 214-0002 GABAPENTINA CP 300 MG ENVASADO EN BLISTER"}
+{"cat": "511416", "prod": "51141617", "t": "Bromhidrato de citalopram 214-0003 CITALOPRAM CM 20 MG ENVASADO EN BLISTER"}
+{"cat": "511019", "prod": "51101912", "t": "Sulfato de hidroxicloroquina 214-0005 HIDROXICLOROQUINA CM 200 MG ENVASADO EN BLISTER"}
+{"cat": "511421", "prod": "51142130", "t": "Leflunomida 214-0006 LEFLUNOMIDA CM 20 MG ENVASADO EN BLISTER"}
+{"cat": "511417", "prod": "51141715", "t": "Clozapina 214-0017 CLOZAPINA CM 100 MG ENVASADO EN BLISTER"}
+{"cat": "511721", "prod": "51172106", "t": "Clorhidrato de oxibutinina 214-0018 OXIBUTININA CLORHIDRATO CM 5MG ENVASADO EN BLISTER"}
+{"cat": "511015", "prod": "51101580", "t": "Cefadroxilo 214-0020 CEFADROXILO CP 500 MG ENVASADO EN BLISTER"}
+{"cat": "511018", "prod": "51101832", "t": "Voriconazol 214-0039 VORICONAZOL CM 200 MG ENVASADO EN BLISTER"}
+{"cat": "511118", "prod": "51111820", "t": "Letrozol 214-0041 LETROZOL CM 2.5 MG ENVASADO EN BLISTER"}
+{"cat": "511415", "prod": "51141528", "t": "Topiramato 214-0044 TOPIRAMATO CM 25 MG ENVASADO EN BLISTER"}
+{"cat": "511415", "prod": "51141518", "t": "Levetiracetam 214-0049 LEVETIRACETAM CM 1000 MG ENVASADO EN BLISTER"}
+{"cat": "511015", "prod": "51101580", "t": "Cefadroxilo 214-0053 CIPROFIBRATO CP 100 MG ENVASADO EN BLISTER"}
+{"cat": "511316", "prod": "51131613", "t": "Dicumarol 214-0055 ACENOCUMAROL CM 4 MG ENVASADO EN BLISTER"}
+{"cat": "511824", "prod": "51182401", "t": "Cloruro de calcio 214-0056 CALCIO / VITAMINA D CP 500 MG / 400 UI ENVASADO EN BLISTER"}
+{"cat": "511217", "prod": "51121710", "t": "Losartan potásico 214-0057 LOSARTAN CM 50 MG ENVASADO EN BLISTER"}
+{"cat": "511421", "prod": "51142109", "t": "Naproxeno 214-0065 NAPROXENO SODICO CM 550MG ENVASADO EN BLISTER"}
+{"cat": "511415", "prod": "51141501", "t": "Acetazolamida 214-0070 ACETAZOLAMIDA CM 250 MG ENVASADO EN BLISTER"}
+{"cat": "511415", "prod": "51141528", "t": "Topiramato 214-0089 TOPIRAMATO CM  100 MG ENVASADO EN BLISTER"}
+{"cat": "511118", "prod": "51111802", "t": "Bicalutamida 214-0090 BICALUTAMIDA CM REC 150 MG ENVASADO EN BLISTER"}
+{"cat": "511118", "prod": "51111802", "t": "Bicalutamida 214-0091 BICALUTAMIDA CM REC 50 MG ENVASADO EN BLISTER"}
+{"cat": "511417", "prod": "51141704", "t": "Risperidona 214-0100 ARIPIPRAZOL CM 15 MG ENVASADO EN BLISTER"}
+{"cat": "511519", "prod": "51151914", "t": "Clorhidrato de ciclobenzaprina 214-0102 CICLOBENZAPRINA CM 10 MG ENVASADO EN BLISTER"}
+{"cat": "511820", "prod": "51182014", "t": "Dutasterida 214-0104 DUTASTERIDE CP 0.5 MG ENVASADO EN BLISTER"}
+{"cat": "511615", "prod": "51161515", "t": "Montelukast sódico 214-0105 MONTELUKAST CM MASTICABLES 5 MG ENVASADO EN BLISTER"}
+{"cat": "511615", "prod": "51161515", "t": "Montelukast sódico 214-0107 MONTELUKAST GRANULOS ORALES 4 MG SOBRE "}
+{"cat": "511420", "prod": "51142002", "t": "Ácido acetilsalicílico 214-0110 ACIDO ACETIL SALICILICO CM 100MG ENVASADO EN BLISTER"}
+{"cat": "511821", "prod": "51182101", "t": "Acetato de desmopresina 214-0112 DESMOPRESINA CM 0.1 MG ENVASADO EN BLISTER"}
+{"cat": "511824", "prod": "51182403", "t": "Gluconato de calcio 214-0133 CINACALCET CM 60 MG ENVASADO EN BLISTER"}
+{"cat": "511418", "prod": "51141810", "t": "Zopiclona 214-0134 ZOPICLONA CM 7.5 MG ENVASADO EN BLISTER"}
+{"cat": "511416", "prod": "51141633", "t": "Oxalato de escitalopram 214-0137 ESCITALOPRAM CM 10 MG ENVASADO EN BLISTER"}
+{"cat": "511217", "prod": "51121710", "t": "Losartan potásico 214-0147 RIVAROXABAN CM 10 MG ENVASADO EN BLISTER"}
+{"cat": "511915", "prod": "51191510", "t": "Furosemida 214-0150 FUROSEMIDA CM 40 MG ENVASADO EN BLISTER"}
+{"cat": "511415", "prod": "51141531", "t": "Ácido valproico 214-0164 ACIDO VALPROICO CM 500 MG ENVASADO EN BLISTER                "}
+{"cat": "511420", "prod": "51142002", "t": "Ácido acetilsalicílico 214-0165 ACIDO FOLICO CM 5 MG ENVASADO EN BLISTER"}
+{"cat": "511415", "prod": "51141504", "t": "Lamotrigina 214-0166 LAMOTRIGINA CM 200 MG ENVASADO EN BLISTER   "}
+{"cat": "511419", "prod": "51141907", "t": "Sulpirida 214-0173 LEVOSULPIRIDA CM 25 MG ENVASADO EN BLISTER"}
+{"cat": "511215", "prod": "51121511", "t": "Clorhidrato de amiodarona 214-0365 AMIODARONA CLORHIDRATO CM 200MG ENVASADO EN BLISTER"}
+{"cat": "511419", "prod": "51141913", "t": "Clormezanona 214-1350 CLORPROMAZINA CM 100 MG ENVASADO EN BLISTER"}
+{"cat": "511417", "prod": "51141702", "t": "Haloperidol 214-3410 HALOPERIDOL (DECANOATO) CM 1 MG  ENVASADO EN BLISTER"}
+{"cat": "511419", "prod": "51141903", "t": "Carbonato de litio 214-5612 LITIO CARBONATO CM 300 MG ENVASADO EN BLISTER"}
+{"cat": "511027", "prod": "51102706", "t": "Antisépticos de ácido acético 214-P064 ACIDO URSODESOXICÓLICO CM 250 MG ENVASADO EN BLISTER"}
+{"cat": "511421", "prod": "51142121", "t": "Diclofenaco 214-P089 DICLOFENACO CM 50 MG ENVASADO EN BLISTER"}
+{"cat": "511416", "prod": "51141605", "t": "Hidrocloruro de paroxetina 214-P120 PAROXETINA CM 20 MG ENVASADO EN BLISTER"}
+{"cat": "511015", "prod": "51101530", "t": "Trimetroprim 214-1393 COTRIMOXAZOL CM (SULFAMETOXAZOL/TRIMETOPRIMA) 800/160 MG ENVASADO EN BLISTER"}
+{"cat": "511817", "prod": "51181704", "t": "Dexametasona 213-0078 DEXAMETASONA CM 4 MG"}
+{"cat": "511417", "prod": "51141727", "t": "Mesilato de ziprasidona 214-0016 ZIPRASIDONA CM 60MG"}
+{"cat": "511421", "prod": "51142121", "t": "Diclofenaco 214-0040 ENTECAVIR CM 0.5 MG"}
+{"cat": "511017", "prod": "51101701", "t": "Albendazol 214-0043 ALBENDAZOL CM 200 MG"}
+{"cat": "511420", "prod": "51142002", "t": "Ácido acetilsalicílico 214-0115 ACIDO ACETIL SALICILICO CM 500 MG"}
+{"cat": "512115", "prod": "51211501", "t": "Allopurinol 214-0315 ALOPURINOL CM 100 MG"}
+{"cat": "511518", "prod": "51151812", "t": "Clorhidrato de propanolol 214-6870 PROPANOLOL CM 10 MG"}
+{"cat": "511016", "prod": "51101603", "t": "Metronidazol 214-P048 NIFURTIMOX CM 120 MG"}
+{"cat": "511415", "prod": "51141531", "t": "Ácido valproico 214-P072 ACIDO VALPROICO CM 400 MG"}
+{"cat": "511421", "prod": "51142108", "t": "Ketoprofeno 214-P078 KETOPROFENO CM 100 MG"}
+{"cat": "511919", "prod": "51191905", "t": "Suplementos vitamínicos 214-P099 VITAMINAS HIDROSOLUBLES (DEKA)"}
+{"cat": "511417", "prod": "51141725", "t": "Clorhidrato de ziprasidona 214-8484 ZIPRASIDONA CM 40 MG"}
+{"cat": "511221", "prod": "51122110", "t": "Nimodipina 214-P025 NIMODIPINO CM 30 MG"}
+{"cat": "512115", "prod": "51211501", "t": "Allopurinol 214-0320 ALOPURINOL CM 300MG"}
+{"cat": "511217", "prod": "51121703", "t": "Captopril 214-1280 CAPTOPRIL CM 25 MG"}
+{"cat": "512122", "prod": "51212201", "t": "Disulfiram 214-1920  DISULFIRAM CM 500 MG"}
+{"cat": "511719", "prod": "51171908", "t": "Misoprostol 214-P121 MISOPROSTOL CM 200 MCG"}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones OTORGAMIENTO DE LA CONCESIÓN DE ESPACIOS PARA LA VENTA PRESENCIAL DEL SEGURO OBLIGATORIO DE ACCIDENTES PERSONALES (SOAP), CAMPAÑA 2027."}
+{"cat": "422215", "prod": "42221501", "t": "Catéteres de línea arterial Gafas Plomadas"}
+{"cat": "421517", "prod": "42151703", "t": "Armarios odontológicos Biombos Plomados"}
+{"cat": "201214", "prod": "20121417", "t": "Colgador del revestidor Colgadores Delantales"}
+{"cat": "761015", "prod": "76101501", "t": "Servicios de saneamiento de aseos Servicio desratizacion y sanitización, desinsectación, control insectos voladores y palomas (valor neto por el total de los servicios segun lo detallado en Formulario Oferta económica)"}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos SERVICIO DE TRANSPORTE Y TRASLADO DE FUNCIONARIOS CON VEHÍCULOS MOTORIZADOS PARA EL DEPARTAMENTO DE SALUD, SAN RAMON"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles MEJORAMIENTO MULTICANCHA LA ANGOSTURA, VALLE DEL TRÁNSITO"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 1\t4452331\tTornillo Schanz de 5mm de diámetro x 125mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 2\t4452332\tTornillo Schanz de 5mm de diámetro x 150mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 3\t4452333\tTornillo Schanz de 5mm de diámetro x 175mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 4\t4452334\tTornillo Schanz de 5mm de diámetro x 200mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 5\t4455945\tRótula Barra-Barra 11mm"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 6\t4455946\tRótula simple. Schanz -Barra"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 7\t4454962\tBarra radiolúcida de 11mm de diámetro x 100mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 8\t4454963\tBarra radiolúcida de 11mm de diámetro x 125mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 9\t4454964\tBarra radiolúcida de 11mm de diámetro x 150mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 10\t4454965\tBarra radiolúcida de 11mm de diámetro x 200mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 11\t4454966\tBarra radiolúcida de 11mm de diámetro x 250mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 12\t4454967\tBarra radiolúcida de 11mm de diámetro x 300mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 13\t4454968\tBarra radiolúcida de 11mm de diámetro x 350mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 14\t4454969\tBarra radiolúcida de 11mm de diámetro x 400mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 15\t4454970\tBroca de 3.5mm"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 16\t4455961\tTornillo Schanz de 4mm de diámetro rosa 2.5mm"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 17\t4455962\tTornillo Schanz de 4mm de diámetro rosca 3.0mm"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 18\t4455963\tTornillo Schanz de 4mm de diámetro rosca 4mm"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 19\t4454945\tRótula Barra-Barra 4mm"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 20\t4454971\tRótula simple. aguja -Barra"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 21\t4454972\tBarra radiolúcida 4mm de diámetro x 60 mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 22\t4454973\tBarra radiolúcida de 4mm de diámetro x 80mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 23\t4454974\tBarra radiolúcida de 4mm de diámetro x 100mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 24\t4454975\tBarra radiolúcida de 4mm de diámetro x 120mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 25\t4454976\tBarra radiolúcida de 4mm de diámetro x 140mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 26\t4454977\tBarra radiolúcida de 4mm de diámetro x 160mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 27\t4454978\tBarra radiolúcida de 4mm de diámetro x 180mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 28\t4454979\tBarra radiolúcida de 4mm de diámetro x 200mm de largo"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 29\t4450053\tAguja de Kirshner 2.0 ó 2.5mm"}
+{"cat": "422420", "prod": "42242003", "t": "Dispositivos de sujeción protésica o accesorios 30\t4450772\tBroca de 2.0mm"}
+{"cat": "511027", "prod": "51102722", "t": "Geles o soluciones tópicas de yodo 9990064\tACEITE YODADO DE AMAPOLAS, ESTER ETILICO DE ACIDOS GRASOS 4,8 g/10 ML AMPOLLA (EQUIVALENTE A LIPIODOL)"}
+{"cat": "411158", "prod": "41115827", "t": "Analizadores de ionograma urinario 2198988\tBOSUTINIB 500 MG COMPRIMIDO RECUBIERTO. ENVASADO EN BLISTER O FRASCO."}
+{"cat": "421519", "prod": "42151906", "t": "Comprimidos o gotas de fluoruro 2169074 MULTIVITAMINICO CON AL MENOS 9 VITAMINAS(ACIDO ASCORBICO//ACIDO FOLICO//BIOTINA//CIANOCOBALAMINA//COCARBOXILASA//COLECALCIFEROL//NICOTINAMIDA//PANTENOL//PIRIDOXINA//RETINOL//RIBOFLAVINA//TOCOFEROL) POLVO O POLVO LIOFILIZADO PARA INYECTAB"}
+{"cat": "512015", "prod": "51201502", "t": "Ciclosporina 2160142\tCICLOSPORINA 50 MG/ML SOLUCION INYECTABLE PARA ADMINISTRACIONINTRAVENOSA ENVASADO EN FRASCO AMPOLLA O AMPOLLA 5 ML"}
+{"cat": "511119", "prod": "51111902", "t": "Docetaxel 2169040\tDEGARELIX 80 MG POLVO LIOFILIZADO PARA SOLUCION INYECTABLEADMINISTRACION SUBCUTANEA, FRASCO AMPOLLA CON POLVO LIOFILIZADO YJERINGA PREGARGADA CON SOLVENTE"}
+{"cat": "511822", "prod": "51182201", "t": "Dinoprostona 2179024 DINOPROSTONA 10 MG OVULO DE LIBERACION PROLONGADA"}
+{"cat": "511316", "prod": "51131603", "t": "Heparina sódica 2162431\tHEPARINA SODICA 25.000 U.I./5 ML SOLUCION INYECTABLE PARA ADMINISTRACION INTRAVENOSA-SUBCUTANE FRASCO AMPOLLA"}
+{"cat": "511819", "prod": "51181901", "t": "Gonadotropina coriónica 2620007\tMENOTROPINA O GONADOTROFINA MENOPAUSICA HUMANA 75UI (FSH 75UI + LH 75UI) LIOF.SOL.INY IM/SC FA/AMP"}
+{"cat": "511015", "prod": "51101597", "t": "Mupirocina 2178406\tMUPIROCINA 2%/ UNGÜENTO NASAL TUBO 5 GRAMOS"}
+{"cat": "511916", "prod": "51191602", "t": "Electrolitos de cloruro de sodio 2178455\tSALES REHIDRATACION ORAL 60 MEQ/L SODIO SOBRE."}
+{"cat": "511919", "prod": "51191905", "t": "Suplementos vitamínicos 2700048\tSUPLEMENTO VITAMINICO Y MINERAL CÁPSULA BLANDA, DURA O COMPRIMIDO CON VITAMINA A/VITAMINA C/ VITAMINA D3/VITAMINA E/ VITAMINA B1/VITAMINA B2/VITAMINA B3/VITAMINA B6/BIOTINA/HIERRO/MAGNESIO/ZINC/SELENIO"}
+{"cat": "511015", "prod": "51101509", "t": "Tetraciclina 9990059\tTETRACICLINA CÁPSULAS 500 mg"}
+{"cat": "511317", "prod": "51131713", "t": "Clorhidrato monohidrato de tirofibán 2169028\tTIROFIBAN CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN 12,5 mg/50 Ml,FRASCO AMPOLLA"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos CONTRATO SUMINISTRO SERVICIO DE ENDOSCOPÍA DIGESTIVA ALTA\r\nCON BIOPSIA Y TEST DE UREASA PARA EL DEPARTAMENTO DE SALUD MUNICIPAL DE\r\nTEMUCO"}
+{"cat": "422316", "prod": "42231602", "t": "Tubos de gastrostomía endoscópicos percutáneos KIT GASTROSTOMIA PERCUTANEO ENDOSC 14 FR 100005682\r\nKIT GASTROSTOMIA PERCUTANEO ENDOSC 16 FR 100005684\r\nKIT GASTROSTOMIA PERCUTANEO ENDOSC 18 FR 100005685\r\nKIT GASTROSTOMIA PERCUTANEO ENDOSC 20 FR 100005686"}
+{"cat": "422420", "prod": "42242002", "t": "Dispositivos prostéticos de la extremidad superior 012-0222 \t Vástagos Femorales Cónicos No Modulares No cementaos de anclaje diafisario"}
+{"cat": "422420", "prod": "42242002", "t": "Dispositivos prostéticos de la extremidad superior 012-0830\tEndoprotesis Total de Cadera No Cementada estándar Bipolar"}
+{"cat": "422420", "prod": "42242002", "t": "Dispositivos prostéticos de la extremidad superior 012-2035 \t Aumentos de Metal Trabecular (Tantalio)"}
+{"cat": "101000", "prod": "101101001", "t": "Licitación Pública de Obra Licitación Pública de Obra"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CONSTRUCCIÓN POZO PROFUNDO SECTOR MÁCHIL \r\nALTO, ISLA PULUQUI, COMUNA DE CALBUCO"}
+{"cat": "421421", "prod": "42142106", "t": "Cubiertas o mantas terapéuticas de calentar o de enfriar CODIGO 107-4800 MANTA TERMICA  SUPERIOR /// CODIGO 107-4802 MANTA TERMICA CUERPO COMPLETO"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Contempla la provisión e instalación de un sistema de aire acondicionado en la biblioteca pública de San Pedro de la Paz, ubicada en calle Colo Colo N° 261 de la comuna de San Pedro de la Paz, y considera la instalación de 20 equipos split cassete para su"}
+{"cat": "312415", "prod": "31241501", "t": "Lentes Suministro de lentes para la Unidad de Atención Primaria Oftalmológica (UAPO), según lo establecido en las Bases de Licitación."}
+{"cat": "721022", "prod": "72102201", "t": "Instalación o servicio de sistemas de energía eléctrica Servicio de mantención preventiva y correctiva de grupo electrógeno para el edificio del Juzgado de Garantía y Tribunal de Juicio Oral en Lo Penal de Cañete."}
+{"cat": "502023", "prod": "50202301", "t": "Agua Suministro de bidones de agua purificada"}
+{"cat": "502023", "prod": "50202301", "t": "Agua Entrega de  5 dispensadores en comodato y arriendo mensual de disdpensador conectado a red de agua potable"}
+{"cat": "101000", "prod": "101101001", "t": "Licitación Pública de Obra Licitación Pública de Obra"}
+{"cat": "423115", "prod": "42311505", "t": "Vendas o vendajes para uso general VENDA YESO 10 CM X 3MT FRADUADO 1.5 FRAGUADO"}
+{"cat": "423115", "prod": "42311505", "t": "Vendas o vendajes para uso general VENDA YESO 15 CM X 3MT FRADUADO 1.5 FRAGUADO"}
+{"cat": "423115", "prod": "42311505", "t": "Vendas o vendajes para uso general VENDA YESO 20 CM X 3MT FRADUADO 1.5 FRAGUADO"}
+{"cat": "423115", "prod": "42311505", "t": "Vendas o vendajes para uso general VENDA DE ACOLCHADO 10 CM (SOFFBAN O EQUIVALENTE)"}
+{"cat": "423115", "prod": "42311505", "t": "Vendas o vendajes para uso general VENDA DE ACOLCHADO 15 CM (SOFFBAN O EQUIVALENTE)"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas N°\tCÓDIGO\tDESCRIPCIÓN\tUNIDAD DE MEDIDA\tCANTIDAD 12 MESES\r\n1\tLAB-0609\tReactivo para determinación cuantitativa de VITAMINA B12 en suero y plasma humano. \tDETERMINACIONES\t8400"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 2\tLAB-0610\tReactivo  para determinación cuantitativa de FERRITINA en suero y plasma humano. \tDETERMINACIONES\t6000"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 3\tLAB-0615\tReactivo para determinación cuantitativa de TROPONINA I en suero y plasma humano. \tDETERMINACIONES\t13400"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 4\tLAB-0616\tReactivo  para determinación cuantitativa de BETA-HCG en suero y plasma humano. \tDETERMINACIONES\t3600"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 5\tLAB-0617\tReactivo  para determinación cuantitativa de ESTRADIOL en suero y plasma humano. \tDETERMINACIONES\t2100"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 6\tLAB-0618\tReactivo para determinación cuantitativa de FSH en suero y plasma humano. \tDETERMINACIONES\t2100"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 7\tLAB-0619\tReactivo  para determinación cuantitativa de  LH en suero y plasma humano. \tDETERMINACIONES\t2100"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 8\tLAB-0620\tReactivo para determinación cuantitativa de PROLACTINA en suero y plasma humano. \tDETERMINACIONES\t2100"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 9\tLAB-0621\tReactivo para determinación cuantitativa de CORTISOL en suero y plasma humano. \tDETERMINACIONES\t2100"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 10\tLAB-0622\tReactivo para determinación cuantitativa de INSULINA en suero y plasma humano. \tDETERMINACIONES\t3600"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 11\tLAB-0623\tReactivo  para determinación cuantitativa de PTH en suero y plasma humano. \tDETERMINACIONES\t2400"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 12\tLAB-0624\tReactivo para determinación cuantitativa de T3 en suero y plasma humano. \tDETERMINACIONES\t4800"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 13\tLAB-0625\tReactivo para determinación cuantitativa de T4L en suero y plasma humano. \tDETERMINACIONES\t15600"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 14\tLAB-0626\tReactivo para determinación cuantitativa de T4 en suero y plasma humano. \tDETERMINACIONES\t4800"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 15\tLAB-0628\tReactivo para determinación cuantitativa deALFAFETOPROTEINA  en suero y plasma humano. \tDETERMINACIONES\t2400"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 16\tLAB-0629\tReactivo para determinación cuantitativa de CA 15-3 en suero y plasma humano. \tDETERMINACIONES\t1900"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 17\tLAB-0630\tReactivo para determinación cuantitativa de CEA en suero y plasma humano. \tDETERMINACIONES\t2400"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 18\tLAB-0631\tReactivo para determinación cuantitativa deCA 19-9 en suero y plasma humano. \tDETERMINACIONES\t1900"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 19\tLAB-0632\tReactivo para determinación cuantitativa de CA 125 en suero y plasma humano. \tDETERMINACIONES\t1200"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 20\tLAB-0633\tReactivo para determinación cuantitativa de PSA TOTAL en suero y plasma humano. \tDETERMINACIONES\t4800"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 21\tLAB-0634\tReactivo para determinación cuantitativa de PSA LIBRE en suero y plasma humano. \tDETERMINACIONES\t2400"}
+{"cat": "411053", "prod": "41105332", "t": "Reactores, kits o sustratos quimioluminescentes de detección de proteínas 22\tLAB-0805\tReactivo para determinación cuantitativa de TSH en suero y plasma humano.  \tDETERMINACIONES\t37200"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CONSTRUCCIÓN MULTICANCHA VILLA LA PAZ, CORONEL"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 118014) ACIDO FOLINICO 50 MG/4ML (5ML) INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 101001) ACIDO GADOXETICO 1814,3 MG/10ML SOLUCION INYECTABLE - JERINGA PRELLENADA\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 106050) ACIDO TRANEXAMICO 1 GR/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 127098) ACIDO ZOLEDRONICO 4 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 135002) ADENOSINA 6 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 151041) AGUA BIDESTILADA 10 ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107001) AGUA BIDESTILADA 5 ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 145014) AMINOACIDOS 10 %/500ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 106024) AMIODARONA 150 MG/3ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113016) ATROPINA 1 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 134002) BETAMETASONA ACETATO - BETAMETASONA FOSFATO 3 MG - 3 MG /ML INTRAMUSCULAR\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 101032) BUPIVACAINA 0,5 %/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 101044) BUPIVACAINA HIPERBARICA 0,75 %/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107007) CALCIO GLUCONATO 10 %/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 104151) CALCITRIOL 1 MCG/ ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 131038) CICLOSPORINA 250 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 130049) CLONAZEPAM 1 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 134004) CLORFENAMINA MALEATO 10 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113022) CLORPROMAZINA 25 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 112065) DANTROLENO SODICO 20 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 108901) DESMOPRESINA 15 MCG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 126015) DEXAMETASONA 4 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 127073) DEXMEDETOMIDINA 200 MCG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107080) DOBUTAMINA 250 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 133040) DOMPERIDONA 10 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107033) EFEDRINA 6 %/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 147002) ENOXAPARINA 40 MG/0,4ML INYECTABLE - JERINGA PRELLENADA\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 147021) ENOXAPARINA 60 MG/0,6ML INYECTABLE - JERINGA PRELLENADA\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 147023) ENOXAPARINA 80 MG/0,8ML INYECTABLE - JERINGA PRELLENADA\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113031) EPINEFRINA 1 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 104015) ESCOPOLAMINA N-BUTIL BROMURO 20 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 108614) ESTERES ETILICOS DE ACIDOS GRASOS YODADOS 4,8 GR/10ML INYECTABLE \r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 101027) ETOMIDATO 20 MG/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 106035) FENTANILO 0,1 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 106008) FENTANILO 0,5 MG/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 130006) FITOMENADIONA 10 MG/ML INYECTABLE ENDOVENOSO\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 130064) FLUMAZENIL 0,5 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107009) FLUORESCEINA 10 %/5ML SOLUCION OFTALMICA\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107020) FOSFATO MONOPOTASICO 15 %/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113049) FUROSEMIDA 20 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 112028) HEPARINA 25.000 UI/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 138028) HIDROCORTISONA SUCCINATO 100 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 138011) HIDROCORTISONA SUCCINATO 500 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129533) HIERRO CARBOXIMALTOSA 500 MG/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 102001) HIERRO HIDROXIDO SACAROSA 100 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 141006) IDARUCIZUMAB 2,5G/50ML\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113058) ISOPROTERENOL 1 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 127013) KETAMINA 500 MG/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 147015) KETOPROFENO 100 MG INYECTABLE \r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 133091) KETOROLACO 30 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 104001) LABETALOL 100 MG/20ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 108451) LACOSAMIDA 10MG/ML SOLUCION INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 131007) LANATOSIDO-C 0,4 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129532) LANSOPRAZOL 30 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129540) LEVETIRACETAM 500 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 128262) LEVOSIMENDAN 2,5 MG/ML INYECTABLE 5 ML\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 128536) LEVOSULPIRIDA 25MG/2ML\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 106013) LIDOCAINA 2 %/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 139012) LORAZEPAM 4 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107035) MAGNESIO SULFATO 25 %/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129638) MEPIVACAINA - EPINEFRINA 2% - 1:100.000 INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 150074) MEPIVACAINA 3% SIN VASO CONTRICTOR INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 123023) MESNA 400 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113062) METADONA 10 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 106052) METAMIZOL MAGNESICO - PARGEVERINA 2.000 MG - 5 MG /4ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113029) METAMIZOL SODICO 1 GR/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 138004) METILPREDNISOLONA ACETATO 40 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 138020) METILPREDNISOLONA SUCCINATO 125 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 138025) METILPREDNISOLONA SUCCINATO 40 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 138021) METILPREDNISOLONA SUCCINATO 500 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 130056) MIDAZOLAM 15 MG/3ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 109017) MIDAZOLAM 5 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 130083) MIDAZOLAM 50 MG/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 135045) MILRINONA 10 MG/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113067) MORFINA 10 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113068) MORFINA 20 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129032) NALOXONA 0,4 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 104053) NIMODIPINO 10 MG/50ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129599) NITROGLICERINA 50 MG / SG 5% x 250 ML (PREMIX)\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 101028) NITROGLICERINA 50 MG/10ML INYECTABLE \r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 106017) NOREPINEFRINA 4 MG/4ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129084) NUTRICION PARENTERAL PREMEZCLA CENTRAL 3 EN 1 APROXIMADO 1477 ML CON ACIDOS GRASOS DE CADENA MEDIA, ACEITES DE OLIVA Y PESCADO REFINADOS\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129216) NUTRICION PARENTERAL PREMEZCLA PERIFERICA 3 EN 1 APROXIMADO 1904 ML CON ACIDOS GRASOS DE CADENA MEDIA, ACEITES DE OLIVA Y PESCADO REFINADOS\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 128721) OLANZAPINA 10 MG INTRAMUSCULAR\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107062) OLIGOELEMENTOS 2 ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 133113) OMEPRAZOL 40 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 104072) ONDANSETRON 4 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 104073) ONDANSETRON 8 MG/4ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129044) PALONOSETRON 0,25MG/5ML SOLUCION INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113001) PAPAVERINA 80 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129498) PARACETAMOL 1 GR/100ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129500) PARACETAMOL 500 MG/50ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 128701) PARECOXIB 40 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 108225) PARGEVERINA 5 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129104) PEPTIDO (FRACCION PEPTIDICA DERIVADA DE PROTEINA DE CEREBRO DE CERDO) 215,2 MG/ML INYECTABLE 10 ML\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 116020) POLIVITAMINICO ADULTO INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107003) POTASIO CLORURO 10 %/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 126014) PROTAMINA SULFATO 50 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 104049) RANITIDINA 50 MG/2ML SOLUCION INYECTABLE PARENTERAL\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 103017) REMIFENTANILO 1 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 103019) REMIFENTANILO 2 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 126001) ROCURONIO BROMURO 50 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107004) SODIO CLORURO 0,9 %/10ML ENVASE PLASTICO INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107018) SODIO CLORURO 0,9 %/20ML ENVASE PLASTICO INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107005) SODIO CLORURO 10 %/10ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 107041) SOLUCION GLUCOSA 30 %/20ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 106011) SUCCINILCOLINA 100 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129326) SUGAMMADEX 200 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129392) TALCO ESTERIL GR\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 108159) TENECTEPLASA 10.000 U.I.INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 128961) TERLIPRESINA 1 MG INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 110470) TIAMINA 200MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 113129) TIAMINA 30 MG/ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 150068) TIROFIBAN 12,5 MG/50ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 117021) TRAMADOL 100 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129841) URAPIDIL 100 MG/20 ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129840) URAPIDIL 25 MG/5ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 115017) VERAPAMILO 5 MG/2ML INYECTABLE\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129384) VITAMINAS B1 - B6 - B12 100 MG -100 MG - 10.000 MCG /3ML INTRAMUSCULAR\r\n"}
+{"cat": "511215", "prod": "51121501", "t": "Adenosina (COD HMS: 129312) ZUCLOPENTIXOL ACETATO 50 MG/ML INTRAMUSCULAR \r\n"}
+{"cat": "511718", "prod": "51171807", "t": "Cinarizina BETAHISTINA 16 MG CM/CM REC; 100003848"}
+{"cat": "511916", "prod": "51191602", "t": "Electrolitos de cloruro de sodio SODIO CLORURO 0,9% SOL INY IV AM 5 ML; 100001311"}
+{"cat": "511815", "prod": "51181517", "t": "Clorhidrato de metformina METFORMINA 750 MG CM/CM REC LIB. PROLONG 100003872"}
+{"cat": "511317", "prod": "51131709", "t": "Bisulfato de clopidogrel TICAGRELOR 90 MG CM REC (100005317)"}
+{"cat": "901116", "prod": "90111604", "t": "Salones Contratación de Servicios para ejecutar actividades docentes en la zona oriente de Santiago\r\npara el Departamento de Ingeniería Industrial"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°1 Arriendo para máquinas dispensadoras sector farmacia -  Dispensador de Bebidas Calientes"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°1 Arriendo para máquinas dispensadoras sector farmacia - Dispensador de Snacks y/o Bebidas Frías (Lata o Botella)"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°2 Arriendo para máquinas dispensadoras sector pediatría.- Dispensador de Snacks y/o Bebidas Frías (Lata o Botella)"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°3 Arriendo para máquinas dispensadoras sector Oftalmología.- Dispensador de Bebidas Calientes "}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°3 Arriendo para máquinas dispensadoras sector Oftalmología. - Dispensador de Snacks y/o Bebidas Frías (Lata o Botella)"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°4 Arriendo para máquinas dispensadoras sector Oncología. - Dispensador de Bebidas Calientes"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°4 Arriendo para máquinas dispensadoras sector Oncología. - Dispensador de Snacks y/o Bebidas Frías (Lata o Botella)"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°5 Arriendo para máquinas dispensadoras sector sala espera, costado Admisión 2056. - Dispensador de Snacks y/o Bebidas Frías (Lata o Botella)"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°6 Arriendo para máquinas dispensadoras sector Cardiología - Dispensador de Snacks y/o Bebidas Frías (Lata o Botella)"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°7 Arriendo para máquinas dispensadoras sector esquina pasillo conexión entre Radiología y Medicina. - Dispensador de Bebidas Calientes "}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°7 Arriendo para máquinas dispensadoras sector esquina pasillo conexión entre Radiología y Medicina. - Dispensador de Snacks y/o Bebidas Frías (Lata o Botella)"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°8 Arriendo para máquinas dispensadoras sector UCI. - Dispensador de Bebidas Calientes"}
+{"cat": "481111", "prod": "48111101", "t": "Máquinas expendedoras de botellas o latas Línea N°8 Arriendo para máquinas dispensadoras sector UCI. - Dispensador de Snacks y/o Bebidas Frías (Lata o Botella)"}
+{"cat": "422117", "prod": "42211705", "t": "Audífonos para personas con discapacidad física Audífonos Reticulares (BTE) para el Tratamiento y/o Corrección de Hipoacusia"}
+{"cat": "422117", "prod": "42211705", "t": "Audífonos para personas con discapacidad física Audífonos para Prematuros"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias 1 2621000 100000085 ALBUMINA HUMANA 20%\r\n"}
+{"cat": "721317", "prod": "72131701", "t": "Pavimentación de carreteras o caminos Construcción calle Fuente Bellavista"}
+{"cat": "721317", "prod": "72131701", "t": "Pavimentación de carreteras o caminos Construcción Pasaje Almirante Latorre (Calle Almirante Latorre-Pasaje Cruz del Sur)"}
+{"cat": "701117", "prod": "70111713", "t": "Servicios de sembradío o mantenimiento de parques CONSTRUCCIÓN OFICINA JUZGADO POLICÍA LOCAL COMUNA DE QUILLECO, SEGÚN BASES ADMINISTRATIVAS, ESPECIFICACIONES TÉCNICAS Y ANEXOS QUE SE ADJUNTAN. "}
+{"cat": "411162", "prod": "41116201", "t": "Monitores o medidores de glucosa INS010206\tCINTA GLUCOSA (AMBULATORIO)"}
+{"cat": "411162", "prod": "41116201", "t": "Monitores o medidores de glucosa INS010205\tCINTA GLUCOSA (HOSPITALIZADO)"}
+{"cat": "411162", "prod": "41116201", "t": "Monitores o medidores de glucosa INS010385\tCINTA CETONA HOSPITALIZADO"}
+{"cat": "411162", "prod": "41116201", "t": "Monitores o medidores de glucosa INS011581\tSENSOR MEDIDOR DE GLUCOSA MONITOREO CONTINUO"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 133051) ACICLOVIR 250 MG INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 108513) AMFOTERICINA B LIPOSOMAL 50 MG INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 123011) AMIKACINA 500 MG/2ML INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 119031) AMPICILINA - SULBACTAM 1 GR - 0,5 GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 113013) AMPICILINA 500 MG INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 129100) ANIDULAFUNGINA 100 MG INYECTABLE \r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 129639) AZITROMICINA 500 MG INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 137024) AZTREONAM 1GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 106038) CEFAZOLINA 1 GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 137017) CEFEPIMA 1 GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 104051) CEFTAZIDIMA 1 GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 101036) CEFTAZIDIMA/AVIBACTAM 2,5 GR POLVO LIOFILIZADO PARA SOLUCION INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 101047) CEFTOLOZANO/TAZOBACTAM 1,5 GR POLVO LIOFILIZADO PARA SOLUCION INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 130057) CEFTRIAXONA 1 GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 108533) CEFUROXIMA 50 MG INYECTABLE PARA USO INTRACAMERAL\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 106046) CIPROFLOXACINO 200 MG/100ML INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 138007) CLINDAMICINA 600 MG/4ML INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 113025) CLOXACILINA 500 MG INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 129401) COLISTIN 100 MG (3 MUI) INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 129253) DAPTOMICINA 500 MG INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 128624) ERTAPENEM 1 GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 128016) FLUCONAZOL 200 MG/100ML INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 150070) IMIPENEM - CILASTATINA 500 MG - 500 MG INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 115020) LEVOFLOXACINA 500 MG/100ML INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 127033) LINEZOLID 600 MG/300ML INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 128276) MEROPENEM 1 GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 147007) METRONIDAZOL 500 MG INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 128045) PIPERACILINA - TAZOBACTAM 4 GR - 0,5 GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 130027) SULFAMETOXAZOL - TRIMETOPRIN 400 MG - 80 MG /5ML INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 128958) TIGECICLINA 50 MG INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 150059) VANCOMICINA 1 GR INYECTABLE\r\n"}
+{"cat": "511023", "prod": "51102301", "t": "Aciclovir (Cod. HMS 128700) VORICONAZOL 200 MG INYECTABLE\r\n"}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia Servicios de Guardias de seguridad distribuidos en las distintas dependencias de la Universidad de Tarapacá en Iquique, según se detalla en Anexo N°6 Especificaciones Técnicas, pto.N°5\r\n"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles "}
+{"cat": "421917", "prod": "42191710", "t": "Carros o estantes para bombonas de gases médicos o accesorios Ítems N° 1: Proyección de consumos 24 meses de Gases Clínicos según detalle: esta proyección incluye Hospital Puerto Montt y Hospital de Seminario (Formulario N°9, Cuadro 1: Suministro Gases) \r\nÍtems N° 2: Arriendo de cilindros  ( Formulario N°9  Cuadro 2"}

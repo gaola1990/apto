@@ -6,12 +6,16 @@ El ticket propio se guarda como secreto del repositorio (MP_TICKET); si no está
 Sin dependencias externas.  python herramientas/nube.py [--minutos 40]"""
 import os, re, sys, json, time, argparse, unicodedata, urllib.request, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from guardian import CORREO, TELEFONO
+from guardian import TELEFONO
+
+# Más amplio que el del guardián a propósito: aquí conviene borrar de más. Cubre dominios con guion o con partes de una
+# letra y un espacio junto a la arroba.
+CORREO_EN_TEXTO = re.compile(r"[\w.+-]+\s?@\s?[\w-]+(?:\.[\w-]+)+")
 
 
 def limpiar(t):
     """Quita correos y teléfonos de contacto de los textos de compradores antes de guardarlos."""
-    return TELEFONO.sub(" ", CORREO.sub(" ", t or ""))
+    return TELEFONO.sub(" ", CORREO_EN_TEXTO.sub(" ", t or ""))
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json"
@@ -28,7 +32,7 @@ def nrm(s):
 
 def compacto(texto, maximo=60):
     vistas = []
-    for w in nrm(texto).split():
+    for w in nrm(limpiar(texto)).split():  # limpiar ANTES: nrm borra la arroba y los puntos
         if len(w) >= 4 and w not in VACIAS and not w.isdigit() and w not in vistas:
             vistas.append(w)
     return " ".join(vistas[:maximo])

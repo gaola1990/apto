@@ -23,3 +23,5 @@ jobs:
         run: python herramientas/guardian.py
       - name: Pruebas del buscador y del diccionario
         run: node herramientas/pruebas.js
+      - name: Datos de contacto fuera de lo publicado
+        run: python herramientas/pruebas_limpieza.py

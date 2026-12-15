@@ -7919,3 +7919,41 @@
 {"codigo": "2773-42-LE26", "fecha": "2026-12-10", "oferentes": 6, "tipo": "LE", "clases": ["511815"], "organismo": "I MUNICIPALIDAD DE CHIGUAYANTE", "region": "Región del Biobío"}
 {"codigo": "1703-22-LE26", "fecha": "2026-12-10", "oferentes": 1, "tipo": "LE", "clases": ["301516"], "organismo": "HOSPITAL DR MARIO SANCHEZ VERGARA LA CALERA", "region": "Región de Valparaíso"}
 {"codigo": "1080623-3-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["801315"], "organismo": "HOSPITAL DE MEJILLONES", "region": "Región de Antofagasta"}
+{"codigo": "1978-138-LE26", "fecha": "2025-09-12", "oferentes": 7, "tipo": "LE", "clases": ["411160", "411162"], "organismo": "SERVICIO DE SALUD DEL MAULE", "region": "Región del Maule"}
+{"codigo": "4127-59-LE26", "fecha": "2026-12-11", "oferentes": 3, "tipo": "LE", "clases": ["432332"], "organismo": "SUBSECRETARIA DE SALUD PUBLICA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2724-55-LE26", "fecha": "2026-12-11", "oferentes": 4, "tipo": "LE", "clases": ["111216"], "organismo": "ILUSTRE MUNICIPALIDAD DE SAN CARLOS", "region": "Región del Ñuble"}
+{"codigo": "2686-158-LE26", "fecha": "2026-12-10", "oferentes": 4, "tipo": "LE", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE COLINA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1953-26-LE26", "fecha": "2026-12-10", "oferentes": 4, "tipo": "LE", "clases": ["302016", "561117", "601243"], "organismo": "DIRECCION GENERAL DE GENDARMERIA DE CHIL", "region": "Región de Valparaíso"}
+{"codigo": "1057774-21-L126", "fecha": "2026-12-14", "oferentes": 8, "tipo": "L1", "clases": ["422017"], "organismo": "SERVICIO DE SALUD ANTOFAGASTA HOSPITAL M", "region": "Región de Antofagasta"}
+{"codigo": "1588-30-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["801117"], "organismo": "SERVICIO DE EVALUACION AMBIENTAL", "region": "Región Metropolitana de Santiago"}
+{"codigo": "691944-42-LE26", "fecha": "2026-11-30", "oferentes": 7, "tipo": "LE", "clases": ["271128"], "organismo": "I MUNICIPALIDAD DE CURANILAHUE", "region": "Región del Biobío"}
+{"codigo": "691944-39-L126", "fecha": "2026-12-07", "oferentes": 2, "tipo": "L1", "clases": ["111017", "111621", "261215", "301515", "311615", "312016", "312313", "411156", "421524"], "organismo": "I MUNICIPALIDAD DE CURANILAHUE", "region": "Región del Biobío"}
+{"codigo": "359-113-LR26", "fecha": "2026-12-11", "oferentes": 1, "tipo": "LR", "clases": ["422026"], "organismo": "Instituto Nacional del Cancer", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2656-85-LE26", "fecha": "2026-12-01", "oferentes": 1, "tipo": "LE", "clases": ["811121"], "organismo": "I MUNICIPALIDAD DE TOME", "region": "Región del Biobío"}
+{"codigo": "1211-30-L126", "fecha": "2026-12-11", "oferentes": 3, "tipo": "L1", "clases": ["901016"], "organismo": "SUBSECRETARIA DEL MINISTERIO DE EDUCACION PUBLICA", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "1274667-28-LE26", "fecha": "2026-12-14", "oferentes": 8, "tipo": "LE", "clases": ["801117"], "organismo": "CENTRO DE SALUD FAMILIAR PUERTO AYSÉN", "region": "Región Aysén del General Carlos Ibáñez del Campo"}
+{"codigo": "4077-8-LE26", "fecha": "2026-12-14", "oferentes": 1, "tipo": "LE", "clases": ["251721"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región de Valparaíso"}
+{"codigo": "3794-80-LE26", "fecha": "2026-12-14", "oferentes": 5, "tipo": "LE", "clases": ["781019"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región Metropolitana de Santiago"}
+{"codigo": "3794-82-LE26", "fecha": "2026-12-14", "oferentes": 4, "tipo": "LE", "clases": ["781019"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2275-27-LR26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LR", "clases": ["721029"], "organismo": "I MUNICIPALIDAD DE LA PINTANA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2452-26-L126", "fecha": "2026-12-11", "oferentes": 9, "tipo": "L1", "clases": ["731521"], "organismo": "I MUNICIPALIDAD DE SANTIAGO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2494-102-LE26", "fecha": "2026-12-12", "oferentes": 2, "tipo": "LE", "clases": ["312115", "321115", "391117"], "organismo": "I MUNICIPALIDAD DE COYHAIQUE", "region": "Región Aysén del General Carlos Ibáñez del Campo"}
+{"codigo": "1398-121-L126", "fecha": "2026-12-11", "oferentes": 3, "tipo": "L1", "clases": ["801116"], "organismo": "SERVICIO DE SALUD LIBERTADOR BDO OHIGGINS", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "1057831-9-LE26", "fecha": "2026-12-11", "oferentes": 4, "tipo": "LE", "clases": ["481015"], "organismo": "SERVICIO DE SALUD COQUIMBO HOSPITAL DE O", "region": "Región de Coquimbo"}
+{"codigo": "1658-221-LR26", "fecha": "2026-12-10", "oferentes": 2, "tipo": "LR", "clases": ["781803"], "organismo": "I MUNICIPALIDAD DE TEMUCO", "region": "Región de la Araucanía"}
+{"codigo": "1627-116-LP26", "fecha": "2026-12-10", "oferentes": 14, "tipo": "LP", "clases": ["511517", "511615", "511617", "511817"], "organismo": "SERVICIO DE SALUD HOSPITAL DE SAN FERNANDO", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "4993-102-L126", "fecha": "2026-12-10", "oferentes": 7, "tipo": "L1", "clases": ["121717", "432117", "441031", "561015"], "organismo": "MUNICIPALIDAD DE CHOLCHOL", "region": "Región de la Araucanía"}
+{"codigo": "5952-8-LE26", "fecha": "2026-12-10", "oferentes": 1, "tipo": "LE", "clases": ["301619"], "organismo": "UNIVERSIDAD DE TARAPACA", "region": "Región de Arica y Parinacota"}
+{"codigo": "1288819-6-LE26", "fecha": "2026-12-09", "oferentes": 9, "tipo": "LE", "clases": ["721028"], "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL", "region": "Región de la Araucanía"}
+{"codigo": "1656-36-L126", "fecha": "2026-12-11", "oferentes": 2, "tipo": "L1", "clases": ["821016"], "organismo": "SUBSECRETARIA DE SALUD PUBLICA", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "1175-101-LP26", "fecha": "2026-12-11", "oferentes": 3, "tipo": "LP", "clases": ["801616"], "organismo": "SERVICIO DE SALUD ARAUCANIA SUR", "region": "Región de la Araucanía"}
+{"codigo": "1063538-158-LR26", "fecha": "2026-12-02", "oferentes": 4, "tipo": "LR", "clases": ["422218"], "organismo": "HOSPITAL BASE OSORNO", "region": "Región de los Lagos"}
+{"codigo": "1037-20-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["701515"], "organismo": "CORP NACIONAL FORESTAL", "region": "Región de los Lagos"}
+{"codigo": "2080-325-LE26", "fecha": "2026-12-11", "oferentes": 1, "tipo": "LE", "clases": ["421918", "421921"], "organismo": "SERVICIO DE SALUD DEL LIBERTADOR B O'HIGGINS HOSPITAL REG RANCAGUA", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "837-114-LE26", "fecha": "2026-12-11", "oferentes": 2, "tipo": "LE", "clases": ["921016"], "organismo": "SERVICIO MEDICO LEGAL", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1398-123-L126", "fecha": "2026-12-11", "oferentes": 1, "tipo": "L1", "clases": ["851015"], "organismo": "SERVICIO DE SALUD LIBERTADOR BDO OHIGGINS", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "2483-313-LP26", "fecha": "2026-12-11", "oferentes": 1, "tipo": "LP", "clases": ["721022"], "organismo": "I MUNICIPALIDAD DE QUILICURA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "3934-49-L126", "fecha": "2026-11-13", "oferentes": 3, "tipo": "L1", "clases": ["461916"], "organismo": "I MUNICIPALIDAD DE FREIRE", "region": "Región de la Araucanía"}
+{"codigo": "1149-23-LE26", "fecha": "2026-12-11", "oferentes": 1, "tipo": "LE", "clases": ["781801"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región Aysén del General Carlos Ibáñez del Campo"}
+{"codigo": "1155683-36-LE26", "fecha": "2026-12-11", "oferentes": 8, "tipo": "LE", "clases": ["101715"], "organismo": "CORP NACIONAL FORESTAL", "region": "Región del Ñuble"}
+{"codigo": "741-39-L126", "fecha": "2026-12-11", "oferentes": 3, "tipo": "L1", "clases": ["901116"], "organismo": "INSTITUTO DE DESARROLLO AGROPECUARIO", "region": "Región Metropolitana de Santiago"}

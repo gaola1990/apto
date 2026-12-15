@@ -56060,3 +56060,667 @@
 {"cat": "721026", "prod": "72102602", "t": "Instalación de ventanas, puertas o accesorios SERVICIO DE PROVISIÓN E INSTALACIÓN DE 11 PUERTAS DE EMERGENCIA PARA EL HOSPITAL SAN JOSÉ"}
 {"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Contratación de las obras para el Mejoramiento de la Multicancha Travesía en la Comuna de Pudahuel, de acuerdo a los requerimientos establecidos en las Especificaciones Técnicas"}
 {"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles El proyecto contempla la ejecución de obras civiles de reparación, conservación y mejoramiento en cinco puentes urbanos de la comuna de Tomé."}
+{"cat": "422815", "prod": "42281508", "t": "Esterilizadores o autoclaves de vapor Equipo de Esterilización del tipo Autoclave Vertical Automática. Equivalente al modelo LAC-5040SD, marca Lab-Tech o similar en prestaciones."}
+{"cat": "411145", "prod": "41114509", "t": "Tensiómetros LINEA 1: ESFIGMOMANÓMETRO (TENSIÓMETRO) BÁSICO DE BRAZO"}
+{"cat": "411145", "prod": "41114509", "t": "Tensiómetros LINEA 2: TENSIÓMETRO DIGITAL AUTOMÁTICO DE BRAZO"}
+{"cat": "411145", "prod": "41114509", "t": "Tensiómetros LINEA 3: ESFIGMOMANÓMETRO ADULTO"}
+{"cat": "411145", "prod": "41114509", "t": "Tensiómetros LINEA 4: ESFIGMOMANÓMETRO CON BRAZALETE INFANTIL"}
+{"cat": "411145", "prod": "41114509", "t": "Tensiómetros LINEA 5: TENSIÓMETRO DIGITAL AUTOMÁTICO DE BRAZO"}
+{"cat": "411145", "prod": "41114509", "t": "Tensiómetros LINEA 6: TENSIÓMETRO DIGITAL DE BRAZO, PEDIÁTRICO Y ADULTO"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 7: SATURÓMETRO (OXÍMETRO DE PULSO)"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 8: SATURÓMETRO (OXÍMETRO DE PULSO)"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 9: SATURÓMETRO (OXÍMETRO DE PULSO)"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 10: SATURÓMETRO (OXÍMETRO DE PULSO)"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 11: SATURÓMETRO ADULTO BÁSICO"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 12: SATURÓMETRO ADULTO DE LECTURA RÁPIDA"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 13: SATURÓMETRO ADULTO DE PINZA"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 14 OXÍMETRO DE PULSO PEDIÁTRICO"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 15: OXÍMETRO DE PULSO ADULTO"}
+{"cat": "422942", "prod": "42294220", "t": "Sistemas de recuperación y suministro sanguíneo LINEA 16: OXÍMETRO DE PULSO DIGITAL DE DEDO, ADULTO Y PEDIÁTRICO"}
+{"cat": "421827", "prod": "42182702", "t": "Cintas métricas médicas LINEA 17: CINTA ANTROPOMÉTRICA"}
+{"cat": "421827", "prod": "42182702", "t": "Cintas métricas médicas LINEA 18: TALLÍMETRO PORTÁTIL"}
+{"cat": "421827", "prod": "42182702", "t": "Cintas métricas médicas LINEA 19: TALLÍMETRO PORTÁTIL DE ALTA PRECISIÓN"}
+{"cat": "421827", "prod": "42182702", "t": "Cintas métricas médicas LINEA 20: CINTA MÉTRICA ANTROPOMÉTRICA INEXTENSIBLE 200 CM"}
+{"cat": "411115", "prod": "41111508", "t": "Básculas de medición del peso corporal LINEA 21: BALANZA DIGITAL DE PISO"}
+{"cat": "411115", "prod": "41111508", "t": "Básculas de medición del peso corporal LINEA 22: BALANZA NUTRICIONAL ADULTO DIGITAL CON TALLÍMETRO E IMC"}
+{"cat": "411122", "prod": "41112213", "t": "Termómetros de mano LINEA 23: TERMÓMETRO CLÍNICO DIGITAL"}
+{"cat": "411162", "prod": "41116201", "t": "Monitores o medidores de glucosa LINEA 24: GLUCÓMETRO (MÁQUINA HEMOGLUCOTEST)"}
+{"cat": "411162", "prod": "41116201", "t": "Monitores o medidores de glucosa LINEA 25: GLUCÓMETRO DIGITAL"}
+{"cat": "411125", "prod": "41112509", "t": "Monitores de la velocidad y la temperatura del aire LINEA 26: MONITOR PORTÁTIL DE FRECUENCIA CARDÍACA"}
+{"cat": "421823", "prod": "42182302", "t": "Mazos o martillos de reflejo LINEA 27: DIAPASÓN COMBINADO CON MARTILLO DE REFLEJOS"}
+{"cat": "531316", "prod": "53131618", "t": "Utensilios de pedicura LINEA 28: PODOSCOPIO CLÍNICO ILUMINADO"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 1: ARENA MAGICA KILO"}
+{"cat": "601410", "prod": "60141023", "t": "Juguetes para el baño LINEA 2: BAÑO CONTROL ESFINTER"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 3: CAJA ARENA TERAPEUTICO CON KIT DE TRABAJO"}
+{"cat": "601410", "prod": "60141013", "t": "Partes y accesorios para muñecas u otros juguetes LINEA 4: CASA DE JUGUETE"}
+{"cat": "601410", "prod": "60141013", "t": "Partes y accesorios para muñecas u otros juguetes LINEA 5: CASA DE JUGUETE"}
+{"cat": "601414", "prod": "60141404", "t": "Platos de comida de juguete o accesorios LINEA 6: COCINA DE MADERA"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 7: JUEGO DE ESTIMULACION PATRONES EN TUS DEDOS"}
+{"cat": "601245", "prod": "60124515", "t": "Juguetes cognitivos LINEA 8: JUEGO DE ESTIMULACION TIPO ESPEJO MAGICO PARA DIBUJAR BOY - TOYNG"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 9: JUEGO DE ESTIMULACION TIPO IMAGRAM"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 10 : JUEGO DE ESTIMULACION TIPO IMASTACK"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 11. JUEGO DE MESA MONTESSORI TIPO SPACE PLACEMENT"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 12: JUEGO DE MESA MONTESSORI TIPO SPACE PLACEMENT"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 13: JUEGO DE MESA TIPO IKONIKUS PARA ADOLESCENTES"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 14: JUEGO DE SONIDO PARA PERSONAS CIEGAS TIPO CLICK CLACK"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 15: JUEGO HABLEMOS JUGANDO EN FAMILIA"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 16: JUEGO MESA TIPO HABLEMOS JUGANDO EN FAMILIA"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 17: JUEGO SENSORIAL PACK 30 RESORTES SORPRESAS"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 18: JUEGO TERAPEUTICO \"BINGO EXPLOSIVO\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 19: JUEGO TERAPEUTICO \"CAJA SENSORIAL DIDACTOYS\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 20: JUEGO TERAPEUTICO \"CAJA SENSORIAL DIDACTOYS\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 21: JUEGO TERAPEUTICO \"CORTA FRUTAS EN TABLA\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 22. JUEGO TERAPEUTICO \"CORTA VEGETALES EN TABLA\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 23: JUEGO TERAPEUTICO \"GUANTES DE TITERES LA FAMILIA\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 24: JUEGO TERAPEUTICO \"SANANDO AL NIÑO INTERIOR\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 25: JUEGO TERAPEUTICO \"SOY Y SIENTO\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 26: JUEGO TERAPEUTICO \"YO Y MIS MIEDOS\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 27: JUEGO TERAPEUTICO \"YO Y MIS MIEDOS\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 28. JUEGO TERAPEUTICO \"YO Y MIS PENSAMIENTOS\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 29: JUEGO TERAPEUTICO \"YO Y MIS PENSAMIENTOS\""}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 30: JUEGO TERAPEUTICO ANIMALES RABIOSOS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 31: JUEGO TERAPEUTICO CARTAS ADOLESCENTES TE VEO CRECER Y CUIDARTE"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 32: JUEGO TERAPEUTICO CONJIN DE LAS EMOCIONES"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 33: JUEGO TERAPEUTICO FAMILIA DE TRAPO"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 34: JUEGO TERAPEUTICO FAMILIA DE TRAPO SEXUADA"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 35: JUEGO TERAPEUTICO FAMILIAR CON SIENTE MENTE"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 36: JUEGO TERAPEUTICO FAMILIAR YO Y MIS PENSAMIENTOS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 37: JUEGO TERAPEUTICO LOTERIA DE DISCRIMINACION AUDITIVA"}
+{"cat": "601411", "prod": "60141102", "t": "Juegos de mesa LINEA 38: JUEGO TERAPEUTICO MAPA CORPORAL DE LAS EMOCIONES"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 39: JUEGO TERAPEUTICO NAIPES BLOCK DE EMOCIONES"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 40: JUEGO TERAPEUTICO SANANDO AL NIÑO INTERNO"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 41 :JUEGO TERAPEUTICO TIPIO HABLEMOS JUGANDO PROFESIONALES"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 42: JUEGO TERAPEUTICO TIPO CARTAS TE VEO"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 43: JUEGO TERAPEUTICO: SET DE HUEVOS"}
+{"cat": "601245", "prod": "60124511", "t": "Herramientas de juguete o kits de herramientas de juguete LINEA 44: KIT DE JUEGOS ESTIMULACION TIPO FUN BOX"}
+{"cat": "601245", "prod": "60124511", "t": "Herramientas de juguete o kits de herramientas de juguete LINEA 45: KIT JUGUETES SENSORIAL TERAPÉUTICOS  16 PIEZAS"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 46: LA LLAVE MAESTRA MAT. TERAPEUT. PARA ABORDAR PENSAM.NEGATIVO"}
+{"cat": "601245", "prod": "60124506", "t": "Utensilios de plástico de arena o agua, moldes o juguetes LINEA 47: LAVAMANOS DE NIÑO JUEGO"}
+{"cat": "601023", "prod": "60102304", "t": "Libros de literatura infantil LINEA 48. LIBRO SENSORIAL Y DIDACTICO DESARROLLO HABILIDADESDE TELA"}
+{"cat": "601410", "prod": "60141022", "t": "Baldes, palas y otros juguetes para la arena LINEA 49: MASAS TERAPEUTICAS"}
+{"cat": "601410", "prod": "60141022", "t": "Baldes, palas y otros juguetes para la arena LINEA 50: MASAS TERAPEUTICAS"}
+{"cat": "601412", "prod": "60141203", "t": "Casitas de juguete LINEA 51: MUÑECA DE TRAPO MONTESORRI"}
+{"cat": "601412", "prod": "60141203", "t": "Casitas de juguete LINEA 52: MUÑECO DE TRAPO MONTESSORI"}
+{"cat": "601245", "prod": "60124514", "t": "Juguetes táctiles LINEA 53: PACK 13 JUEGOS TERAPEUTICOS FAMILIARES TIPO LA SIEMBRA"}
+{"cat": "601245", "prod": "60124515", "t": "Juguetes cognitivos LINEA 54: SET BANDEJA Y PIZARRA MULTISENSORIAL"}
+{"cat": "601315", "prod": "60131505", "t": "Soportes para instrumentos musicales LINEA 55: SET INSTRUMENTOS MUSICALES TERAPÉUTICOS"}
+{"cat": "461819", "prod": "46181901", "t": "Protectores de oídos LINEA 1: AUDÍFONOS CANCELADORES RUIDO TIPO CINTILLO TAMAÑO AJUSTABLE"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 2: CARPA INFANTIL - ZONA DE CALMA"}
+{"cat": "422516", "prod": "42251620", "t": "Alfombrillas o plataformas para rehabilitación o terapia LINEA 3: COJIN PROPIOCEPTIVO"}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte LINEA 4: COLCHONETAS ALTA DENSIDAD (3 MEDIDAS: 2.00 X1.80 - 1,80X 1.0"}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte LINEA 5. COLCHONETAS ALTA DENSIDAD (3 MEDIDAS: 2.00 X1.80 - 1,80X 1.0"}
+{"cat": "492415", "prod": "49241501", "t": "Columpios de parques infantiles LINEA 6: COLUMPIO COLGANTE (RECTANGULAR/OVALADO)"}
+{"cat": "492415", "prod": "49241501", "t": "Columpios de parques infantiles LINEA 7: COLUMPIO SENSORIAL TELA"}
+{"cat": "601412", "prod": "60141201", "t": "Equipo de capacidad motora y equilibrio linea 8: CUÑA DE ESTIMULACIÓN (50 ALTO X 60 ANCHO X 70 LARGO)"}
+{"cat": "601412", "prod": "60141201", "t": "Equipo de capacidad motora y equilibrio LINEA 9: ESCALERAS Y TOBOGANES Set de escalera y tobogán de espuma o plástico para psicomotricidad "}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 10: ESPUMAS SENSORIALES"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 11: GIMNASIO DE AGUA"}
+{"cat": "601411", "prod": "60141101", "t": "Juegos educativos LINEA 12:  GUSANOS SENSORIALES"}
+{"cat": "601410", "prod": "60141007", "t": "Juguetes para montar LINEA 13: JUEGO DE CONSTRUCCIÓN SENSORIAL"}
+{"cat": "601245", "prod": "60124515", "t": "Juguetes cognitivos LINEA 14: JUEGO DE ESTIMULACION CUBOS INFINITOS SENSORIALES"}
+{"cat": "601410", "prod": "60141025", "t": "Armas de juguete LINEA 15: JUEGO SET DE PSICOMOTRICIDAD 36 PIEZAS"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 16: JUEGO TUNEL SENSORIAL (MATERIAL ENSEÑANZA)"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 17: JUEGO TUNEL SENSORIAL (MATERIAL ENSEÑANZA)"}
+{"cat": "422516", "prod": "42251620", "t": "Alfombrillas o plataformas para rehabilitación o terapia LINEA 18: MANTA DE PESO DISTRIBUÍDO"}
+{"cat": "422516", "prod": "42251620", "t": "Alfombrillas o plataformas para rehabilitación o terapia LINEA 19: PANEL SENORIAL CENTRO TERAPÉUTICO 120 X 60 CM"}
+{"cat": "601412", "prod": "60141201", "t": "Equipo de capacidad motora y equilibrio LINEA 20. PATINETA VESTIBULAR (43 X 40 X 10 CM)"}
+{"cat": "601412", "prod": "60141201", "t": "Equipo de capacidad motora y equilibrio LINEA 21: ROLLOS DE ESTIMULACION  20 X 60"}
+{"cat": "601410", "prod": "60141001", "t": "Balones o pelotas de juguete LINEA 22: SET 100 PELOTAS PLÁSTICO PARA PISCINA DE ESTIMULACIÓN"}
+{"cat": "601245", "prod": "60124515", "t": "Juguetes cognitivos LINEA 23: SET DE DISCOS SENSORIALES DE MADERA"}
+{"cat": "601245", "prod": "60124515", "t": "Juguetes cognitivos LINEA 24: SET DE DISCOS SENSORIALES"}
+{"cat": "601412", "prod": "60141201", "t": "Equipo de capacidad motora y equilibrio LINEA 25: SET DE MOTRICIDAD"}
+{"cat": "601412", "prod": "60141201", "t": "Equipo de capacidad motora y equilibrio LINEA 26: SET DE MOTRICIDAD"}
+{"cat": "601412", "prod": "60141201", "t": "Equipo de capacidad motora y equilibrio LINEA 27: SET DE PSICOMOTRICIDAD"}
+{"cat": "422516", "prod": "42251615", "t": "Cinturones con carga o kits para rehabilitación o terapia LINEA 28: SET ELEMENTOS MASAJE SENSORIAL"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 29: TABLERO SENSORIALES INTERACTIVO MONTESSORI JUEGO EDUCATIVO"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 30: TABLERO SENSORIALES INTERACTIVO MONTESSORI JUEGO EDUCATIVO"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 31: TAPETES MAT SENSORIALES CUAD. NIÑOS SET DE 8 PIEZAS 24X24X1C"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 32: SENSORIALES CUAD. NIÑOS SET DE 8 PIEZAS 24X24X1C"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 33: TATAMI (1X1M, 2,5 CMS DE ESPERSOR)"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 34: TATAMI (1X1M, 2,5 CMS DE ESPERSOR)"}
+{"cat": "601412", "prod": "60141205", "t": "Zonas acolchadas de juego LINEA 35: TATAMI (1X1M, 2,5 CMS DE ESPERSOR)"}
+{"cat": "302210", "prod": "30221010", "t": "Zona de juegos infantiles LINEA 36. TÚNEL PLEGABLE GATEADOR TELA 180CM"}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario \"Licitación pública para la confección de vestuario para la gala de finalización de año 2026 de la Escuela de Formación de Danza de la Corporación Cultural de Lampa\""}
+{"cat": "261216", "prod": "26121610", "t": "Cable de bronce ADQUISICIÓN DE\r\nMATERIALES ELECTRICOS PARA REPARACIÓN\r\nILUMINACIÓN PLAZA DE LA CASTILLA SEGUN BASES TECNICAS ADJUNTAS"}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos servicio de movilización de camioneta con capacidad de 5 pasajeros (incluido conductor) para el Departamento de Salud de Padre Las Casas, desde el 1 de enero al 31 de marzo del año 2027."}
+{"cat": "421718", "prod": "42171802", "t": "Equipos de laringoscopio de servicios médicos de urgencia SET LARINGOSCOPIO ADULTO Y PEDIATRICO"}
+{"cat": "421924", "prod": "42192401", "t": "Carros de resucitación de emergencia CARRO DE PARO ABS EQUIPADO"}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas DESFIBRILADOR EXTERNO AUTOMATICO"}
+{"cat": "421819", "prod": "42181904", "t": "Unidades de transporte o de señales vitales móviles de multiparámetro o accesorios MONITOR MULTIPARAMETRO"}
+{"cat": "421817", "prod": "42181701", "t": "Unidades de electrocardiografía (ECG) ELECTROCARDIOGRAFO"}
+{"cat": "421922", "prod": "42192210", "t": "Sillas de ruedas SILLAS DE RUEDAS"}
+{"cat": "801115", "prod": "80111504", "t": "Formación, capacitación y entrenamiento de personal CAPACITACIÓN PARA DOCENTES Y ASISTENTES DE LA EDUCACIÓN ESCUELA PATRICIO CHÁVEZ SOTO."}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia PERSONA PARA PRESTACIÓN DE SERVICIOS DE CUSTODIA Y RESGUARDO NOCTURNO EN DEPENDENCIAS DEL LICEO TÉCNICO PUENTE ÑUBLE, COMUNA DE SAN NICOLÁS"}
+{"cat": "401420", "prod": "40142008", "t": "Mangueras para agua Manguera depósito dirección suministro. Para Camioneta CI-12094, Marca Toyota, Modelo HILUX 4X4 DX, Chasis MR0FB8CD6J0321190 Año 2018. GRUPO N.° 1."}
+{"cat": "401423", "prod": "40142327", "t": "Juntas de rótula de tuberías Bandeja inferior con rótula. Para Camioneta CI-12094, Marca Toyota, Modelo HILUX 4X4 DX, Chasis MR0FB8CD6J0321190 Año 2018. GRUPO N.° 1."}
+{"cat": "401423", "prod": "40142327", "t": "Juntas de rótula de tuberías Bandeja superior con rótula. Para Camioneta CI-12094, Marca Toyota, Modelo HILUX 4X4 DX, Chasis MR0FB8CD6J0321190 Año 2018. GRUPO N.° 1."}
+{"cat": "251720", "prod": "25172001", "t": "Sistemas de suspensión para automóviles Bieletas delanteras. Para Camioneta CI-12095 Marca Toyota Modelo HILUX 4X4 DX Chasis MR0FB8CD4J0326842 Año 2018. GRUPO N.° 1."}
+{"cat": "251720", "prod": "25172001", "t": "Sistemas de suspensión para automóviles Bieletas barra estabilizadora delantera. Para Camioneta CI-12096 Marca Toyota Modelo HILUX 4X4 DX, Chasis MR0FB8CD5J0321200, Año 2018. GRUPO N.° 1."}
+{"cat": "391217", "prod": "39121712", "t": "Finales Terminales dirección punta rueda. Para Camioneta CI-12096 Marca Toyota Modelo HILUX 4X4 DX, Chasis MR0FB8CD5J0321200, Año 2018. GRUPO N.° 1."}
+{"cat": "312615", "prod": "31261504", "t": "Cárteres de caja de cambios Soporte central caja de cambios. Para Camioneta CI-12096 Marca Toyota Modelo HILUX 4X4 DX, Chasis MR0FB8CD5J0321200, Año 2018. GRUPO N.° 1."}
+{"cat": "311715", "prod": "31171507", "t": "Rodamientos de empuje Rodamiento de masa delantera Para Camioneta CI-12096 Marca Toyota Modelo HILUX 4X4 DX, Chasis MR0FB8CD5J0321200, Año 2018. GRUPO N.° 1."}
+{"cat": "391016", "prod": "39101601", "t": "ampolletas halógenas Foco trasero lado conductor. Para Camioneta CI-12096 Marca Toyota Modelo HILUX 4X4 DX, Chasis MR0FB8CD5J0321200, Año 2018. GRUPO N.° 1."}
+{"cat": "251717", "prod": "25171712", "t": "Patines de freno de tambor Juego de pastillas de freno delanteras. Para Camioneta CI-12108 Marca Nissan Modelo Navara Chasis 6BD33B6NK813092, Año 2022. GRUPO N.° 2.\r\n"}
+{"cat": "401018", "prod": "40101801", "t": "Radiadores Radiador. Para Camión Tolva CI-21116 Marca M. Benz Modelo 1720\r\nChasis 9BM6931915B391002 Año 2005. GRUPO N.° 3."}
+{"cat": "251720", "prod": "25172003", "t": "Amortiguadores para camiones Amortiguadores delanteros con buje. Para Camión Tolva CI-21178\r\nMarca M. Benz Modelo Arocs 3342K Chasis W1T964216N0513272 Año 2022. GRUPO N.° 3.\r\n"}
+{"cat": "251720", "prod": "25172003", "t": "Amortiguadores para camiones Amortiguadores traseros con buje. Para Camión Tolva CI-21178\r\nMarca M. Benz Modelo Arocs 3342K Chasis W1T964216N0513272 Año 2022. GRUPO N.° 3.\r\n"}
+{"cat": "251720", "prod": "25172009", "t": "Buje de automotor Buje barra estabilizadora delantera. Para Camión Tolva CI-21178\r\nMarca M. Benz Modelo Arocs 3342K Chasis W1T964216N0513272 Año 2022. GRUPO N.° 3.\r\n"}
+{"cat": "251720", "prod": "25172009", "t": "Buje de automotor Buje barra estabilizadora (casquillo) Para Camión Tolva CI-21178\r\nMarca M. Benz Modelo Arocs 3342K Chasis W1T964216N0513272 Año 2022. GRUPO N.° 3.\r\n"}
+{"cat": "251720", "prod": "25172009", "t": "Buje de automotor Buje punta barra estabilizadora trasera. Para Camión Tolva CI-21178 Marca M. Benz Modelo Arocs 3342K Chasis W1T964216N0513272 Año 2022. GRUPO N.° 3."}
+{"cat": "251720", "prod": "25172001", "t": "Sistemas de suspensión para automóviles Bieletas barra estabilizadora trasera con buje inferior. Para Camión Tolva CI-21178 Marca M. Benz Modelo Arocs 3342K Chasis W1T964216N0513272 Año 2022. GRUPO N.° 3."}
+{"cat": "251717", "prod": "25171712", "t": "Patines de freno de tambor Chicharra freno trasera (izquierda y derecha). Para Camión Tolva CI-21178 Marca M. Benz Modelo Arocs 3342K Chasis W1T964216N0513272 Año 2022. GRUPO N.° 3."}
+{"cat": "251720", "prod": "25172009", "t": "Buje de automotor Buje barra estabilizadora (casquillo). Para Camión Tolva CI-21180 Marca M. Benz Modelo Arocs 3342K Chasis W1T964216R0741327 Año 2024. GRUPO N.° 3."}
+{"cat": "251720", "prod": "25172009", "t": "Buje de automotor Buje punta barra estabilizadora trasera. Para Camión Tolva CI-21180 Marca M. Benz Modelo Arocs 3342K Chasis W1T964216R0741327 Año 2024. GRUPO N.° 3."}
+{"cat": "251720", "prod": "25172001", "t": "Sistemas de suspensión para automóviles Barra estabilizadora trasera. Para Camión Tolva CI-21180 Marca M. Benz Modelo Arocs 3342K Chasis W1T964216R0741327 Año 2024. GRUPO N.° 3."}
+{"cat": "251715", "prod": "25171507", "t": "Plumillas limpiaparabrisas Plumillas 28 pulgadas. Para Camión Tolva CI-21180 Marca M. Benz Modelo Arocs 3342K Chasis W1T964216R0741327 Año 2024. GRUPO N.° 3."}
+{"cat": "401420", "prod": "40142008", "t": "Mangueras para agua Manguera depósito de expansión N.° 9808325993. Para Camión Tolva CI-21181 Marca M. Benz Modelo Arocs 3342K 6x4, Chasis W1T964216R0734024, Año 2024. GRUPO N.° 3."}
+{"cat": "251720", "prod": "25172001", "t": "Sistemas de suspensión para automóviles Cruceta cardán corto. Para Camión Tolva CI-21167 Marca MAN Modelo TGS 33.400 Chasis WMA26SZZ6JM768809 Año 2018. GRUPO N.° 4."}
+{"cat": "431915", "prod": "43191501", "t": "Teléfonos celulares SERVICIO DE TELEFONÍA MÓVIL PARA LA MUNICIPALIDAD DE RENAICO, SEGÚN BASES ADMINISTRATIVAS ADJUNTAS"}
+{"cat": "221016", "prod": "22101610", "t": "Distribuidoras de áridos Integral Bajo 3 ½ Pulgadas"}
+{"cat": "221016", "prod": "22101610", "t": "Distribuidoras de áridos Base Estabilizada Bajo 1 ½ Pulgadas"}
+{"cat": "221016", "prod": "22101610", "t": "Distribuidoras de áridos Base Chancada 1 ½"}
+{"cat": "471015", "prod": "47101514", "t": "Equipo de depuración de agua SUMINISTRO, INSTALACIÓN Y PUESTA EN MARCHA DE SISTEMA DE CLORACIÓN EXTERNO DE AGUA POTABLE PARA EL CESFAM LAUTARO CARO RÍOS, COMUNA DE PAILLACO, SEGUN BASES ADJUNTAS."}
+{"cat": "801315", "prod": "80131502", "t": "Arriendo de instalaciones comerciales o industriales CONCESION KIOSCO HOSPITAL SAN FRANCISCO DE LLAY"}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario ADQUISICIÓN DE INDUMENTARIA PARA FUNCIONARIOS Y FUNCIONARIAS DE LA ILUSTRE MUNICIPALIDAD DE SAN ROSENDO"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias Licencias Microsoft 365 Apps For Business (entrega mediante Tenant), suscripciones por 12 meses."}
+{"cat": "801116", "prod": "80111617", "t": "Servicios temporales de arquitectura Linea N°1: Profesional arquitecto formulador de proyectos"}
+{"cat": "801116", "prod": "80111617", "t": "Servicios temporales de arquitectura Linea N°2: Profesional arquitecto formulador de proyectos"}
+{"cat": "801116", "prod": "80111614", "t": "Servicios temporales de ingeniería Profesional Ingeniero Civil para la SECPLAC"}
+{"cat": "801116", "prod": "80111614", "t": "Servicios temporales de ingeniería Contratación de profesional ingeniero constructor para la SECPLAC"}
+{"cat": "521615", "prod": "52161518", "t": "Receptores GPS SS DE RASTREO SATELITAL GPS PARA LA FLOTA VEHICULAR DE LA DIMAO; SALUD y SEGURIDAD \r\nCIUDADANA, CON MONITOREO Y LOCALIZACIÓN EN TIEMPO REAL, POR UN PERÍODO DE 12 MESES. (MAS DETALLES EN EL ANEXO N° 1 Y BASES ADMINISTRATIVAS)"}
+{"cat": "501819", "prod": "50181901", "t": "Pan fresco Convenio de Suministros de Productos de Panificación, los cuales son utilizados para abastecer las unidades de hospitalizados y jardín Infantil hasta el 31 de diciembre de 2028 (o hasta agotar el presupuesto disponible), más una prórroga de 3 meses para g"}
+{"cat": "721023", "prod": "72102305", "t": "Servicios de reparación, mantenimiento o reparación de aire acondicionado SERVICIO DE MANTENCIÓN PREVENTIVA Y CORRECTIVA DE AIRES ACONDICIONADOS PARA LAS DEPENDENCIAS DE LA DIRECCIÓN REGIONAL DE COQUIMBO, POR UN PERÍODO DE 36 MESES"}
+{"cat": "312119", "prod": "31211901", "t": "Paños para herramientas MATERIALES DE ASEO E HIGIENE PARA JARDINES INFANTILES JUNJI VTF"}
+{"cat": "432121", "prod": "43212110", "t": "Impresoras multifunción o multifuncionales Servicio de Arriendo de Impresoras, según detalle adjunto"}
+{"cat": "721022", "prod": "72102204", "t": "Instalación de sistemas de seguridad LÍNEA N°1 \"SISTEMA DE VIDEOVIGILANCIA\" CONTIENE:CAMARA DE SEGURIDAD (6), DISCO DURO VIDEOVIGILANCIA (2), FUENTE DE PODER SWITCHING 15A (12), TELEVISORES (1), CABLE UTP (CAJA) (1), SERVICIO SOPORTE TÉCNICO, INSTALACIÓN, MESA AYUDA (1)"}
+{"cat": "721022", "prod": "72102204", "t": "Instalación de sistemas de seguridad LÍNEA N°2 \"SEGURIDAD Y ATENCIÓN DE PÚBLICO\" CONTIENE: CAMARA DE SEGURIDAD (6), BOTON DE PANICO CON SISTEMA GPS (16), ANTENA REPETIDORA DE SEÑAL (1), PANTALLA DIGITAL 02 DIGITOS (ACTIVO) (4), SERVICIO SOPORTE TÉCNICO, INSTALACIÓN, MESA AYUDA (1)"}
+{"cat": "901016", "prod": "90101603", "t": "Servicios de catering de acuerdo a bases técnicas adjuntas"}
+{"cat": "251725", "prod": "25172503", "t": "Neumáticos para camiones pesados Se requiere contratar SUMINISTRO DE NEUMÁTICOS Y SERVICIOS AFINES, conforme a Bases Administrativas, tecnicas y anexos adjuntos. Adjudicación por el global requerido."}
+{"cat": "432315", "prod": "43231511", "t": "Software de sistema experto SERVICIO DE “PROVISIÓN DE LICENCIAMIENTO Y SOPORTE DE FABRICANTE DE EDB POSTGRES ADVANCED SERVER O EQUIVALENTE."}
+{"cat": "721022", "prod": "72102201", "t": "Instalación o servicio de sistemas de energía eléctrica Adquisición de Servicio de\r\nNormalización Eléctrica Postas de Salud rural Espiritu Santo y Canela Alta"}
+{"cat": "511818", "prod": "51181811", "t": "Desogestrel y etinilestradiol Desogestrel 0,075 mg. Envase contiene 28 comprimidos recubiertos. Vencimiento mayor a 18 meses. Certificacion GMP planta productora. Canje al momento del vencimiento. Se solicita informar fecha del medicamento requerido.\r\n"}
+{"cat": "511217", "prod": "51121759", "t": "Olmesartán medoxomilo Olmesartan 20 mg/amlodipino 5 mg/ hidroclorotiazida 12,5 mg. Envase contiene 30 comprimidos recubiertos. Vencimiento mayor a 18 meses. Certificacion GMP planta productora. Canje al momento del vencimiento. .Se solicita informar fecha del medicamento reque"}
+{"cat": "511919", "prod": "51191905", "t": "Suplementos vitamínicos Suplemento alimentario para adultos con vitaminas, minerales, 3 cepas de probioticos contenidos en capsula interna (lactobacilus acidophilus, bifidobacterium bifidum, bifidobacterium longum), omega 3; envase contiene 30 capsulas. Certificacion GMP planta "}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias fesoterodina 4 mg, Envase contiene 30 comprimidos de liberacion prolongada. Vencimiento mayor a 18 meses. Certificacion GMP planta productora. Canje al momento del vencimiento. .Se solicita informar fecha del medicamento requerido.\r\n"}
+{"cat": "511919", "prod": "51191905", "t": "Suplementos vitamínicos Suplemento nutricional de Omega 3 en cápsulas blandas, con 600 mg de ácidos grasos EPA (400 mg) + DHA (200 mg) por cápsula de 1 g, certificado por IFOS con 5 estrellas de pureza y potencia, y con certificación ORIVO que garantice origen marino trazable y "}
+{"cat": "511417", "prod": "51141722", "t": "Fumarato de quetiapina Quetiapina 150 mg, envase contiene 30 comprimidos de liberacion prolongada\r\n"}
+{"cat": "432121", "prod": "43212110", "t": "Impresoras multifunción o multifuncionales “CONVENIO DE ARRIENDO DE IMPRESORAS Y EQUIPOS MULTIFUNCIONALES PARA EL CESFAM SAN FELIPE EL REAL”"}
+{"cat": "432121", "prod": "43212110", "t": "Impresoras multifunción o multifuncionales Contratación del servicio de arriendo de 43 equipos de impresión, multifuncionales y escáneres, con costos fijos y variables, suministro de insumos, software de monitoreo, mantenimiento y soporte técnico para el año 2027."}
+{"cat": "302019", "prod": "30201902", "t": "Unidades de laboratorio Reactivos Para Laboratorio Clínico"}
+{"cat": "421436", "prod": "42143603", "t": "Sujeciones para extremidades SET DE CONTENCIÓN FISICA PARA PIES CON CIERRES MAGNETICOS SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421436", "prod": "42143603", "t": "Sujeciones para extremidades SET DE CONTENCIÓN FISICA PARA MANOS CON CIERRES MAGNETICOS SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421436", "prod": "42143603", "t": "Sujeciones para extremidades SET DE CONTENCIÓN FISICA PARA DORSO CON CIERRES MAGNETICOS SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421920", "prod": "42192001", "t": "Mesas de examen o de procedimiento clínico para uso general MESA CLINICA TIPO  KILLIAN ESMALTADA SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421920", "prod": "42192001", "t": "Mesas de examen o de procedimiento clínico para uso general MESA CLINICA TIPO MAYO DE ACERO INOXIDABLE/ESMALTADO 53X65 CM SEGÚN ESPECIFICACIONES TÉCNICAS "}
+{"cat": "421820", "prod": "42182005", "t": "Oftalmoscopios o otoscopios o juegos de scopios OTOSCOPIO FIBRA OPTICA LUZ LED SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421818", "prod": "42181801", "t": "Unidades de oxímetros de pulso SATUROMETRO ADULTO COMPATIBLE CON NIHON KHODEN SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421818", "prod": "42181801", "t": "Unidades de oxímetros de pulso SATUROMETRO PEDIATRICO COMPATIBLE CON NIHON KHODEN SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421817", "prod": "42181702", "t": "Adaptadores, cables o electrodos de electrocardiografía (ECG) CABLES PARA MONITORIZACION CARDIACA COMPATIBLES CON NIHON KHODEN SEGÚN ESPECIFICACIONES TÉCNICAS  "}
+{"cat": "421816", "prod": "42181608", "t": "Accesorios de instrumental de medición de la tensión arterial MANGUERA CON DOS CONECTORES  PARA NIBP COMPATIBLE CON NIHON KHODEN SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421816", "prod": "42181610", "t": "Kits de manguitos para tomar la tensión arterial BRAZALETE PARA PRESION ADULTO COMPATIBLE CON NOHON KHODEN SEGTÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421816", "prod": "42181610", "t": "Kits de manguitos para tomar la tensión arterial BRAZALETE PARA PRESION PEDIATRICO COMPATIBLE CON NOHON KHODEN SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas PARCHE DEA ADULTO COMPATIBLE CON COMEN S8 SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas PARCHE DEA PEDIATRICO COMPATIBLE CON COMEN S8 SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas BATERÍA RECARGABLE COMPATIBLE CON DESFIBRILADOR COMEN S8 SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421818", "prod": "42181801", "t": "Unidades de oxímetros de pulso SATUROMETRO ADULTO COMPRATIBLES CON CREATIVE MEDICAL PC-900 (MÁS DE 50 KG) SEGÚN ESPECIFICACIONES TÉCNICAS"}
+{"cat": "421818", "prod": "42181801", "t": "Unidades de oxímetros de pulso SATUROMETRO ADULTO COMPRATIBLES CON CREATIVE MEDICAL PC-900 (10 A 50 KG) ESPECIFICACIONES TÉCNICAS"}
+{"cat": "531027", "prod": "53102710", "t": "Uniformes corporativos ADQUISICIÓN DE VESTURARIO CORPORATIVO PARA FUNCIONARIOS MUNICIPALES"}
+{"cat": "781016", "prod": "78101601", "t": "Servicios de transporte por furgones, vagones SRVICIO DE TRANSPORTE CON CONDUCTOR CON DOCUMENTOS AL DIA , RESPALDADOS .- SEGUN ANEXO"}
+{"cat": "721016", "prod": "72101603", "t": "Servicios de canalones (canaletas) y tubos de bajada CAMBIO DE CANALETAS Y BAJADAS DE AGUA A VIVIENDAS FISCALES"}
+{"cat": "811516", "prod": "81151604", "t": "Topografía SERVICIO DE LEVANTAMIENTO TOPOGRÁFICO DE ESTABLECIMIENTOS EDUCACIONALES MUNICIPALES"}
+{"cat": "432117", "prod": "43211701", "t": "Equipo de lector de código de barras KIT DE LECTORES DOCUMENTALES, BIOMETRICOS DE HUELLA Y CAMARAS."}
+{"cat": "911115", "prod": "91111502", "t": "Servicios de lavandería SS DE LAVANDERÍA PARA EL HOSPITAL DE CURACAVI"}
+{"cat": "251018", "prod": "25101802", "t": "Escuters o motos pequeñas MOTO ENDURO HONDA XR 150L"}
+{"cat": "601210", "prod": "60121001", "t": "Pinturas Pintura /provisión grafica moto (CARABINEROS DE CHILE)"}
+{"cat": "312119", "prod": "31211903", "t": "Equipo para protección Casco Moto V Core Negro Mate Fox, más pintado (ESCUDO Y PINTADO LOGOS CARABINEROS DE CHILE)"}
+{"cat": "312119", "prod": "31211910", "t": "Mitones Guantes Moto Dirtpaw Drive Negro Fox"}
+{"cat": "531115", "prod": "53111501", "t": "Botas de hombre Botas Moto Calle Alpha Apex Negro Kmz, tallas 2 par N°42 y 1 par N°43"}
+{"cat": "461815", "prod": "46181505", "t": "Rodilleras protectoras Rodilleras Moto Calle Sport Negro KMZ"}
+{"cat": "461716", "prod": "46171606", "t": "Sirenas Balizas/sirena\r\n"}
+{"cat": "461815", "prod": "46181505", "t": "Rodilleras protectoras Coderas Moto Titan Sport CE Negro Fox"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de aseo para la Seremi de Salud Aysén, año 2027 (Coyhaique y Puerto Aysén)"}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia SERVICIOS DE GUARDIA DE SEGURIDAD PARA LABORATORIO DE SALUD PUBLICA Y AMBIENTE, DESDE 01 DE ENERO AL 31 DE DICIEMBRE DE 2027."}
+{"cat": "701716", "prod": "70171602", "t": "Servicios de comprobación del agua Servicio de monitoreo ambiental del efluente FACIMAR, Campus Coloso, por 12 meses: 12 campañas mensuales (Res. Ex. SMA N°343/2021) y 2 de vigilancia (D.G.T.M. Ord. N°12600/05/546), con muestreo, análisis e informes."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles SERVICIO DE OBRAS MENORES, SML ANTOFAGASTA, (Mejoras de techumbres, reparación interior de cielo, cambio de cielo americano, reparación e impermeabilización de techo de laboratorio, reparación de techo de baño, cambio canaleta aguas lluvias, limpieza de c"}
+{"cat": "251115", "prod": "25111503", "t": "Buques de carga o de contenedores CONTAINER MARITIMO PARA SER UTILIZADO COMO BODEGA DE MEDICAMENTOS EN CESFAM MALLOA, SEGUN BASES TECNICAS ADJUNTAS."}
+{"cat": "261116", "prod": "26111601", "t": "Generadores diesel LINEA 1: EQUIPAMIENTOS."}
+{"cat": "411143", "prod": "41114302", "t": "Instrumentos de registrar pozos de agua LINEA 2:INSTRUMENTOS:"}
+{"cat": "711615", "prod": "71161505", "t": "Servicios de componente de válvula o válvula del lugar del pozo LINEA 3: MATERIALES Y/O HERRAMIENTAS:"}
+{"cat": "111416", "prod": "11141608", "t": "Residuos o desperdicios peligrosos Servicio de retiro, transporte y disposición final autorizada de residuos peligrosos generados en dependencias de la Universidad de La Serena"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios SERVICIO DE ASEO OFICINA SAG BULNES Y OFICINA LOBESIA BULNES SEGUN LOS TERMINOS INDICADOS EN BASES ADMINISTRATIVAS Y TECNICAS APROBADAS POR RESOLUCIÓN EXENTA N 1424/2026"}
+{"cat": "312415", "prod": "31241501", "t": "Lentes Lentes ópticos de cualquier dioptría para usuarios del Consultorio Externo Valdivia"}
+{"cat": "422815", "prod": "42281508", "t": "Esterilizadores o autoclaves de vapor Servicio de Mantención Preventiva y Correctiva para Autoclaves del Departamento de Odontología según especificaciones de las Bases Técnicas"}
+{"cat": "721023", "prod": "72102305", "t": "Servicios de reparación, mantenimiento o reparación de aire acondicionado Servicio de mantención preventiva y correctiva de equipos A/C, tipo VRF y split muro para las oficinas del nivel central"}
+{"cat": "721023", "prod": "72102305", "t": "Servicios de reparación, mantenimiento o reparación de aire acondicionado Servicio de Mantención,\r\nReparación, Instalación,\r\nDesinstalación y\r\nReasignación de Equipos\r\nde Aire Acondicionado\r\n(24 meses)."}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SERVICIOS DE HORAS DE PROFESIONAL PSICOLOGO Y LEY TEA DEPARTAMENTO DE HUMANIZACIÓN"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales PPTA 428-26 | DFL36 COMPRA DE SERVICIO DE NEFROLOGÍA PARA ATENCIÓN Y SEGUIMIENTO DE PACIENTES CON PATOLOGÍA RENAL"}
+{"cat": "721029", "prod": "72102902", "t": "Servicios de paisajismo, arquitectura paisajista SERVICIO DE MANTENCIÓN DE ÁREAS VERDES, \r\nRIEGO Y PAISAJISMO PARA EL NUEVO HOSPITAL DE QUEILEN, AÑOS 2027 Y 2028"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos Las presentes Bases están destinadas a reglamentar el llamado a Licitación Pública, para contratar el “SERVICIO DE PRODUCCIÓN Y DESARROLLO EXPO PATAGONIA SANTIAGO 2026 Y LANZAMIENTO DE TEMPORADA TURÍSTICA 2027”, está iniciativa busca ser la principal vitr"}
+{"cat": "491415", "prod": "49141504", "t": "Instrumentos o accesorios para buceo SERVICIO DE BÚSQUEDA E INTERVENCIÓN SUBMARINA, SEGÚN LO ESTIPULADO EN EL LITERAL U, DE LAS BASES DE LICITACIÓN."}
+{"cat": "531016", "prod": "53101602", "t": "Camisas de hombre ADQ. VESTUARIO INSTITUCIONAL, FUNCIONARIOS, IMCH."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Mantenimiento, Aseo y Custodia de Inventarios – Gimnasio Municipal 2027”, Ilustre Municipalidad de San Gregorio"}
+{"cat": "901016", "prod": "90101602", "t": "Servicios de fiestas en carpas FERIA VERANO Y FERIA SEMANA SANTA, EL QUISCO 2027"}
+{"cat": "831217", "prod": "83121703", "t": "Servicios relacionados con Internet Plan de Internet Satelital (indicar valores mensuales por 6 antenas), según lo detallado en Bases"}
+{"cat": "721315", "prod": "72131502", "t": "Construcción de casas TRABAJOS CONSTRUCCION PROGRAMA HABITABILIDAD COMUNA FRESIA 2025, SEGUN BASES Y ANTECEDENTES ADJUNTOS, DECRETO ALCALDICIO N°2360 DE FECHA 14/12/2026"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos Espectáculo artístico - musical"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos Actividades Tradicionales, Competencias Rurales y Destrezas Campestres"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos Servicios de Logística y apoyo operacional"}
+{"cat": "521315", "prod": "52131501", "t": "Cortinas “Adquisición de Cortinas Roller para diferentes dependencias municipales de la Ilustre Municipalidad de Torres del Paine”, detalle en ficha tecnica adjunta"}
+{"cat": "422948", "prod": "42294801", "t": "Endoscopios rígidos o accesorios o productos relacionados ARRIENDO DE CISTOSCOPIO RÍGIDO 21 FR, según EETT anexo n°5, indicar PRECIO NETO MENSUAL DE ARRIENDO POR UNIDAD en Anexo N°7."}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos 1.\tQue, la necesidad institucional del SERVIU Región de Valparaíso para contratar, bajo la modalidad de convenio de suministro, los servicios de arriendo de implementos para eventos —tales como carpas, toldos, sillas, mesas, tarimas, cubrepisos, equipos d"}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos 1 camioneta doble cabina para la Oficina Provincial de Melipilla, de 2.200 cc.  o superior, dispositivo GPS portátil, 4 puertas, con convertidor catalítico y con año de fabricación 2021 en adelante, aire acondicionado, tracción 4x4, pisaderas, permiso de "}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos 1 camioneta doble cabina para la Oficina Provincial de Talagante, de 2.200 cc.  o superior, dispositivo GPS portátil, 4 puertas, con convertidor catalítico y con año de fabricación 2021 en adelante, aire acondicionado, tracción 4x4, pisaderas, permiso de "}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos 1 camioneta doble cabina para la Oficina Provincial de Chacabuco, de 2.200 cc.  o superior, dispositivo GPS portátil, 4 puertas, con convertidor catalítico y con año de fabricación 2021 en adelante, aire acondicionado, tracción 4x4, pisaderas, permiso de "}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos 1 camioneta doble cabina para la Oficina Provincial de Cordillera, de 2.200 cc.  o superior, dispositivo GPS portátil, 4 puertas, con convertidor catalítico y con año de fabricación 2021 en adelante, aire acondicionado, tracción 4x4, pisaderas, permiso de"}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos 1 camioneta doble cabina para la Oficina Provincial de Maipo, de 2.200 cc.  o superior, dispositivo GPS portátil, 4 puertas, con convertidor catalítico y con año de fabricación 2021 en adelante, aire acondicionado, tracción 4x4, pisaderas, permiso de circ"}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal MANTENIMIENTO Y REPARACIÓN DE VEHÍCULOS FISCALES DE LA PDI REGIÓN POLICIAL DE LA ARAUCANÍA, EN LA PROVINCIA DE MALLECO, PARA EL AÑO 2027"}
+{"cat": "251019", "prod": "25101901", "t": "Tractores agrícolas La presente licitación tiene como objeto la adquisición de un mini tractor de 20 hp, además de un descompactador, cepillo de arrastre y máquina barre hojas, todo lo anterior será considerado dentro del equipamiento requerido para el buen funcionamiento de"}
+{"cat": "861315", "prod": "86131503", "t": "Escultura OBRAS CIVILES, FABRICACIÓN Y MONTAJE DE ESTRUCTURA DE ESCULTURA CONMEMORATIVA EL QUISCO"}
+{"cat": "561121", "prod": "56112106", "t": "Banquetas Bancas de jugadores de 8 butacas cada una, estructura tubular de acero, cubierta curva de policarbonato de 3 mm, butacas deportivas tapizadas con logo municipal bordado. Incluye transporte, descarga y ubicación, según bases técnicas."}
+{"cat": "801116", "prod": "80111619", "t": "Servicios creativos temporales MONITOR TALLER DE FOLCLORE"}
+{"cat": "801116", "prod": "80111619", "t": "Servicios creativos temporales  MONITOR TALLER ARTESANIAS EN MADERA"}
+{"cat": "801116", "prod": "80111619", "t": "Servicios creativos temporales MONITOR TALLER DE DEPORTES "}
+{"cat": "801116", "prod": "80111619", "t": "Servicios creativos temporales MONITOR TALLER DE TEATRO"}
+{"cat": "801116", "prod": "80111619", "t": "Servicios creativos temporales MONITOR DE MUSICOTERAPIA"}
+{"cat": "801116", "prod": "80111619", "t": "Servicios creativos temporales MONITOR TALLER DE PELUQUERÍA"}
+{"cat": "801116", "prod": "80111619", "t": "Servicios creativos temporales MONITOR TALLER DE BANQUETERÍA"}
+{"cat": "801116", "prod": "80111619", "t": "Servicios creativos temporales MONITOR COMPUTACIÓN AVANZADA"}
+{"cat": "301216", "prod": "30121601", "t": "Asfalto Se requieren asfalto en frío para la reparación de tramos de calzada en mal estado, en diversos puntos de la comuna, según especificaciones técnicas y solicitud de compra N°922."}
+{"cat": "511218", "prod": "51121818", "t": "Atorvastatina Comprimidos de Atorvastatina 20 mg, envasados en blíster. Presentación: envase clínico con 1000 comprimidos o similar"}
+{"cat": "511217", "prod": "51121743", "t": "Besilato de amlodipina Comprimidos de Amlodipino 5 mg, envasados en blíster. Presentación: envase clínico con 1000 comprimidos o similar"}
+{"cat": "511217", "prod": "51121743", "t": "Besilato de amlodipina Comprimidos de Amlodipino 10 mg, envasados en blíster. Presentación: envase clínico con 1000 comprimidos o similar"}
+{"cat": "511217", "prod": "51121709", "t": "Carvedilol Comprimidos de Carvedilol 6,25 mg, envasados en blíster. Presentación: envase clínico con 1000 comprimidos o similar"}
+{"cat": "511217", "prod": "51121709", "t": "Carvedilol Comprimidos de Carvedilol 12,5 mg, envasados en blíster. Presentación: envase clínico con 1000 comprimidos o similar"}
+{"cat": "511815", "prod": "51181516", "t": "Glibenclamida o gliburida Comprimidos de Glibenclamida 5 mg, envasados en blíster. Presentación: envase clínico con 1000 comprimidos o similar"}
+{"cat": "511915", "prod": "51191507", "t": "Espironolactona Comprimidos de Espironolactona 25 mg, envasados en blíster. Presentación: envase clínico con 1000 comprimidos o similar"}
+{"cat": "511217", "prod": "51121710", "t": "Losartan potásico Comprimidos de Losartán 50 mg, envasados en blíster. Presentación: envase clínico con 1000 comprimidos o similar"}
+{"cat": "511815", "prod": "51181517", "t": "Clorhidrato de metformina Comprimidos de Metformina 1000 mg XR, envasados en blíster. Presentación: envase clínico con 1000 comprimidos o similar"}
+{"cat": "851015", "prod": "85101503", "t": "Servicios de consulta médica 1\tSERV-0617\tConsulta y Control"}
+{"cat": "851015", "prod": "85101503", "t": "Servicios de consulta médica 2\tSERV-0617\tConsulta y nasofibroscopia"}
+{"cat": "432328", "prod": "43232801", "t": "Software de vigilancia de redes PROVISION, INSTALACION, CONFIGURACION, INTEGRACION, PUESTA EN MARCHA Y CAPACITACION DE UN SISTEMA INTEGRAL DE VIDEOVIGILANCIA IP PARA EL ESTABLECIMIENTO SAR AGUAS NEGRAS DE CURICO, DESTINADO AL MONITOREO PREVENTIVO, RESGUARDO DE INSTALACIONES, ETC."}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales SS DE ASESORÍA TÉC. PARA LA ACTUALIZACIÓN DEL CUERPO \r\nREGLAMENTARIO MUNICIPAL Y LA IMPLEMENTACIÓN DE UN REPOSITORIO DIGITAL NORMATIVO DE ACCESO INSTITUCIONAL (MAS DETALLES EN EL ANEXO N° 1, BASES ADMINISTRATIVA Y ESPECIFICACIONES TECNICAS)"}
+{"cat": "801315", "prod": "80131501", "t": "Arriendo de viviendas ARRIENDO DE INMUEBLE PARA EL CENTRO DE LA MUJER, COMUNA DE CORONEL"}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal SUMINISTRO DE NEUMÁTICOS, PARABRISAS Y BATERÍAS PARA LA REGIÓN POLICIAL DE LA ARAUCANÍA, PERÍODO 2027–2028"}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario ADQUISICION DE “VESTIMENTA DE VERANO CON IMAGEN CORPORATIVA PARA FUNCIONARIOS EN TERRENO”, de la Municipalidad de Curanilahue/Departamento de Salud y Establecimientos dependientes. De acuerdo a Especificaciones Tecnicas adjuntas."}
+{"cat": "551217", "prod": "55121727", "t": "Letreros Señalética para el Borde del Humedal Urbano La Laguna y Estero Catapilco, comuna de Zapallar"}
+{"cat": "432315", "prod": "43231512", "t": "Software de gestión de licencias LICENCIAS DE MICROSOFT OFFFICE 365 APPS FOR BUSINESS CONVENIO POR 36 MESES "}
+{"cat": "761219", "prod": "76121901", "t": "Eliminación de residuos médicos INDICAR EL VALOR DEL TRANSPORTE."}
+{"cat": "761219", "prod": "76121901", "t": "Eliminación de residuos médicos SERVICIO DE RETIRO, MANEJO, TRANSPORTE Y DISPOSICION FINAL DE RESIDUOS PELIGROSOS (INDICAR VALOR POR KILOS)."}
+{"cat": "761219", "prod": "76121901", "t": "Eliminación de residuos médicos SERVICIO DE RETIRO, MANEJO, TRANSPORTE Y DISPOSICION FINAL DE RESIDUOS ESPECIALES Y/O SERVICIOS VARIOS (INDICAR EL VALOR POR KILO)."}
+{"cat": "901115", "prod": "90111501", "t": "Hoteles Servicio de alojamiento para 60 personas día 28 de enero de 2027"}
+{"cat": "901116", "prod": "90111604", "t": "Salones Arriendo de salones para actividades días 28 y 29 de enero de 2027"}
+{"cat": "901016", "prod": "90101603", "t": "Servicios de catering Servicios de alimentación para 60 personas días 28 y 29 de enero 2027"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios CONTRATACION DE SERVICIOS AÑO 2027\r\n\r\n\"CUIDADO, ASEO Y MANTENCION ESTADIO MUNICIPAL DE CHEPICA\""}
+{"cat": "761217", "prod": "76121701", "t": "Tratamiento de aguas servidas CONVENIO SUMINISTRO: RETIDO DE LODOS EN PLANTA DE TRATAMIENTO DE AGUAS SERVIDAS, 04 PLANTAS ELEVADORAS DE AGUAS SERVIDAS Y AYUDAS SOCIALES."}
+{"cat": "831116", "prod": "83111603", "t": "Servicios de telefonía móvil SERVICIO DE TELEFONÍA MÓVIL PARA EL NIVEL CENTRAL Y LOS ESTABLECIMIENTOS EDUCACIONALES PERTENECIENTES AL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA BARRANCAS."}
+{"cat": "551015", "prod": "55101509", "t": "Libros de texto educativos o vocacionales ADQUISICION DE MATERIAL DE ENSEÑANZA"}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi TRANSPORTE PARA NOTIFICACIONES DEL JUZGADO DE LETRAS DEL TRABAJO Y COBRANZA JUDICIAL DE CALAMA"}
+{"cat": "422818", "prod": "42281807", "t": "Cintas indicadores de esterilización Línea 1: CINTA MARCADORA INSTRUMENTAL COLOR AMARILLO, según especificaciones establecidas en las Bases Técnicas adjuntas"}
+{"cat": "422818", "prod": "42281807", "t": "Cintas indicadores de esterilización Línea 2: CINTA MARCADORA INSTRUMENTAL COLOR AZUL,según especificaciones establecidas en las Bases Técnicas adjuntas."}
+{"cat": "422818", "prod": "42281807", "t": "Cintas indicadores de esterilización Línea 3: CINTA MARCADORA INSTRUMENTAL COLOR BLANCO, según especificaciones establecidas en las Bases Técnicas adjuntas"}
+{"cat": "422818", "prod": "42281807", "t": "Cintas indicadores de esterilización Línea 4: CINTA MARCADORA INSTRUMENTAL COLOR CAFE, según especificaciones establecidas en las Bases Técnicas adjuntas."}
+{"cat": "422818", "prod": "42281807", "t": "Cintas indicadores de esterilización Línea 5: CINTA MARCADORA INSTRUMENTAL COLOR MORADO, según especificaciones establecidas en las Bases Técnicas adjuntas."}
+{"cat": "422818", "prod": "42281807", "t": "Cintas indicadores de esterilización Línea 6: CINTA MARCADORA INSTRUMENTAL COLOR NARANJO, según especificaciones establecidas en las Bases Técnicas adjuntas."}
+{"cat": "422818", "prod": "42281807", "t": "Cintas indicadores de esterilización Línea 7: CINTA MARCADORA INSTRUMENTAL COLOR NEGRO, según especificaciones establecidas en las Bases Técnicas adjuntas."}
+{"cat": "422818", "prod": "42281807", "t": "Cintas indicadores de esterilización Línea 8: CINTA MARCADORA INSTRUMENTAL COLOR ROJO, según especificaciones establecidas en las Bases Técnicas adjuntas."}
+{"cat": "422818", "prod": "42281807", "t": "Cintas indicadores de esterilización Línea 9: CINTA MARCADORA INSTRUMENTAL COLOR VERDE, según especificaciones establecidas en las Bases Técnicas adjuntas."}
+{"cat": "721015", "prod": "72101506", "t": "Servicios de mantenimiento de ascensores CONTRATO SUMINISTRO DE MATERIALES , INSUMOS, HERRAMIENTAS Y REPUESTOS PARA LA MANTENCION DE ASCENSORES."}
+{"cat": "531116", "prod": "53111601", "t": "Zapatos de hombre BOTINES DE SUELA, DE ACUERDO A BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS ADJUNTOS"}
+{"cat": "531116", "prod": "53111601", "t": "Zapatos de hombre BOTINES DE GOMA, DE ACUERDO A BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS ADJUNTOS"}
+{"cat": "531116", "prod": "53111601", "t": "Zapatos de hombre ZAPATO DE REINA, DE ACUERDO A BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS ADJUNTOS\t"}
+{"cat": "531116", "prod": "53111601", "t": "Zapatos de hombre ZAPATILLA DUCHA, DE ACUERDO A BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS ADJUNTOS\t"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles NEUMÁTICOS MEDIDA 265/65 R17 A/T"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles NEUMÁTICOS MEDIDA  225/70 R15C A/T"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles NEUMÁTICOS MEDIDA 245/70 R16 A/T"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles NEUMÁTICOS MEDIDA 265/70 R17 A/T"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles NEUMÁTICOS MEDIDA 185/65 R15 A/T"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles NEUMÁTICOS MEDIDA 235/75 R16 A/T"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles NEUMÁTICOS MEDIDA 215/75 R16C  A/T"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles NEUMÁTICOS MEDIDA 205/65 R16C A/T"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles NEUMÁTICOS MEDIDA 195/65 R16C A/T"}
+{"cat": "721023", "prod": "72102305", "t": "Servicios de reparación, mantenimiento o reparación de aire acondicionado SERVICIO DE MANTENCIÓN Y/O REPARACIÓN E INSTALACIÓN DE EQUIPOS DE CLIMATIZACIÓN PARA LA REGIÓN OHIGGINS IPS, AÑO 2027"}
+{"cat": "121916", "prod": "12191601", "t": "Solventes de alcohol Alcohol gel de 1000 ml"}
+{"cat": "721022", "prod": "72102201", "t": "Instalación o servicio de sistemas de energía eléctrica SERVICIOS PARA NUEVO ALIMENTADOR DE CLIMA PARA EL EDIFICIO HE DEL HOSPITAL BASE VALDIVIA."}
+{"cat": "411160", "prod": "41116008", "t": "Reactivos de analizadores hematológicos 1\t2448316\tDILUENT ANALIZADOR HEMATOLÓGICO"}
+{"cat": "411160", "prod": "41116008", "t": "Reactivos de analizadores hematológicos 2\t2448317\tLH LYSE ANALIZADOR HEMATOLÓGICO"}
+{"cat": "411160", "prod": "41116008", "t": "Reactivos de analizadores hematológicos 3\t2448318\tLYSE ANALIZADOR HEMATOLÓGICO"}
+{"cat": "411160", "prod": "41116008", "t": "Reactivos de analizadores hematológicos 4\t2448319\tPROBE CLEANSER ANALIZADOR HEMATOLÓGICO"}
+{"cat": "411161", "prod": "41116122", "t": "Controles de calidad, calibradores o normativas hematológicos 5\t2450531\tCONTROL ANALIZADOR HEMATOLÓGICO"}
+{"cat": "411161", "prod": "41116122", "t": "Controles de calidad, calibradores o normativas hematológicos 6\t2450532\tCALIBRADOR CAL PLUS ANALIZADOR HEMATOLÓGICO"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Construcción Espacio Seguro Fandango"}
+{"cat": "251738", "prod": "25173816", "t": "Componentes hidráulicos de embrague Servicio de reparación sistema de embrague y módulo GS, debe incluir, mano de obra e insumos según detalle del Anexo N°1 adjunto"}
+{"cat": "401420", "prod": "40142007", "t": "Mangueras especiales Servicio reparación de manguera combustible acople giratorio de pistola descarga de combustible, debe incluir mano de obra e insmos, según detalle Anexo N°1 adjunto.\n"}
+{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería CANASTA Nº1, ARTÍCULOS DE PAPELERÍA, SEGÚN LO DETALLADO EN BASES TÉCNICAS ADJUNTAS."}
+{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería CANASTA Nº2, ARTÍCULOS DE APOYO ADMINISTRATIVO, SEGÚN LO DETALLADO EN BASES TÉCNICAS ADJUNTAS."}
+{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería CANASTA Nº3, ARTÍCULOS Y ACCESORIOS DE OFICINA, SEGÚN LO DETALLADO EN BASES TÉCNICAS ADJUNTAS."}
+{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería CANASTA Nº4, MATERIALES PARA TALLERES Y ACTIVIDADES, SEGÚN LO DETALLADO EN BASES TÉCNICAS ADJUNTAS."}
+{"cat": "422815", "prod": "42281508", "t": "Esterilizadores o autoclaves de vapor AUTOCLAVE"}
+{"cat": "501016", "prod": "50101634", "t": "Fruta fresca FORMULARIO 3 ANTECEDENTES TÉCNICOS (APRUEBA BASES Nº5382)"}
+{"cat": "501015", "prod": "50101538", "t": "Verduras frescas FORMULARIO 3 ANTECEDENTES TÉCNICOS (APRUEBA BASES Nº5382)"}
+{"cat": "501115", "prod": "50111511", "t": "Carne de ave o carne congelada FORMULARIO 3 ANTECEDENTES TÉCNICOS (APRUEBA BASES Nº5382)"}
+{"cat": "501015", "prod": "50101539", "t": "Verduras congeladas FORMULARIO 3 ANTECEDENTES TÉCNICOS (APRUEBA BASES Nº5382)"}
+{"cat": "501715", "prod": "50171550", "t": "Especias o extractos FORMULARIO 3 ANTECEDENTES TÉCNICOS (APRUEBA BASES Nº5382)"}
+{"cat": "481017", "prod": "48101714", "t": "Dispensadores de agua caliente o termos El objeto de la presente licitación es contar con el servicio de arriendo de máquinas purificadoras de agua potable, para el consumo de los funcionarios que se desempeñan en las oficinas de Sence nivel central."}
+{"cat": "461716", "prod": "46171619", "t": "Sistemas de control de acceso o de seguridad CONVENIO DE SUMINISTRO PARA EL SERVICIO DE MANTENCIÓN PREVENTIVA Y CORRECTIVA DEL SISTEMA DE CONTROL DE ACCESO DE LA DIRECCIÓN NACIONAL DEL TRABAJO"}
+{"cat": "731716", "prod": "73171605", "t": "Servicios de fabricación de equipos de laboratorio Equipos de laboratorio de suelos, oferte en esta linea lo indicado en las bases técnicas y anexo N°2"}
+{"cat": "701220", "prod": "70122009", "t": "Servicios hospitalarios para animales SERVICIO DE ESTERILIZACIÓN DE ANIMALES DE COMPAÑÍA, RESPONSABILIDAD COMPARTIDA AÑO 2026 COMUNA DE TALCAHUANO"}
+{"cat": "512123", "prod": "51212309", "t": "Ioxaglato de meglumina SOLUCIÓN INYECTABLE DE IODIXANOL 270MG I /ML, PH AJUSTADO A 7.4 (RANGO 6.8 – 7.5), SIN PRESERVANTE, ENVASE DE 50 ML Y SEGÚN LO EXIGIDO EN BASES ADMINISTRATIVAS Y TÉCNICAS ADJUNTAS.\r\n"}
+{"cat": "411035", "prod": "41103502", "t": "Campanas de extracción de laboratorio Adquisición, suministro e instalación de 4 campanas de extracción de aire de laboratorio (Especificaciones técnicas en Numeral 11 \"Productos / Servicios Requeridos\" de REXE N°6864)"}
+{"cat": "422417", "prod": "42241707", "t": "Soportes para caminar 1 4450700 ANDADORES"}
+{"cat": "422118", "prod": "42211803", "t": "Bastones para vestir para personas con discapacidad física 2 4455990 BASTONES"}
+{"cat": "421417", "prod": "42141705", "t": "Almohadillas, cojines o almohadas para posicionar el enfermo 3 3470327 COJIN ANTIESCARAS"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles LÍNEA N°1: MEJORAMIENTO DE SERVICIOS HIGIÉNICOS DE ALUMNOS(AS), ESCUELA CLAUDIO ARRAU, DEPENDIENTE DE LA CORPORACIÓN MUNICIPAL DE MELIPILLA."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles LÍNEA N°2: MEJORAMIENTO DE SERVICIOS HIGIÉNICOS DE ALUMNOS(AS), ESCUELA CAROL URZÚA, DEPENDIENTE DE LA CORPORACIÓN MUNICIPAL DE MELIPILLA."}
+{"cat": "721030", "prod": "72103004", "t": "Servicios de excavación SERVICIOS ARQUEOLÓGICOS CORRESPONDIENTES A MONITOREO ARQUEOLÓGICO PERMANENTE, OBRA MEJORAMIENTO Y CONSOLIDACIÓN ESPACIO PÚBLICO, PLAZUELA LITTRÉ QUIROGA CARVAJAL, ISLA TEJA – VALDIVIA"}
+{"cat": "432119", "prod": "43211903", "t": "Monitores de pantalla táctil ARRIENDO DE EQUIPAMIENTO Y SISTEMA GESTIÓN DE FILAS, la cual tiene por objeto el arriendo y mantenimiento de un sistema informatizado de gestión de filas, que permita ordenar la prioridad de atenciones del público."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles HABILITACIÓN POZO PROFUNDO VILLA EL LAGO, PUERTO OCTAY."}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado EQUIPOS DE REFRIGERACIÓN PARA CENTROS DE SALUD"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles MEJORAMIENTO SEDES SOCIALES Y ESPACIOS PUBLICOS EN DIFERENTES SECTORES DE LA COMUNA DE FREIRINA."}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°1: Mantención Ecógrafo"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°2: Mantención Electrocardiógrafo"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°3: Mantención Espirómetro"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°4: Mantención Compresor"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°5: Mantención Equipo de Rayos X Dental"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°6: Mantención Monitor Desfibrilador"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°7: Mantención Monitor Multiparámetros"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°8: Mantención Refrigerador de Vacunas"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°9: Mantención Sillón Dental"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Línea N°10: Mantención Micromotor Podología"}
+{"cat": "422216", "prod": "42221604", "t": "Protectores, tapas, cierres, conectores o adaptadores de la tubería arterial o intravenosa 020-0079 CONECTORES Y 3/8 - 3/8 - 3/8 P/CEC"}
+{"cat": "422725", "prod": "42272505", "t": "Tubos, conjuntos de tubos o acoplamientos para tubos de aparatos de anestesia con gas, o accesorios 022-0114 TRAMPA DE AGUA DOBLE P/DRENAJE 2000 CC"}
+{"cat": "422215", "prod": "42221512", "t": "Cánulas o accesorios para catéteres intravenosos o arteriales 025-0501 CANULA ARTERIAL AORTICA  19-20 FR /30 - 35 CM"}
+{"cat": "422034", "prod": "42203403", "t": "Juegos o catéteres introductores vasculares intervencionales o diagnósticos 025-0539 CATETER DRENAJE TORAXICO S/TROCAR N.°28"}
+{"cat": "422034", "prod": "42203403", "t": "Juegos o catéteres introductores vasculares intervencionales o diagnósticos 025-0546 CATETER DRENAJE TORAXICO S/TROCAR N.°32"}
+{"cat": "422215", "prod": "42221501", "t": "Catéteres de línea arterial 025-0631 CANULA ARTERIAL CORONARIA OSTIAL DE ALTO FLUJO DLP, 10 FR, 3.3 MM, 45º"}
+{"cat": "422947", "prod": "42294713", "t": "Oxigenadores de perfusión o accesorios 025-1220 OXIGENADOR + RESERVORIO DE CARDIOTOMIA ADULTO C/FILTRO ARTERIAL INCL. (GRANDE 8. LTS.)"}
+{"cat": "422034", "prod": "42203403", "t": "Juegos o catéteres introductores vasculares intervencionales o diagnósticos 026-0098 CANULA ARTERIAL AORTICA  22 FR /30 - 35 CM"}
+{"cat": "511318", "prod": "51131803", "t": "Trombina 026-0312 TROMBINA HUMANA VH S/D JER.PRELL"}
+{"cat": "422215", "prod": "42221501", "t": "Catéteres de línea arterial 028-0161 CONO DE BOMBA CENTRIFUGA P/MAQUINA C.E.C."}
+{"cat": "422947", "prod": "42294709", "t": "Sistemas centrífugos de perfusión o accesorios 028-0172 SET INSUMOS P/EQUIPO RECUPERADOR DE CELULAS (incluir elementos LINEAS DE ASPIRACION; CAMPANA CENTRIFUGA; RESERVORIO) (*)"}
+{"cat": "421418", "prod": "42141808", "t": "Electrodos diatérmicos 033-0137 ELECTRODO TEMP.ACERO MULTIFI.RECUB.60CM2/0,AGUJA1/2CIRCU.REDONDO,25MM"}
+{"cat": "251015", "prod": "25101503", "t": "Automóviles ADQUISICIÓN DE BUS PARA ESTUDIANTES CON MOVILIDAD REDUCIDA, DE ACUERDO CON LAS BASES DE LICITACIÓN."}
+{"cat": "531116", "prod": "53111603", "t": "Zapatos de niño ZAPATILLA ESCOLAR DE HOMBRE Y MUJER, DE ACUERDO CON LAS ESPECIFICACIONES TÉCNICAS DE LA BASE DE LICITACIÓN."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles La Municipalidad de Angol, invita a las empresas del rubro de la construcción en general, para realizar la ejecución de la obra MEJORAMIENTO BIBLIOTECA MUNICIPAL, COMUNA DE ANGOL. Conforme a las exigencias de las presentes bases."}
+{"cat": "461716", "prod": "46171604", "t": "Sistemas de alarma Servicio de vigilancia electrónica contra robo e incendio en oficinas de la Dirección Regional del Trabajo de Valparaíso"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Habilitación de espacios oficinas y laboratorio para el desarrollo del proyecto JAYMA, UTA-UC, centros de costos 4791-4845, para la transformación de áreas, adosado a la solicitudes de compra 2026110547-2026110548-2026110551\r\n "}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación SERVICIO MANTENCIÓN PREVENTIVA  TOMÓGRAFO COMPUTARIZADO,   entregar valor neto. (Requiere representación de la marca)"}
+{"cat": "901516", "prod": "90151602", "t": "Productoras SERVICIO DE PRODUCCION TECNICA Y LOGISTA, FESTIVAL DEL CANTAR MEXICANO GUADALUPE DEL CARMEN 2027, DEPTO. CULTURA, IMCH, SEGUN BASES, $80.000.000.-"}
+{"cat": "821517", "prod": "82151705", "t": "Cantantes SERVICIO DE PRODUCCION ARTISTICA, FESTIVAL DEL CANTAR MEXICANO GUADALUPE DEL CARMEN 2027, DEPTO. CULTURA, IMCH, SEGUN BASES, $166.000.000.-"}
+{"cat": "302210", "prod": "30221001", "t": "Carpas SERVICIO DE PRODUCCION DE ENCARPADO E INFRAESTRUCTURA COMPLEMENTARIA, FESTIVAL DEL CANTAR MEXICANO GUADALUPE DEL CARMEN 2027, DEPTO. CULTURA, IMCH, SEGUN BASES, $12.000.000.-"}
+{"cat": "512411", "prod": "51241110", "t": "Latanoprost LATANOPROST 0,005 %/3ML SOLUCIÓN OFTÁLMICA"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales CREMA ACUOSA 50 GR (COD.INT.040400120018)"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales CREMA CLORANFENICOL (UNGÜENTO DERMICO 2% 30 GR) (COD.INT.040400180057)\r\n"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales CREMA UREA 10 % 30 GR (COD.INT.040400120026)"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales PASTA LASSAR 30 GR (COD.INT.040400120011)\r\n"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales POMADA BENGUE 30 GR (COD.INT.040400120007)"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales SODIO BICARBONATO 1 GR (COD.INT.040400220064)"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales SODIO BICARBONATO 500 MG (COD.INT.040400060214)"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales N-ACETIL CISTEINA 300 MG (COD.INT.040400040010)"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales PRIMIDONA 25 MG (COD.INT.040400050031)\r\n"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales DAPSONA 100 MG (COD.INT.040400060188)\r\n"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales BIOTINA 100 MG\r\n(COD. INT. 040400990110)\r\n"}
+{"cat": "851219", "prod": "85121901", "t": "Recetarios magistrales \r\nAZUL PATENTE\r\n(COD. INT. 040400130009)\r\n"}
+{"cat": "511015", "prod": "51101578", "t": "Cefazolina CEFAZOLINA 1 GR (COD. INT. 040400060021)"}
+{"cat": "111015", "prod": "11101518", "t": "Talco TALCO ESTERIL EN MICROPARTICULAS DE 3 GRS CON PERO APLICADORA (COD.INT.040400990026)"}
+{"cat": "512123", "prod": "51212306", "t": "Cloruro de metacolina METACOLINA 32 MG/ML (ACETYL_ BETA_ METHYLCHOLINE) (COD.INT.40400210100)"}
+{"cat": "512123", "prod": "51212305", "t": "Verde indocianina VERDE DE INDOCIANINA 25 MG LIOFILIZADO PARA INYECTABLE \r\n(COD.INT.040400130043)"}
+{"cat": "511518", "prod": "51151812", "t": "Clorhidrato de propanolol PROPANOLOL 1MG / 1ML (COD.INT.040400110002)"}
+{"cat": "511421", "prod": "51142106", "t": "Ibuprofeno IBUPROFENO 100 MG / 5 ML (JARABE) (COD.INT.040400020029)"}
+{"cat": "511822", "prod": "51182202", "t": "Maleato de metilergonovina ERGOMETRINA MALEATO 0.2 MG 1 ML (COD.INT.040400190001)"}
+{"cat": "511421", "prod": "51142108", "t": "Ketoprofeno KETOPROFENO 100 MG IV (Indo venosa) (COD.INT.040400020026) "}
+{"cat": "511218", "prod": "51121818", "t": "Atorvastatina ATORVASTATINA 20 MG (COD.INT.040400110100)"}
+{"cat": "511919", "prod": "51191904", "t": "Fosfolípidos SURFACTANTE PULMONAR DE ORIGEN BOVINO (FOSFOLIPIDOS EQUIVALENTE SURVANTA   200 MG/8 ML) \r\n(COD INT. 040400210056)\r\n"}
+{"cat": "511315", "prod": "51131508", "t": "Epoetina alfa METOXIPOLIETILENGLICOL EPOETINA BETA 100 MCG \r\n(COD.INT.40400090036) JERINGA\r\n"}
+{"cat": "511315", "prod": "51131508", "t": "Epoetina alfa METOXIPOLIETILENGLICOL EPOETINA BETA 75 MCG            \r\n(COD.INT.40400090035) JERINGA\r\n"}
+{"cat": "511315", "prod": "51131508", "t": "Epoetina alfa METOXIPOLIETILENGLICOL EPOETINA BETA 50 MCG              \r\n(COD.INT.40400090032) JERINGA\r\n"}
+{"cat": "511027", "prod": "51102714", "t": "Solución de cloruro sódico para irrigación SOLUCIÓN CLORURO DE SODIO 0.9% 1000 ML TRIPLE EMPAQUE ENVASE ESTERIL\r\n(SISTEMA CERRADO VIAFLEX)  (COD.INT.040400220140)\r\n"}
+{"cat": "311520", "prod": "31152002", "t": "Alambre de espinas Concertina 300mm, 70 loops, 3 clips"}
+{"cat": "301023", "prod": "30102303", "t": "Perfiles de hierro Perfil Metálico\tPerfil 75x75x2 (pilares)\r\n"}
+{"cat": "301015", "prod": "30101503", "t": "Ángulos de hierro Tiras de ángulo\tÁngulo 30x30x2\r\n"}
+{"cat": "301023", "prod": "30102303", "t": "Perfiles de hierro Tiras de perfil\tPerfil 20x20x2\r\n"}
+{"cat": "301023", "prod": "30102303", "t": "Perfiles de hierro Tiras de fierro\tTiras de fierro estriado de 10 mm\r\n"}
+{"cat": "301032", "prod": "30103201", "t": "Enrejado de acero Mallas ACMA\tPaños de malla ACMA 3000x1800mm\r\n"}
+{"cat": "231533", "prod": "23153313", "t": "Cuchillas o conjuntos de cuchillas de maquinaria Disco de corte: Disco de corte de 4.5 milimetrado\r\n"}
+{"cat": "231715", "prod": "23171509", "t": "Soldadura Soldadura\tSoldadura 6011 3/32\r\n"}
+{"cat": "271115", "prod": "27111507", "t": "Cortadores de metal Disco desbaste\tDisco de desbaste 4.5\r\n"}
+{"cat": "151218", "prod": "15121802", "t": "Lubricantes anticorrosivos Anticorrosivo\tGalón anticorrosivo negro SIPA\r\n"}
+{"cat": "312119", "prod": "31211904", "t": "Brochas Brochas:\tBrochas de 2\"\r\n"}
+{"cat": "301023", "prod": "30102303", "t": "Perfiles de hierro Tiras de perfil\tPerfil cuadrado 40x40x2\r\n"}
+{"cat": "311624", "prod": "31162404", "t": "Grapas de ferretería Pomeles\tPomel 3/4x120mm\r\n"}
+{"cat": "311624", "prod": "31162407", "t": "Pestillo Picaporte\tPicaporte reja 18 cm\r\n"}
+{"cat": "311615", "prod": "31161502", "t": "Tornillos de anclaje Tornillos\tTornillos concreto de 8\"\r\n"}
+{"cat": "311625", "prod": "31162506", "t": "Soporte de pared Tarugos\tTarugos Fisher de 8\"\r\n"}
+{"cat": "311615", "prod": "31161502", "t": "Tornillos de anclaje Tornillos\tTornillos hilo grueso de madera 2\" 1/2\r\n"}
+{"cat": "311624", "prod": "31162413", "t": "Cierre de presión Cierre americano\tCierre americano anti hongo, RH, blanco 60X60\r\n"}
+{"cat": "301023", "prod": "30102306", "t": "Perfiles de aluminio Perfil portante \"T\"\tPerfil portante \"T\" 3.66m\r\n"}
+{"cat": "301023", "prod": "30102306", "t": "Perfiles de aluminio Perfil secundario \"T\"\tPerfil secundario \"T\" 0.61m\r\n"}
+{"cat": "301023", "prod": "30102306", "t": "Perfiles de aluminio Perfil secundario \"T\"\tPerfil secundario \"T\" 1.22m\r\n"}
+{"cat": "231715", "prod": "23171510", "t": "Alambre soldador Alambre\tAlambre galvanizado del 14\r\n"}
+{"cat": "201214", "prod": "20121417", "t": "Colgador del revestidor Colgador\tColgador regulable\r\n"}
+{"cat": "311625", "prod": "31162506", "t": "Soporte de pared Tarugos\tTarugos Fisher de 6mm\r\n"}
+{"cat": "311625", "prod": "31162506", "t": "Soporte de pared Tarugos\tTarugos clavos 6x40mm\r\n"}
+{"cat": "301036", "prod": "30103604", "t": "Revestimiento o láminas de madera Planchas\tPlancha de terciado ranurado 12mm\r\n"}
+{"cat": "111216", "prod": "11121604", "t": "Madera de coníferas Pino\tPino 2x2 seco\r\n"}
+{"cat": "131112", "prod": "13111204", "t": "Películas de acrílico Acrílico\tAcrílico transparente 6mm\r\n"}
+{"cat": "311615", "prod": "31161503", "t": "Clavo-tornillo Tornillos\tTornillos 1 1/4 punta fina\r\n"}
+{"cat": "311615", "prod": "31161506", "t": "Tornillos roscalata Tornillos\tTornillos roscalata\r\n"}
+{"cat": "301520", "prod": "30152003", "t": "Murallas de fibrocemento Fibro cemento\tPlanchas de fibro cemento 8mm liso 120x240cm\r\n"}
+{"cat": "311615", "prod": "31161503", "t": "Clavo-tornillo Tornillos\tTornillos auto perforantes 1 1/4\r\n"}
+{"cat": "301720", "prod": "30172002", "t": "Puerta de doble barra Puerta\tPuerta\tPuerta corredera pino 90x200 cm\r\n"}
+{"cat": "301720", "prod": "30172002", "t": "Puerta de doble barra Riel\tRiel superior de puerta corredera\r\n"}
+{"cat": "301720", "prod": "30172002", "t": "Puerta de doble barra Guía\tGuía inferior de puerta corredera\r\n"}
+{"cat": "301615", "prod": "30161509", "t": "Tablero de yeso Plancha de volcanita 10 mm\r\n"}
+{"cat": "301720", "prod": "30172002", "t": "Puerta de doble barra Puerta de 80 cm\r\n"}
+{"cat": "111216", "prod": "11121604", "t": "Madera de coníferas Pino seco 2x3\r\n"}
+{"cat": "301720", "prod": "30172002", "t": "Puerta de doble barra Puerta de 70 cm\r\n"}
+{"cat": "301720", "prod": "30172002", "t": "Puerta de doble barra Marco de puerta\r\n"}
+{"cat": "111216", "prod": "11121611", "t": "Tablero de partículas Plancha de terciado ranurado de 6mm\r\n"}
+{"cat": "311615", "prod": "31161503", "t": "Clavo-tornillo Tornillos punta fina 3\"\r\n"}
+{"cat": "301720", "prod": "30172002", "t": "Puerta de doble barra Puertas café de 90cm\r\n"}
+{"cat": "311623", "prod": "31162309", "t": "Estantes de montaje Juegos de bisagras de 3\"\r\n"}
+{"cat": "302016", "prod": "30201601", "t": "Casas Bodega jardín metálica exterior\r\nCaseta/bodega metálica exterior 213x127x190 cm, según especificaciones técnicas.\r\n"}
+{"cat": "111115", "prod": "11111503", "t": "Tierra de hoja Tierra de hoja vegetal seleccionada, Saco 40 Litros según especificaciones técnicas. \r\n"}
+{"cat": "101517", "prod": "10151704", "t": "Semillas o almácigos de hierba Mix almácigos variados para huerto, Bandeja 12 unidades según especificaciones técnicas.\r\n"}
+{"cat": "111621", "prod": "11162111", "t": "Malla Malla Raschel 90% sombra verde\tRollo 2,10x20 m según especificaciones técnicas.\r\n"}
+{"cat": "301519", "prod": "30151901", "t": "Toldos Lona impermeable multiuso reforzada\t4x5 m, 200 g/m²\r\n, según especificaciones técnicas."}
+{"cat": "271120", "prod": "27112002", "t": "Azadones Azadón de jardín forjado con mango\tMango de madera 130 cm\r\n, según especificaciones técnicas."}
+{"cat": "271120", "prod": "27112004", "t": "Palas Pala de mano para jardín en acero\tMango ergonómico, según especificaciones técnicas.\r\n"}
+{"cat": "401420", "prod": "40142008", "t": "Mangueras para agua Manguera de jardín reforzada\t1/2 pulgada x 30 m + accesorios, según especificaciones técnicas.\r\n"}
+{"cat": "211015", "prod": "21101502", "t": "Pulverizadores Pulverizador manual a presión previa\tPack 2 un. / 500 ml, según especificaciones técnicas\r\n"}
+{"cat": "461815", "prod": "46181504", "t": "Guantes protectores Guantes jardinería palma antideslizante\tLátex/nitrilo, tallas surtidas\t,Según especificaciones técnicas\r\n"}
+{"cat": "241125", "prod": "24112505", "t": "Palets Pallet de madera estándar para jardineras huerto vertical Aprox. 100x120 cm\t,Según especificaciones técnicas\r\n"}
+{"cat": "561016", "prod": "56101606", "t": "Maceteros Maceteros plásticos de propagación 5 cm (Pack 50 unidades)\tPack 50 unidades\t,Según especificaciones técnicas\r\n"}
+{"cat": "561016", "prod": "56101606", "t": "Maceteros Maceteros plásticos cónicos 14 x 13 cm (Pack 80 unidades)\tPack 80 unidades ,Según especificaciones técnicas\r\n\r\n"}
+{"cat": "441216", "prod": "44121630", "t": "Kit de grapadora Engrapadora tipo pistola profesional Truper (Grapa 5/16)\tTruper, grapa 5/16\t,Según especificaciones técnicas\r\n"}
+{"cat": "441221", "prod": "44122107", "t": "Grapas Grapas de acero Truper 5/16 pulgada (Caja 1.000 unidades)\tCaja 1.000 unidades\t,Según especificaciones técnicas\r\n"}
+{"cat": "111218", "prod": "11121801", "t": "Cáñamo Cáñamo / cordel de yute natural 1 mm (Rollo 80 m)\tRollo 80 m\t,Según especificaciones técnicas\r\n"}
+{"cat": "111621", "prod": "11162114", "t": "Tejidos o cintas de gancho y lazo Cinta de raso 7 mm colores surtidos (Rollo 10 m)\tRollo 10 m\t,Según especificaciones técnicas\r\n"}
+{"cat": "531416", "prod": "53141602", "t": "Neceser de costura Set de costura compacto portátil (Estuche 48 piezas)\tEstuche 48 piezas\t,Según especificaciones técnicas\r\n"}
+{"cat": "111218", "prod": "11121803", "t": "Lino Rollo de tela popelina lisa para saquitos (Rollo 30 metros)\tPara saquitos, rollo 30 m\t,Según especificaciones técnicas\r\n"}
+{"cat": "491215", "prod": "49121509", "t": "Cocinilla de camping Cocinilla a gas portátil de 1 quemador + 4 cartuchos gas 227 g\t+ cartuchos gas 227 g\t,Según especificaciones técnicas\r\n"}
+{"cat": "121815", "prod": "12181504", "t": "Petrolatos Vaselina sólida blanca pura USP (Envase 1 kg)\tEnvase 1 kg\t,Según especificaciones técnicas\r\n"}
+{"cat": "391115", "prod": "39111517", "t": "Velas de Cera Cera virgen de abejas 100% natural purificada (Bloque 1 kg)\tBloque 1 kg\t,Según especificaciones técnicas\r\n"}
+{"cat": "501515", "prod": "50151513", "t": "Aceites de plantas y verduras comestibles Aceite vegetal de almendras dulces puro (Botella 1 Litro)\tBotella 1 Litro\t,Según especificaciones técnicas\r\n"}
+{"cat": "101516", "prod": "10151601", "t": "Semillas de trigo Semillas de trigo limpias para cojines terapéuticos (Saco 10 kg)\tPara cojines terapéuticos, saco 10 kg\t,Según especificaciones técnicas\r\n"}
+{"cat": "501715", "prod": "50171551", "t": "Sal de cocina o de mesa Sal de mar de grano grueso natural (Saco 10 kg)\tSaco 10 kg\t,Según especificaciones técnicas\r\n"}
+{"cat": "111015", "prod": "11101503", "t": "Cuarzo Set de cuarzo en colores surtidos tamaño garbanzo (10 kg: 10 x 1 kg)\t10 kg (10 x 1 kg)\t,Según especificaciones técnicas\r\n"}
+{"cat": "111015", "prod": "11101503", "t": "Cuarzo Cuarzo blanco natural tamaño granulado (Saco 10 kg)\tSaco 10 kg\t,Según especificaciones técnicas\r\n"}
+{"cat": "241220", "prod": "24122003", "t": "Botellas de cristal Frascos conserveros de vidrio 28 cc con tapa metálica (Pack 32 un.)\tCon tapa metálica, pack 32 un.\t,Según especificaciones técnicas\r\n"}
+{"cat": "241220", "prod": "24122003", "t": "Botellas de cristal Frascos de vidrio cilíndricos 100 ml con tapa (Pack 24 unidades)\tCon tapa, pack 24 un.\t,Según especificaciones técnicas\r\n"}
+{"cat": "241220", "prod": "24122003", "t": "Botellas de cristal Frascos de vidrio ámbar para cremas 30 cc con tapa (Pack 100 un.)\tCon tapa, pack 100 un.\t,Según especificaciones técnicas\r\n"}
+{"cat": "241220", "prod": "24122003", "t": "Botellas de cristal Frasco de vidrio ámbar Roll On 10 ml tapa negra (Pack de frascos)\tTapa negra, pack de frascos\t,Según especificaciones técnicas\r\n"}
+{"cat": "241220", "prod": "24122003", "t": "Botellas de cristal Frasco de vidrio ámbar Roll On 5 ml tapa negra (Pack de frascos)\tTapa negra, pack de frascos\t,Según especificaciones técnicas\r\n"}
+{"cat": "411048", "prod": "41104801", "t": "Unidades de frascos o retortas Frasco gotario de vidrio 5 ml con bulbo (Pack 5 unidades)\tPack 5 unidades\t,Según especificaciones técnicas\r\n"}
+{"cat": "521520", "prod": "52152007", "t": "Pocillos Pocillos plásticos con tapa hermética 1,5 Oz (Pack 100 unidades)\tPack 100 unidades\t,Según especificaciones técnicas\r\n"}
+{"cat": "521520", "prod": "52152007", "t": "Pocillos Pocillos plásticos degustadores 1,0 Oz (Pack 100 unidades)\tPack 100 unidades\t,Según especificaciones técnicas\r\n"}
+{"cat": "241115", "prod": "24111502", "t": "Bolsas de papel Bolsas de papel kraft tipo Doypack 9 x 14 cm con cierre (Pack 150 un.)\tCon cierre, pack 150 un.\t,Según especificaciones técnicas\r\n"}
+{"cat": "241115", "prod": "24111502", "t": "Bolsas de papel Bolsas de papel kraft tipo Doypack 12 x 20 x 4 cm con cierre (Pack 100 un.)\tCon cierre, pack 100 un.\t,Según especificaciones técnicas\r\n"}
+{"cat": "241215", "prod": "24121502", "t": "Sacos para empaquetado Sacos de papel kraft 3/4 kg (Pack 100 unidades)\tPack 100 unidades\t,Según especificaciones técnicas\r\n"}
+{"cat": "241215", "prod": "24121502", "t": "Sacos para empaquetado Sacos de papel kraft 1 kg (Pack 100 unidades)\tPack 100 unidades\t,Según especificaciones técnicas\r\n"}
+{"cat": "111217", "prod": "11121706", "t": "Pajote Mulch decorativo colores 50 Litros\tSaco/formato 50 litros, colores decorativos ,Según especificaciones técnicas\r\n"}
+{"cat": "301023", "prod": "30102306", "t": "Perfiles de aluminio Angulo perimetral\tAngulo perimetral 30(24x24mm) 16m L/3\t,Según especificaciones técnicas\r\n"}
+{"cat": "721315", "prod": "72131501", "t": "Construcción de edificios y departamentos “Urbanización Oriente, Campus Andrés Bello de la Universidad de La Serena"}
+{"cat": "422717", "prod": "42271703", "t": "Mezcladores de aire oxígeno MEZCLADORES DE AIRE/OXIGENO CON DOBLE FLUJOMETRO INTEGRADO"}
+{"cat": "422720", "prod": "42272001", "t": "Laringoscopios o accesorios Laringoscopio LED  adulto/pediátrica, según especificaciones técnicas"}
+{"cat": "422720", "prod": "42272015", "t": "Kits de succión Bomba de aspiración portátil, según especificaciones técnicas.\r\n"}
+{"cat": "411145", "prod": "41114509", "t": "Tensiómetros Tensiómetro digital automático de brazo adulto, según especificaciones técnicas. \r\n"}
+{"cat": "531316", "prod": "53131618", "t": "Utensilios de pedicura Micro motor profesional de podología, según especificaciones técnicas\r\n"}
+{"cat": "421828", "prod": "42182805", "t": "Básculas de piso de paciente Balanza mecánica adulto con tallímetro, según especificaciones técnicas\r\n"}
+{"cat": "411145", "prod": "41114509", "t": "Tensiómetros Esfigmomanómetro / Tensiómetro digital de muñeca, según especificaciones técnicas\r\n"}
+{"cat": "421821", "prod": "42182103", "t": "Estetoscopio mecánico o accesorios Fonendoscopio / Estetoscopio clínico doble campana, según especificaciones técnicas. \r\n"}
+{"cat": "851216", "prod": "85121608", "t": "Servicios psicológicos Test de Lüscher (juego completo),según especificaciones técnicas\r\n"}
+{"cat": "851216", "prod": "85121608", "t": "Servicios psicológicos Test de Rorschach (set 10 láminas), según especificaciones técnicas. \r\n"}
+{"cat": "421828", "prod": "42182805", "t": "Básculas de piso de paciente Balanza digital adulto de piso extra ancha, según especificaciones técnicas.\r\n"}
+{"cat": "421828", "prod": "42182805", "t": "Básculas de piso de paciente Balanza digital portátil, según especificaciones técnicas. \r\n"}
+{"cat": "421828", "prod": "42182805", "t": "Básculas de piso de paciente Balanza pediátrica digital con tallímetro/infantómetro, según especificaciones técnicas.\r\n"}
+{"cat": "421720", "prod": "42172001", "t": "Equipos de primer auxilio de servicios médicos de urgencia Bolso de emergencia médico/enfermera,según especificaciones técnicas\r\n"}
+{"cat": "421922", "prod": "42192207", "t": "Camillas de paciente o accesorios de camilla Camilla clínica fija con respaldo reclinable,según especificaciones técnicas\r\n"}
+{"cat": "423122", "prod": "42312201", "t": "Sutura Monofilamento de pie diabético (10 g), según especificaciones técnicas\r\n"}
+{"cat": "421820", "prod": "42182005", "t": "Oftalmoscopios o otoscopios o juegos de scopios Oftalmoscopio clínico directo portátil, según especificaciones técnicas\r\n"}
+{"cat": "421820", "prod": "42182005", "t": "Oftalmoscopios o otoscopios o juegos de scopios Otoscopio clínico diagnóstico fibra óptica , según especificaciones técnicas\r\n"}
+{"cat": "421818", "prod": "42181801", "t": "Unidades de oxímetros de pulso Oxímetro de pulso adulto, según especificaciones técnicas\r\n"}
+{"cat": "411116", "prod": "41111614", "t": "Medidores de altura Tallímetro adulto portátil desmontable, según especificaciones técnicas\r\n"}
+{"cat": "601062", "prod": "60106208", "t": "Materiales de enseñanza de medicina Fantoma adulto de simulación para RCP, según especificaciones técnicas\r\n"}
+{"cat": "601062", "prod": "60106208", "t": "Materiales de enseñanza de medicina Fantoma pediátrico de simulación para RCP, según especificaciones técnicas\r\n"}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas Desfibrilador Externo Automático (DEA) de entrenamiento, según especificaciones técnicas\r\n"}
+{"cat": "422516", "prod": "42251620", "t": "Alfombrillas o plataformas para rehabilitación o terapia Mat de entrenamiento para RCP con bolso, según especificaciones técnicas\r\n"}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas Parches de repuesto para DEA de entrenamiento, según especificaciones técnicas\r\n"}
+{"cat": "421719", "prod": "42171917", "t": "Estuches o bolsas de primeros auxilios para los servicios médicos de urgencias o accesorios Botiquín de primeros auxilios equipado (comunitario),  según especificaciones técnicas\r\n"}
+{"cat": "421719", "prod": "42171917", "t": "Estuches o bolsas de primeros auxilios para los servicios médicos de urgencias o accesorios Kit personal de Primer Respondiente \"Botiquín IFAK\", según especificaciones técnicas\r\n"}
+{"cat": "423115", "prod": "42311506", "t": "Vendas o apósitos compresores Vendas frías de compresión (individual), según especificaciones técnicas\r\n"}
+{"cat": "601062", "prod": "60106208", "t": "Materiales de enseñanza de medicina Fantoma mamario para entrenamiento autoexamen, según especificaciones técnicas\r\n"}
+{"cat": "601062", "prod": "60106208", "t": "Materiales de enseñanza de medicina Fantoma / Pack de torsos RCP familia con monitor (3 torsos), según especificaciones técnicas\r\n"}
+{"cat": "601062", "prod": "60106208", "t": "Materiales de enseñanza de medicina Kit didáctico modelos anatómicos salud sexual y reproductiva, según especificaciones técnicas\r\n"}
+{"cat": "601062", "prod": "60106208", "t": "Materiales de enseñanza de medicina Modelo anatómico dentadura completa Jumbo con cepillo, según especificaciones técnicas\r\n"}
+{"cat": "421417", "prod": "42141705", "t": "Almohadillas, cojines o almohadas para posicionar el enfermo Cojín de lactancia materna ergonómico, según especificaciones técnicas\r\n"}
+{"cat": "422319", "prod": "42231903", "t": "Kits sacaleches Caja / Kit de lactancia para educación, según especificaciones técnicas.\r\n"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos Kit de calma / regulación emocional, según especificaciones técnicas\r\n"}
+{"cat": "601410", "prod": "60141006", "t": "Juguetes didácticos Caja sensorial XL 55 artículos Fidget Toy, según especificaciones técnicas\r\n"}
+{"cat": "531315", "prod": "53131503", "t": "Cepillos de dientes Cepillo kids  + pasta kids 8 ml en empaque cello, según especificaciones técnicas\r\n"}
+{"cat": "421719", "prod": "42171917", "t": "Estuches o bolsas de primeros auxilios para los servicios médicos de urgencias o accesorios Botiquín maleta primeros auxilios mediano paramédico, según especificaciones técnicas\r\n"}
+{"cat": "411145", "prod": "41114509", "t": "Tensiómetros Brazalete toma presión pediátrica, según especificaciones técnicas\r\n"}
+{"cat": "421922", "prod": "42192207", "t": "Camillas de paciente o accesorios de camilla Camilla ginecológica plegable negra , según especificaciones técnicas\r\n"}
+{"cat": "421922", "prod": "42192207", "t": "Camillas de paciente o accesorios de camilla Camilla clínica portátil plegable, según especificaciones técnicas\r\n"}
+{"cat": "271118", "prod": "27111801", "t": "Cintas métricas Cinta métrica antropométrica retráctil, según especificaciones técnicas\r\n"}
+{"cat": "411041", "prod": "41104102", "t": "Lancetas Lancetas de seguridad Accu-Chek Safe-T-Pro (caja 100 u.), según especificaciones técnicas\r\n"}
+{"cat": "531215", "prod": "53121501", "t": "Bolsos Maleta organizadora clínica talla M con ruedas, según especificaciones técnicas\r\n"}
+{"cat": "421921", "prod": "42192104", "t": "Taburetes para médicos y accesorios Piso / Taburete clínico giratorio rodante, según especificaciones técnicas\r\n"}
+{"cat": "421921", "prod": "42192104", "t": "Taburetes para médicos y accesorios Piso / Taburete podología negro con respaldo, según especificaciones técnicas\r\n"}
+{"cat": "421818", "prod": "42181801", "t": "Unidades de oxímetros de pulso Saturómetro / Oxímetro de pulso pediátrico\r\n"}
+{"cat": "421921", "prod": "42192102", "t": "Sillones reclinables de hospital o accesorios Sillón podológico profesional negro con taburete\r\n, según especificaciones técnicas"}
+{"cat": "421828", "prod": "42182805", "t": "Básculas de piso de paciente Pesa portátil, según especificaciones técnicas\r\n"}
+{"cat": "851215", "prod": "85121502", "t": "Consultas de médicos de atención primaria Servicio de Consultas Vicios de Refraccion en personas de 65 años y mas en consulta externa al hospital"}
+{"cat": "491615", "prod": "49161505", "t": "Balones de fútbol 12 Balones de fútbol N°5: Balones de cuero sintético PU cosido a mano o termosellado, cámara de butilo, peso y medidas oficiales FIFA."}
+{"cat": "492215", "prod": "49221508", "t": "Aros de básquetbol 8 Balones de básquetbol N°7: Balones en goma reforzada de alta resistencia para multicanchas exteriores, tamaño N°7, excelente grip y agarre antideslizante."}
+{"cat": "491616", "prod": "49161608", "t": "Pelotas de voleibol 14 Balones de vóleibol: Balones de cuero sintético acolchado ultra soft de 18 paneles, cámara de butilo, tamaño y peso reglamentario."}
+{"cat": "601058", "prod": "60105806", "t": "Materiales educativos de los conceptos básicos de la comercialización de la moda o la venta al por menor 50 cuerdas para saltar: Cuerdas de salto con cable de PVC o acero forrado con rodamientos 360°, largo regulable hasta 3.0 m, mangos ergonómicos texturizados."}
+{"cat": "492015", "prod": "49201512", "t": "Cuerdas para saltar 6 Cuerda larga para saltos grupales: Cuerda de salto colectivo en cáñamo o algodón trenzado de alta densidad con fundas de protección central, longitud 5 a 6 metros."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 90 Conos de entrenamiento: Conos plásticos semirrígidos con base estable de 23 a 30 cm de altura, colores reflectantes y orificios para insertar picas."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 90 Platillos de marcación (lentejas): Set de platillos flexibles (lentejas) en polietileno indeformable, colores de alto contraste surtidos con soporte de transporte."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 10 Escaleras de coordinación: Escaleras de coordinación para piso de 4 a 5 m con 8 a 10 peldaños plásticos ajustables y estuche de transporte con cierre."}
+{"cat": "492118", "prod": "49211802", "t": "Aro o hula-hula 90 Aros de coordinación: Aros de PVC planos o tubulares de 50 a 60 cm de diámetro en colores vivos surtidos, flexibles e indeformables."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 30 Vallas de entrenamiento bajas: Mini vallas de salto de 15 a 30 cm de altura, fabricadas en tubo de PVC de alto impacto con base de retorno/antivuelco."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 30 Bastones de coordinación: Bastones de PVC macizo o tubular reforzado de 100 a 120 cm de largo, puntas selladas redondeadas para circuitos psicomotores."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 60 Colchonetas de entrenamiento: Colchonetas de espuma de alta densidad (21 a 30 kg/m³), dimensiones 100x50x4 cm, forro de lona lavable impermeable y cierre reforzado."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 4 Sets de lanzamiento de argollas: Estructura en cruz con postes de puntuación y argollas de plástico con pesos estables para estimulación motriz."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 8 Silbatos deportivos: Silbatos de plástico sin bola (Fox 40 o equivalente), alta potencia sonora (115 dB), con cordón al cuello."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 160 Petos deportivos (40 Naranjo / 40 Amarillo): Petos deportivos de colores en malla mesh transpirable. Colores fluorescentes: 40 unidades Color Naranjo, 40 unidades Color Amarillo."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 3 Set de inflador con agujas de repuesto: Set que contenga: 1 tubo de aire de 4-1/2\", 3 unidades de Agujas de inflado de 1-1/2\", 1 adaptador de Inflador de 1-1/2\", 1 anillo de goma."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 22 Balones de fútbol N°4: Balones de cuero sintético PU cosido a mano o termosellado, cámara de butilo, peso y medidas oficiales FIFA."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 26 Balones de espuma (foam): Pelotas de espuma de poliuretano de alta densidad de 15 a 18 cm de diámetro, atóxicas, sin bote violento, seguras para niños y adultos mayores."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 80 Bandas elásticas de resistencia: Bandas tipo Loop y tubulares de látex natural antialérgico, diferentes niveles de tensión progresiva (ligera, media, fuerte)."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 10 Frisbees deportivos: Discos voladores aerodinámicos de polietileno flexible, borde redondeado anti-impacto, peso aproximado 140 a 175 g colores surtidos."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 12 Pelotas de tenis: Pelotas de tenis presurizadas con núcleo de caucho natural y fieltro de alta resistencia para multisuperficie."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 1 Paracaídas recreativo: Paracaídas lúdico confeccionado en tela de paracaídas (poliéster 210T), diámetro 3.5 a 4 m, con 8 a 12 asas dobles de cinta reforzada."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 20 Pañuelos para dinámicas: Pañuelos de tela suave (chiffon o poliéster) de 60x60 cm, bordes sobrehilados, colores fluorescentes para juegos psicomotores."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 2 Bolso de transporte de balones: Bolso tipo saco o tubular con tela de malla transpirable, capacidad para 12 a 15 balones, con correa ajustable."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 33 Pelotas de Yoga (65 cm): Balón de yoga/pilates diámetro 65 cm. Fabricado en PVC de alta densidad antialérgico, libre de ftalatos, Anti-Burst, carga mín 200 kg. Incluye tapón y extractor."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 30 Piso de goma EVA de alto impacto / Tatami encajable tipo puzzle: Palmetas de tatami encajable en goma EVA alta densidad (100 kg/m³ aprox.), 100x100 cm, espesor 25-30 mm, reversible bicolor (azul/rojo o negro/gris) con bordes."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 15 Traje para Aikido oficial de competencias (Aikidogi): Uniforme completo (Chaqueta tejido grano de arroz Sashiko mín. 450 g/m², Pantalón lona gruesa rodillas acolchadas y Cinturón blanco). Tallas surtidas 155-185 cm."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 15 Traje para Aikido oficial de competencias (Aikidogi): Uniforme completo (Chaqueta tejido grano de arroz Sashiko mín. 450 g/m², Pantalón lona gruesa rodillas acolchadas y Cinturón blanco). Tallas surtidas 155-185 cm."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 30 Jo de madera para entrenamiento de Aikido (127 cm): Bastón tradicional madera maciza alta densidad (roble, haya, fresno, guatambú), longitud 127-128 cm, diámetro 24-26 mm, peso 500-700 g."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 15 Bokuto de madera para entrenamiento y competencia (102 cm): Sable madera maciza enterizo tipo Daito, longitud 100-102 cm, incluye tsuba de polímero rígido y tsubadome de goma, peso 550-700 g."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 15 Bolso Funda de transporte y almacenamiento para Jo y Bokuto: Funda alargada 135-140 cm x 12-15 cm en lona impermeable poliéster 600D/Cordura, capacidad para Jo y Bokuto simultáneamente, color negro o azul marino."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 30 Libro: \"Aikido, el arte de la sobrevivencia\" (Javier Badal): Libro impreso original, Autor Javier Badal Mella, Editorial Ocho Libros Editores, ISBN 9789564161990, 17x24 cm, 150-156 págs."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 10 Pesas rusas (Kettlebells) 4 kg: Hierro fundido / recubrimiento vinilo. Peso 4 kilos."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 10 Mancuernas 2 kg (par): Par mancuernas 2 kg vinilo/neopreno (4 kg total por par)."}
+{"cat": "492118", "prod": "49211806", "t": "Tienda de deporte 10 Mancuernas 5 kg (par): Par mancuernas 5 kg vinilo/neopreno (10 kg total por par)."}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 1\t2230735\tJERINGA DE HEPARINA “INJECTOMAT” "}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 2\t2183555\tBOLSA FILTRADA DE 10 LITROS (MONITOR “MULTIFILTRATE”)"}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 3 2183556 KIT 4 “MULTIFILTRATE”"}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 4 2230144\tKIT 8 “MULTIFILTRATE”"}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 5 2183552 SOLUCIÓN “MULTIBIC 2K”"}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 6 2183553 SOLUCIÓN “MULTIBIC 4K”"}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 7 2183554\tBOLSA FILTRADA DE 10 LITROS (MONITOR “PRISMAFLEX”)"}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 8 2232482 SET PRISMA “ST 150”"}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 9 2232484 SET PRISMAFLEX ST60"}
+{"cat": "511917", "prod": "51191704", "t": "Soluciones multielectrolíticas 10\t2232486\tSET PRISMA HF 1000"}
+{"cat": "511027", "prod": "51102722", "t": "Geles o soluciones tópicas de yodo 1 2628200 GAMAGLOBULINA ANTI-RHO(D) 100000815"}
+{"cat": "511421", "prod": "51142145", "t": "Adalimumab 2 2621100 DENOSUMAB 60\r\nMG/ML 100004663 "}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias 3 2623200 FILGRASTIM BIOSIMILAR 300 MCG/ML 100000635 "}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias 4 2626070 EVOLOCUMAB FA 140 MG/1 ML SOL. "}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias 2629000 100003645 TOCILIZUMAB 162 MG/0.9 ML"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias 2629099 100006357 USTEKINUMAB JP 90MG/ML SC"}
+{"cat": "511816", "prod": "51181604", "t": "Tirotropina 2628660 100006339 TIROTROPINA"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias 2626410 100004807 MEPOLIZUMAB 100 JP"}
+{"cat": "781118", "prod": "78111808", "t": "Arriendo de vehículos Arriendo de camioneta pick up, de acuerdo a los requerimientos indicados en punto N°4 de las Bases Técnicas."}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales “CONSULTORÍA SOCIAL\r\nPARA OBRAS DEL PROGRAMA DE\r\nPAVIMENTACIÓN PARTICIPATIVA LLAMADO\r\nN°34, PROVINCIA DE ARAUCO”."}
+{"cat": "251015", "prod": "25101502", "t": "Autobuses LA MUNICIPALIDAD DE RAUCO, REQUIERE ADQUIRIR 1 BUS DE TRANSPORTE URBANO/INTERURBANO DE PASAJEROS, SEGUN DCOUMENTACIÓN ADJUNTA"}
+{"cat": "101000", "prod": "101101001", "t": "Licitación Pública de Obra Licitación Pública de Obra"}
+{"cat": "432315", "prod": "43231513", "t": "Paquetes de software para oficinas contratar un proyecto tecnológico integral para implementar, migrar, integrar, poner en marcha, mantener y soportar una solución de gestión municipal (ERP), destinada al correcto cumplimiento de las funciones de gobierno local."}
+{"cat": "432321", "prod": "43232107", "t": "Software de edición y creación de páginas Web contratación del “SITIO WEB MUNICIPAL CON SOPORTE Y MANTENCION CONTINUA, MUNICIPALIDAD DE HUALPÉN”, para lo cual se deberá considerar un plazo de Desarrollo y Rediseño WEB de 30 días corridos y un plazo de Soporte y Mantención Integral de 24 meses."}
+{"cat": "432115", "prod": "43211503", "t": "Notebook, laptop o computador portátil excepto Tablet PC SERVICIO DE ARRIENDO CON OPCIÓN DE COMPRA DE NOTEBOOKS PARA EL PROGRAMA PARA LARECUPERACIÓN DE TERRITORIOS METROPOLITANOS DEL GOBIERNO REGIONAL METROPOLITANO. Ver archivo adjunto (R.e.3517)(14-12-2026)_Aprueba Bases Arriendo Notebook.pdf"}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia SERVICIO DE VIGILANCIA PARA LAS OFICINAS DE LA REGIÓN DE MAGALLANES (EDIFICIO INSTITUCIONAL, OF. DE PUERTO NATALES Y OF. DE PORVENIR) POR UN PERIODO DE 4 AÑOS DESDE EL 01 DE FEBRERO DE 2027 AL 31 DE ENERO DE 2031"}
+{"cat": "422516", "prod": "42251608", "t": "Bandas para ejercicios de resistencia, masilla o tubos para rehabilitación o terapia 222-0908\tPrendas Compresivas Pacientes Gran quemado ( segun indicación medica ,receta )"}
+{"cat": "422516", "prod": "42251608", "t": "Bandas para ejercicios de resistencia, masilla o tubos para rehabilitación o terapia 056-1685\tVálvula Espiratoria PEP Medidas\r\nLargo 13 cm\r\nDiámetro 4 cm\r\nPeso 37 gr\r\nDatos de rendimiento\r\nResolución 2 cm H2O\r\nPrecisión ±1 cm H2O\r\nReproducibilidad ±0,5 cm H2O\r\nRango de Medición 5 – 41 cm H2O\r\nMateriales\r\nCuerpo principal Acrílico resisten"}
+{"cat": "422516", "prod": "42251608", "t": "Bandas para ejercicios de resistencia, masilla o tubos para rehabilitación o terapia 346-0480 \tTermoplastico reciclado de alta calidad ref  (resistencia a las huellas dactilares , estiramiento y baja caída No perforada. Grosor: 3,2 mm.Tamaño: 45 x 60 y 60 x 90 ecoorfit"}
+{"cat": "422516", "prod": "42251608", "t": "Bandas para ejercicios de resistencia, masilla o tubos para rehabilitación o terapia 346-0479\tTermoplastico reciclado de alta calidad ref  (resistencia a las huellas dactilares , estiramiento y baja caída Miniperforada. Grosor: 2,4 mm.Tamaño: 45 x 60 y 60 x 90 ecoorfit"}
+{"cat": "422516", "prod": "42251608", "t": "Bandas para ejercicios de resistencia, masilla o tubos para rehabilitación o terapia 035-0443\tCOLORANTE solo color  AZUL de alimentos (colorante de pastelería inocuo para los pacientes)"}
+{"cat": "422516", "prod": "42251608", "t": "Bandas para ejercicios de resistencia, masilla o tubos para rehabilitación o terapia Válvula de fonación con puerto de oxígeno ,Válvula compatible con conectores respiratorios macho convencionales de 15mm, envase individual, estéril, libre de látex.\r\nDispositivo que se instale sobre la cánula de traqueostomía, la válvula debe desviar el f"}
+{"cat": "422516", "prod": "42251608", "t": "Bandas para ejercicios de resistencia, masilla o tubos para rehabilitación o terapia 346-0470\tORTESIS CTLSO S-M-L"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales REPOSICIÓN PUENTE PUYEHUE, LASTARRIA, COMUNA DE GORBEA"}
+{"cat": "721315", "prod": "72131502", "t": "Construcción de casas NORMALIZACION ELECTRICA POSTA DE SALUD RURAL LAS MERCEDES, TALCA\r\nCódigo INI 07101300130\r\n"}
+{"cat": "811120", "prod": "81112005", "t": "Servicios de digitalización de documentos Contratación del servicio de tarjado de documentación para la Superintendencia de Educación, con el objeto de dar un correcto tratamiento de la información personal y/o sensible, que se encuentre en poder del Servicio, en aquellos casos en que esta deba s"}
+{"cat": "102000", "prod": "102101001", "t": "Licitación Pública de Consultoria Licitación Pública de Consultoria"}
+{"cat": "811015", "prod": "81101505", "t": "Ingeniería estructural SERVICIO DE CONSULTORÍA PARA LA EVALUACIÓN, DIAGNÓSTICO Y PROYECTO DE REFORZAMIENTO ESTRUCTURAL EDIFICIO EX-HOGAR DE CRISTO."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CONSTRUCCIÓN CENTRO INFANTOJUVENIL DE NEURODIVERGENCIA, EL CARMEN"}
+{"cat": "421918", "prod": "42191810", "t": "Colchones o accesorios de cuidado del paciente Convenio de suministro de colchones antiescaras para el SSMO"}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia Servicio de vigilancia"}
+{"cat": "423115", "prod": "42311527", "t": "Vendajes de película transparente 318010011\tPELICULA PROTECTORA PIEL SACHET 1-3 ML, ESTERIL"}
+{"cat": "422215", "prod": "42221503", "t": "Catéteres venosos centrales 305060028\t CATETER PERIFERICO DE LINEA MEDIA 3 FR UN LUMEN 20 CMS DE LONGITUD APROXIMADAMENTE (MIDLINE)"}
+{"cat": "422215", "prod": "42221503", "t": "Catéteres venosos centrales 305060029\t CATETER PERIFERICO DE LINEA MEDIA 4 FR DOS LUMENES 20 CMS DE LONGITUD APROXIMADAMENTE (MIDLINE)"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios CONTRATACIÓN DE SERVICIO DE ASEO GENERAL Y LIMPIEZA PARA EL HOSPITAL DR. EXEQUIEL GONZÁLEZ CORTÉS"}
+{"cat": "151015", "prod": "15101505", "t": "Diesel Línea N°1: Calefacción (diésel a granel)"}
+{"cat": "151015", "prod": "15101505", "t": "Diesel Línea N°2: Bidones generadores"}
+{"cat": "512015", "prod": "51201515", "t": "Sirolimus SIROLIMUS 1 MG/ML SOL ORAL FRA 60A100 ML; 100006298"}
+{"cat": "511720", "prod": "51172003", "t": "Ursodiol ACIDO URSODEOXICOLICO 250MG CP/CM/CM REC; 100000030"}
+{"cat": "411158", "prod": "41115830", "t": "Analizadores de glucosa CINTA PARA DETERMINACIÓN DE GLICEMIA CAPILAR (valor unitario neto). \r\nVER ARTÍCULO N°47: ESPECIFICACIONES TÉCNICAS Y DEMANDA ESTIMADA"}
+{"cat": "811416", "prod": "81141604", "t": "Servicios de transporte SERVICIO DE OPERADOR LOGÍSTICO PARA PRODUCTOS FARMACÉUTICOS DE LOS CENTROS DE SALUD DE LA CORPORACIÓN DE EDUCACIÓN Y SALUD DE LAS CONDES"}
+{"cat": "801116", "prod": "80111606", "t": "Personal médico temporal 1\t1801001\tGastroduodenoscopía (incluye esofagoscopía)"}
+{"cat": "801116", "prod": "80111606", "t": "Personal médico temporal 2\t1801045\tPolipos rectales, rectosigmoideos o de colon trat. Completo por resección endoscópica (incluye código 18-01-004 al18-01-007 según corresponda)."}
+{"cat": "801116", "prod": "80111606", "t": "Personal médico temporal 3\t1801006\tColonoscopía larga (incluye sigmoidoscopía y colonoscopía izquierda)"}
+{"cat": "251015", "prod": "25101502", "t": "Autobuses Bus interurbano tipo pullman, chasis configuracion 4x2, segun especificaciones adjuntas"}
+{"cat": "251015", "prod": "25101502", "t": "Autobuses Bus interurbano tipo pullman, chasis configuracion 6x2, segun especificaciones adjuntas"}
+{"cat": "801116", "prod": "80111618", "t": "Servicios temporales de construcción CONSTRUCCIÓN MEDIA CANCHA Y ÁREA VERDE VILLA NAPOLI, VILLA ALEGRE"}
+{"cat": "801116", "prod": "80111618", "t": "Servicios temporales de construcción “CONSTRUCCIÓN E INSTALACIÓN SEÑALETICAS Y REDUCTORES DE VELOCIDAD, VILLA ALEGRE.”"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 1: 17 OH PROGESTERONA"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 2: ALDOSTERONA"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 3: ANDROSTENEDIONA"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 4: ANTI-IA2"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 5: ANTI-GAD65"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 6: ANTI-ICA"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 7: IGF-BP3"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 8: IGF 1"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 9: ANTI-IAA"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 10: TESTOSTERONA LIBRE"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 11: RENINA"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 12: CALCITONINA"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 13: SOLUCIÓN PARA CHEQUEO DE LUMINISCENCIA"}
+{"cat": "411158", "prod": "41115808", "t": "Accesorios o suministros de analizadores químicos PRODUCTO 14: CUBETAS O MÓDULOS DE REACCIÓN"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 15: SOLUCIÓN DE LUMINISCENCIA"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 16: CONCENTRADO DE LAVADO"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos PRODUCTO 17: SOLUCIÓN DE LAVADO DE COMPONENTES INTERNOS"}
+{"cat": "411158", "prod": "41115807", "t": "Analizadores químicos CONVENIO DE SUMINISTRO DE INSUMOS Y REACTIVOS PARA ANALISIS DE EXAMENES DE QUÍMICA CLÍNICA JUNTO CON LA INSTALACIÓN DEL SISTEMA INFORMÁTICO DEL LABORATORIO, Según Bases y Anexos Adjuntos."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles MEJORAMIENTO ESPACIO PUBLICO VILLA LAS ACACIAS, SAN FELIPE"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles SE REQUIERE LA CONSTRUCCION DE CIERRE PERIMETRAL CEMENTERIO MUNICIPAL COSTADO ESQUINA NORPONIENTE, CIERRO EN BASE A POSTE REJA 3D Y REJA 3D VERDE GALVANIZADA, CONFORMADO CON MUROS DE CONTENCION"}
+{"cat": "801016", "prod": "80101604", "t": "Asesorías en gestión de proyectos Servicios profesionales de Asesoría Técnica y Administrativa para el proyecto denominado “Conservación de Vías Urbanas, Región de Antofagasta 2025-2035” 1° Etapa, Código BIP. N°40076107-0."}

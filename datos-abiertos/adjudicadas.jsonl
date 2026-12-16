@@ -8307,3 +8307,55 @@
 {"codigo": "2595-131-LE26", "fecha": "2026-12-14", "oferentes": 2, "tipo": "LE", "clases": ["221016"], "organismo": "I MUNICIPALIDAD DE PARRAL", "region": "Región del Maule"}
 {"codigo": "3303-12-LP26", "fecha": "2026-12-11", "oferentes": 4, "tipo": "LP", "clases": ["721317"], "organismo": "I MUNICIPALIDAD DE TUCAPEL", "region": "Región del Biobío"}
 {"codigo": "4587-28-LE26", "fecha": "2026-12-14", "oferentes": 14, "tipo": "LE", "clases": ["421719", "511217", "511218", "511418", "511420", "511421", "511517", "511815", "511817", "511915"], "organismo": "I MUNICIPALIDAD DE CABILDO", "region": "Región de Valparaíso"}
+{"codigo": "2943-17-LP26", "fecha": "2026-12-15", "oferentes": 6, "tipo": "LP", "clases": ["721317"], "organismo": "I MUNICIPALIDAD DE SAN PABLO", "region": "Región de los Lagos"}
+{"codigo": "1233613-83-LE26", "fecha": "2026-12-14", "oferentes": 8, "tipo": "LE", "clases": ["521615"], "organismo": "Servicio Local de Educación Pública Magallanes", "region": "Región de Magallanes y de la Antártica"}
+{"codigo": "3253-111-LP26", "fecha": "2026-12-15", "oferentes": 2, "tipo": "LP", "clases": ["811118"], "organismo": "I MUNICIPALIDAD DE PELLUHUE", "region": "Región del Maule"}
+{"codigo": "837-105-LE26", "fecha": "2026-12-14", "oferentes": 2, "tipo": "LE", "clases": ["251725"], "organismo": "SERVICIO MEDICO LEGAL", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2080-255-LR26", "fecha": "2026-12-11", "oferentes": 7, "tipo": "LR", "clases": ["422955"], "organismo": "SERVICIO DE SALUD DEL LIBERTADOR B O'HIGGINS HOSPITAL REG RANCAGUA", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "658-8-LP26", "fecha": "2026-12-15", "oferentes": 2, "tipo": "LP", "clases": ["931515"], "organismo": "SUBSECRETARIA DEL MINISTERIO DE LA VIVIENDA Y URBANISMO", "region": "Región de Coquimbo"}
+{"codigo": "732-18-LP26", "fecha": "2026-12-14", "oferentes": 6, "tipo": "LP", "clases": ["761115"], "organismo": "SUBSECRETARIA DEL MINISTERIO DE MINERIA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2308-101-LP26", "fecha": "2026-12-10", "oferentes": 11, "tipo": "LP", "clases": ["721317"], "organismo": "I MUNICIPALIDAD DE OSORNO", "region": "Región de los Lagos"}
+{"codigo": "45-58-LE26", "fecha": "2026-12-14", "oferentes": 3, "tipo": "LE", "clases": ["731715"], "organismo": "SERVICIO NACIONAL DE CAPACITACION Y EMPLEO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1274285-58-LE26", "fecha": "2026-11-30", "oferentes": 8, "tipo": "LE", "clases": ["321016", "432018"], "organismo": "CORPORACION MUNICIPAL DE EDUCACION Y SALUD DE SAN BERNARDO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1057532-102-LP26", "fecha": "2026-12-11", "oferentes": 6, "tipo": "LP", "clases": ["421922", "422115"], "organismo": "SERVICIO DE SALUD OSORNO", "region": "Región de los Lagos"}
+{"codigo": "1261592-69-LE26", "fecha": "2026-12-14", "oferentes": 10, "tipo": "LE", "clases": ["601410"], "organismo": "CORP MUNICIPAL DE DESARROLLO SOCIAL DE A", "region": "Región de Antofagasta"}
+{"codigo": "3017-75-LE26", "fecha": "2026-12-11", "oferentes": 6, "tipo": "LE", "clases": ["111017", "111116", "111117", "111216", "111515", "111621", "231715", "251744", "271129", "301022", "301025", "301116", "301216", "301715", "311615", "311616", "311623", "311632", "312016", "312115", "312118", "861315"], "organismo": "I MUNICIPALIDAD DE LOTA", "region": "Región del Biobío"}
+{"codigo": "2308-83-R126", "fecha": "2026-12-03", "oferentes": 5, "tipo": "LP", "clases": ["201116", "241015"], "organismo": "I MUNICIPALIDAD DE OSORNO", "region": "Región de los Lagos"}
+{"codigo": "4777-32-LE26", "fecha": "2026-12-14", "oferentes": 1, "tipo": "LE", "clases": ["461615"], "organismo": "I MUNICIPALIDAD DE LA UNION", "region": "Región de Los Ríos"}
+{"codigo": "1057049-356-LE26", "fecha": "2026-12-11", "oferentes": 4, "tipo": "LE", "clases": ["461815", "461816"], "organismo": "SERV SALUD METROPOLITANO CENTRAL HOSPITAL CLINICO SAN BORJA ARRIARAN", "region": "Región Metropolitana de Santiago"}
+{"codigo": "5083-2-LP26", "fecha": "2026-12-11", "oferentes": 5, "tipo": "LP", "clases": ["422942"], "organismo": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE CURICO", "region": "Región del Maule"}
+{"codigo": "1375761-43-LR26", "fecha": "2026-12-14", "oferentes": 49, "tipo": "LR", "clases": ["781118"], "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA VALLE DIGUILLÍN", "region": "Región del Ñuble"}
+{"codigo": "1026727-15-LE26", "fecha": "2026-12-14", "oferentes": 1, "tipo": "LE", "clases": ["251738"], "organismo": "CENTRO DE FORMACION TECNICA DE LA REGION DE TARAPACA", "region": "Región de Tarapacá"}
+{"codigo": "229-125-R226", "fecha": "2026-12-10", "oferentes": 4, "tipo": "LE", "clases": ["251721", "312015", "312415", "421316", "421436", "461815", "531021", "531316"], "organismo": "I MUNICIPALIDAD DE COIHUECO", "region": "Región del Ñuble"}
+{"codigo": "3890-257-L126", "fecha": "2026-12-02", "oferentes": 6, "tipo": "L1", "clases": ["432115"], "organismo": "I MUNICIPALIDAD DE FREIRE", "region": "Región de la Araucanía"}
+{"codigo": "2381-80-LE26", "fecha": "2026-12-14", "oferentes": 2, "tipo": "LE", "clases": ["261424"], "organismo": "I MUNICIPALIDAD DE COPIAPO", "region": "Región de Atacama"}
+{"codigo": "761391-177-L126", "fecha": "2026-12-15", "oferentes": 1, "tipo": "L1", "clases": ["861116"], "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "885-98-LP26", "fecha": "2026-12-11", "oferentes": 9, "tipo": "LP", "clases": ["432115"], "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2656-103-LE26", "fecha": "2026-12-10", "oferentes": 3, "tipo": "LE", "clases": ["312422"], "organismo": "I MUNICIPALIDAD DE TOME", "region": "Región del Biobío"}
+{"codigo": "3730-126-L126", "fecha": "2026-12-15", "oferentes": 2, "tipo": "L1", "clases": ["901516"], "organismo": "I MUNICIPALIDAD DE CHIMBARONGO", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "5251-104-LE26", "fecha": "2026-12-11", "oferentes": 4, "tipo": "LE", "clases": ["561015"], "organismo": "UNIVERSIDAD TECNOLOGICA METROPOLITANA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "3047-68-LE26", "fecha": "2026-12-15", "oferentes": 3, "tipo": "LE", "clases": ["731521"], "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA", "region": "Región de Valparaíso"}
+{"codigo": "3328-115-LP26", "fecha": "2026-12-15", "oferentes": 2, "tipo": "LP", "clases": ["421424", "422815"], "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2381-46-LE26", "fecha": "2026-11-24", "oferentes": 2, "tipo": "LE", "clases": ["432323"], "organismo": "I MUNICIPALIDAD DE COPIAPO", "region": "Región de Atacama"}
+{"codigo": "3871-26-LE26", "fecha": "2026-12-10", "oferentes": 25, "tipo": "LE", "clases": ["421719"], "organismo": "I MUNICIPALIDAD DE PEMUCO", "region": "Región del Ñuble"}
+{"codigo": "1305504-25-LE26", "fecha": "2026-12-14", "oferentes": 2, "tipo": "LE", "clases": ["301317"], "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE ANDALIÉN COSTA", "region": "Región del Biobío"}
+{"codigo": "547640-21-L126", "fecha": "2026-12-11", "oferentes": 4, "tipo": "L1", "clases": ["801116"], "organismo": "I MUNICIPALIDAD DE VILLA ALEGRE", "region": "Región del Maule"}
+{"codigo": "1057774-16-L126", "fecha": "2026-12-15", "oferentes": 4, "tipo": "L1", "clases": ["422018", "422720"], "organismo": "SERVICIO DE SALUD ANTOFAGASTA HOSPITAL M", "region": "Región de Antofagasta"}
+{"codigo": "1172445-11-LE26", "fecha": "2026-12-09", "oferentes": 1, "tipo": "LE", "clases": ["861115"], "organismo": "SERVICIO LOCAL DE EDUCACION PÚBLICA DE ATACAMA", "region": "Región de Atacama"}
+{"codigo": "4463-23-LE26", "fecha": "2026-12-14", "oferentes": 8, "tipo": "LE", "clases": ["121622", "511216", "511416", "511420", "511518"], "organismo": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE CURICO", "region": "Región del Maule"}
+{"codigo": "4463-22-LE26", "fecha": "2026-12-14", "oferentes": 16, "tipo": "LE", "clases": ["511015", "511217", "511416", "511419", "511421", "512015"], "organismo": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE CURICO", "region": "Región del Maule"}
+{"codigo": "2446-322-LE26", "fecha": "2026-12-11", "oferentes": 6, "tipo": "LE", "clases": ["411118"], "organismo": "I MUNICIPALIDAD DE COQUIMBO", "region": "Región de Coquimbo"}
+{"codigo": "3567-50-LE26", "fecha": "2026-12-11", "oferentes": 3, "tipo": "LE", "clases": ["901016"], "organismo": "I MUNICIPALIDAD DE FLORIDA", "region": "Región del Biobío"}
+{"codigo": "3784-83-LE26", "fecha": "2026-12-14", "oferentes": 6, "tipo": "LE", "clases": ["931316"], "organismo": "I MUNICIPALIDAD DE COELEMU", "region": "Región del Ñuble"}
+{"codigo": "3179-56-LE26", "fecha": "2026-12-07", "oferentes": 3, "tipo": "LE", "clases": ["531027"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región Metropolitana de Santiago"}
+{"codigo": "998-44-LP26", "fecha": "2026-12-14", "oferentes": 7, "tipo": "LP", "clases": ["921015"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región del Biobío"}
+{"codigo": "1469-410-L126", "fecha": "2026-12-15", "oferentes": 3, "tipo": "L1", "clases": ["432226"], "organismo": "UNIVERSIDAD DE TALCA", "region": "Región del Maule"}
+{"codigo": "4314-48-LE26", "fecha": "2026-12-14", "oferentes": 5, "tipo": "LE", "clases": ["501929"], "organismo": "Ilustre Municipalidad de Curepto", "region": "Región del Maule"}
+{"codigo": "3206-43-LE26", "fecha": "2026-12-14", "oferentes": 2, "tipo": "LE", "clases": ["601410"], "organismo": "I MUNICIPALIDAD DE SAN RAFAEL", "region": "Región del Maule"}
+{"codigo": "643-49-LE26", "fecha": "2026-12-14", "oferentes": 4, "tipo": "LE", "clases": ["201219", "521615"], "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION V REGION", "region": "Región de Valparaíso"}
+{"codigo": "643-48-LE26", "fecha": "2026-12-14", "oferentes": 3, "tipo": "LE", "clases": ["721016"], "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION V REGION", "region": "Región de Valparaíso"}
+{"codigo": "2490-84-LR26", "fecha": "2026-12-14", "oferentes": 5, "tipo": "LR", "clases": ["461716"], "organismo": "I MUNICIPALIDAD DE PROVIDENCIA", "region": "Región Metropolitana de Santiago"}
+{"codigo": "3253-122-LE26", "fecha": "2026-12-14", "oferentes": 3, "tipo": "LE", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE PELLUHUE", "region": "Región del Maule"}
+{"codigo": "1469-421-L126", "fecha": "2026-12-15", "oferentes": 1, "tipo": "L1", "clases": ["461716"], "organismo": "UNIVERSIDAD DE TALCA", "region": "Región del Maule"}
+{"codigo": "624-28-LE26", "fecha": "2026-12-14", "oferentes": 7, "tipo": "LE", "clases": ["801015"], "organismo": "GOBIERNO REGIONAL IV REGION COQUIMBO", "region": "Región de Coquimbo"}
+{"codigo": "1895-31-LP26", "fecha": "2026-12-14", "oferentes": 4, "tipo": "LP", "clases": ["301036"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de los Lagos"}

@@ -60317,3 +60317,512 @@
 {"cat": "391116", "prod": "39111603", "t": "Alumbrado público Linea 2: \r\nINSTALACIÓN LUMINARIAS TIPO CORONA PARA LA COMUNA DE CERRILLOS."}
 {"cat": "391116", "prod": "39111603", "t": "Alumbrado público Linea 3:INSTALACIÓN DE NUEVO ALUMBRADO PÚBLICO SECTORES COMPRENDIDO EN CALLE LO ERRAZURIZ, CALLE EL MIRADOR Y CALLE DON ORIONE, COMUNA DE CERRILLOS."}
 {"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Se requiere realizar el mejoramiento Cancha de Pasto Sintético Independienet paillihue en Comuna de Los Ángeles."}
+{"cat": "831018", "prod": "83101807", "t": "Subestaciones eléctricas Listado de Materiales para Seccionamiento de Red de Baja Tensión e Instalación de Subestación Trifásica de 45kva en Isla Mocha."}
+{"cat": "531029", "prod": "53102902", "t": "Prendas de deporte y buzos de hombre BUZO DEPORTIVO E.E., SEGUN ESPECIFICACIONES TECNICAS"}
+{"cat": "531029", "prod": "53102902", "t": "Prendas de deporte y buzos de hombre CASACA SOFT SHELL E.E., SEGUN ESPECIFICACIONES TECNICAS"}
+{"cat": "531026", "prod": "53102602", "t": "Pijamas, camisones y batas para hombre BATA DE BAÑO AZUL"}
+{"cat": "531023", "prod": "53102303", "t": "Calzoncillos bóxer o calzones tipo pantaletas BOXER BLANCO"}
+{"cat": "531024", "prod": "53102402", "t": "Calcetines CALCETÍN CLIMA TEMPLADO AZUL"}
+{"cat": "531024", "prod": "53102402", "t": "Calcetines CALCETÍN CLIMA TEMPLADO FOLIANGE GREEN"}
+{"cat": "531024", "prod": "53102402", "t": "Calcetines CALCETÍN DE HILO AZUL"}
+{"cat": "531023", "prod": "53102303", "t": "Calzoncillos bóxer o calzones tipo pantaletas CALZÓN BLANCO"}
+{"cat": "531016", "prod": "53101602", "t": "Camisas de hombre CAMISA CELESTE MANGA CORTA"}
+{"cat": "531016", "prod": "53101602", "t": "Camisas de hombre CAMISA CELESTE MANGA LARGA"}
+{"cat": "531023", "prod": "53102301", "t": "Camisetas CAMISETA POLO BLANCA"}
+{"cat": "531023", "prod": "53102301", "t": "Camisetas CAMISEA POLO FOLIAGE GREEN"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares DISTINTIVO BORDADO CONDOR EGRESADO E.E. SERV. GRIS VERDOSO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares DISTINTIVO BORDADO CONDOR EGRESADO E.E. GRIS VERDOSO\t"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares DISTINTIVO BORDADO ESCALAFON GRIS VERDOSO P.C.P."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares DISTINTIVO GABARDINA AZUL ALUMNO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares DISTINTIVO VELOUR AZUL ALUMNO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares ELASTICO NEGRO PARA GORRA FEMENINA"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares ESCUDETE BORDADO DORADO GORRA AZUL FEMENINA SS.OO. GRAL"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares ESCUDETE BORDADO DORADO GORRA AZUL MASCULINO SS.OO."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares ESCUDETE BORDADO DORADO GORRA AZUL MASCULINO SS.OO. GRAL"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares ESCUDETE BORDADO GORRO QUEPIS P.C.P. GRIS VERDOSO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares ESCUDETE BORDADO GORRO QUEPIS SS.OO. GRIS VERDOSO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares ESCUDETE BORDADO PLATEADO PARA GORRA AZUL MASCULINO SS.OO."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares ESTRELLA BORDADA AZUL"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares ESTRELLA BORDADA DORADA"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares GALON AZUL DE 16 MM."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares GALON DORADO DE 16 MM."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares GALON DORADO DE 45 MM."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares GRADO FRONTAL GRIS VERDOSO P.C.P."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares GRADO GABARDINA GRIS VERDOSO SS.OO."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares JINETA GABARDINA AZUL P.C.P."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares LAUREL BORDADO DORADO PARA SOLAPA"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares LAUREL BORDADO PLATEADO PARA SOLAPA"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares LAUREL BORDADO DOBLE PARA GORRA FEMENINA "}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares LAUREL BORDADO SIMPLE PARA GORRA FEMENINA"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PARCHE BORDADO APELLIDO GRIS VERDOSO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PARCHE BORDADO APELLIDO PARA BUZO DE VUELO CON VELCRO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PARCHE PVC BANDERA NACIONAL GRIS VERDOSO CON VELCRO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PARCHE PVC ESCUDO UNIDAD GRIS VERDOSO CON VELCRO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PARCHE PVC FACH GRIS VERDOSO CON VELCRO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PARCHE BORDADO FUERZA AEREA DE CHILE GRIS VERDOSO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PARCHE PVC GRUPO SANGUINEO GRIS VERDOSO CON VELCRO"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PIOCHA BORDADA ESCALAFON GRIS VERDOSO SS.OO."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PRESILLA GABARDINA AZUL E.E."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PRESILLA GABARDINA AZUL SS.OO."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PRESILLA GABARDINA AZUL SS.OO. GENERAL"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PRESILLA GABARDINA GRIS VERDOSO PARKA H2O"}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares PRESILLA IMPERMEABLE AZUL E.E."}
+{"cat": "531027", "prod": "53102701", "t": "Uniformes Militares JINETA GABARDINA GRIS VERDOSO P.C.P."}
+{"cat": "311615", "prod": "31161504", "t": "Tornillos para metales Se requiere cotizar totalidad de insumos descritos en documento adjunto denominado \"Licitación Simplificada\"."}
+{"cat": "931316", "prod": "93131608", "t": "Servicios de suministro de alimentos El servicio de alimentación consiste en desayuno, almuerzo y una colación fría. El servicio debe entregarse en la comuna de Santa Juana, Octava región. Las Escuelas de Verano del Servicio de Salud de Talcahuano corresponden a proceso de educación integral"}
+{"cat": "721016", "prod": "72101607", "t": "Instalación o reparación de paredes SERVICIO MEJORAMIENTO DEPENDENCIAS INTERIORES DEL CESFAM PADRE HURTADO."}
+{"cat": "801015", "prod": "80101507", "t": "Asesorías Informáticas CONTRATACIÓN DE SERVICIOS TÉCNICOS PROFESIONALES DE APOYO INFORMÁTICO PARA LA ILUSTRE MUNICIPALIDAD DE PENCAHUE"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos SERVICIO DE DESAYUNO DE RECONOCIMIENTO SIMCE PARA\r\nALUMNOS DE ESTABLECIMIENTOS\r\nDEPENDIENTES DE LA CORPORACIÓN\r\nDE EDUCACIÓN Y SALUD DE LAS\r\nCONDES"}
+{"cat": "261116", "prod": "26111601", "t": "Generadores diesel GRUPO ELECTROGENO DIESEL 100 KVA (PRIME), SEGUN ANEXO ADM., ESP. TECNICA  ADJUNTOS, DECRETO ALCALDICIO N° 2418 DE FECHA 17/12/2026"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados TRASLADO DE PACIENTES DE LA COMUNA DE RETIRO A CLINICA DE DIALISIS DE LA COMUNA DE PARRAL."}
+{"cat": "421922", "prod": "42192207", "t": "Camillas de paciente o accesorios de camilla CAMILLA DE TRANSPORTE"}
+{"cat": "861315", "prod": "86131502", "t": "Pintura Pintura termoplástica blanca en sacos de 25 kg para demarcación vial según Manual de Señalización de Tránsito y bases/EETT; incluye despacho sin costo a Bodega Municipal (Juan Benítez Meza esq. Riquelme, Sector Feria). "}
+{"cat": "861315", "prod": "86131502", "t": "Pintura Microesfera de vidrio para demarcación vial termoplástica conforme a normativa y bases/EETT adjuntas; incluye despacho sin costo a Bodega Municipal (Juan Benítez Meza esq. Riquelme, Sector Feria)."}
+{"cat": "411142", "prod": "41114206", "t": "Eje de señalización demarcación vial blanca pintura termoplástica, segregación, limpieza,  en jornadas nocturnas y fines de semana; plazo máx. 7 días según EETT y presupuesto excluyente ($13.141.500 IVA incl.)."}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario BUZO DEPORTIVO AZUL"}
+{"cat": "531024", "prod": "53102402", "t": "Calcetines CALCETÍN DE GIMNASIA BLANCO"}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario CALZA DEPORTIVA FEMENINA"}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario CALZA DEPORTIVA MASCULINO"}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario GORRO JOCKEY DEPORTIVO INSTITUCIONAL"}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario SOSTEN DEPORTIVO BLANCO"}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario TRAJE DE BAÑO FEMENINO"}
+{"cat": "911117", "prod": "91111703", "t": "Vestuario TRAJE DE BAÑO MASCULINO"}
+{"cat": "561015", "prod": "56101504", "t": "Sillas Sillas giratorias de oficina para uso intensivo. "}
+{"cat": "561015", "prod": "56101504", "t": "Sillas Sillas ergonómicas para funcionarios con patologías lumbares y/o de cadera."}
+{"cat": "302016", "prod": "30201601", "t": "Casas VIVIENDA PREFABRICADA TIPO KIT DE MADERA DE 36 METROS CUADRADOS CON TECHUMBRE A DOS AGUAS INCLUYE CARGA TRANSPORTE Y DESCARGA SIN INSTALACION NI MONTAJE SEGUN ESPECIFICACIONES TECNICAS."}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi 6 VAN 12 pasajeros, SERVICIO TRASLADO DE FUNCIONARIOS DE SALUD. De Enero a Abril 2027, (4 meses) 44 Horas"}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi 5 SUV ó SEDAN, SERVICIO TRASLADO DE FUNCIONARIOS DE SALUD. De Enero a Abril 2027, (4 meses) 44 Horas"}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi 2 VEHÍCULO SUV/SEDAN, SERVICIO TRASLADO FUNCIONARIOS DEL PROGRAMA DE CHILE CRECE CONTIGO. De Enero a Abril 2027, (4 meses) 44 Horas cada uno."}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi 2 VEHÍCULO SUV/SEDAN SERVICIO TRASLADO DE FUNCIONARIOS DEL PROGRAMA FOFAR. De Enero a Abril 2027, (4 meses) 44 Horas"}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi 2 VEHÍCULOS SUV/SEDAN, SERVICIO TRASLADO DE FUNCIONARIOS DEL PROGRAMA CUIDADOS PALIATIVOS DE ALIVIO DEL DOLOR. De Enero a Marzo 2027, (3 meses) 44 Horas"}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi 1 VEHÍCULO SUV/SEDAN, SERVICIO TRASLADO DE FUNCIONARIOS DEL PROGRAMA PASMI. De Enero a Marzo 2027, (3 meses) 22 Horas"}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi 1 VEHÍCULO SUV/SEDAN, SERVICIO TRASLADO DE FUNCIONARIOS DEL PROGRAMA ESTRATEGIAS DE SALUD BUCAL. De Enero a Abril 2027, (4 meses) 25 Horas."}
+{"cat": "781118", "prod": "78111804", "t": "Servicios de taxi 1 VEHÍCULO SUV/SEDAN, SERVICIO TRASLADO DE FUNCIONARIOS DE SALUD PROG. ACOMPAÑAMIENTO PSICOSOCIAL. De Enero a Marzo 2027, (3 meses) 22 Horas"}
+{"cat": "601017", "prod": "60101701", "t": "Libros de evaluación LINEA N°1 ESCUELA LO VALDIVIA. PRESUPUESTO DISPONIBLE $2.600.000"}
+{"cat": "601017", "prod": "60101701", "t": "Libros de evaluación LINEA N°2 ESCUELA MONSEÑOR ENRIQUE CORNEJO. PRESUPUESTO DISPONIBLE $4.700.000"}
+{"cat": "601017", "prod": "60101701", "t": "Libros de evaluación LINEA N°3 VILLA PRAT. PRESUPUESTO DISPONIBLE $5.000.000"}
+{"cat": "601017", "prod": "60101701", "t": "Libros de evaluación LINEA N°4 ESCUELA LA ISLA. PRESUPUESTO DISPONIBLE $7.800.000"}
+{"cat": "432121", "prod": "43212102", "t": "Impresoras de matriz de puntos Impresora 3D multimaterial, incluye accesorios, despacho, instalación, puesta en marcha, capacitación y garantía técnica"}
+{"cat": "451116", "prod": "45111603", "t": "Pantallas de proyección - 143 PANTALLAS PARA LA HABILITACIÓN DEL NUEVO HOSPITAL DE ANCUD.\r\n- 1 PANTALLA TIPO 2, 86\" CON SOPORTE MOVIL INCLUIDO PARA AUDITORIO.\r\n- 144 SOPORTES PARA MONTAJE.\r\n- 1 EQUIPO DE AUTIO PORTABLE.\r\nVER ESPECIFICACIONES TÉCNICAS DEL FORMULARIO N°1, ADJUNTO."}
+{"cat": "481017", "prod": "48101711", "t": "Dispensadores de agua embotellada Suministro de agua purificada en bidones mediante dispensadores, con contenedores para su almacenaje, para las oficinas de ProChile en la Región Metropolitana, bajo la modalidad de suministro. "}
+{"cat": "391016", "prod": "39101603", "t": "ampolletas solares SE REQUIERE LA ADQUISICIÓN DE DIVERSOS MATERIALES ELÉCTRICOS PARA REPOSICIÓN DE ALUMBRADO PÚBLICO, SEGÚN EETT ADJUNTAS"}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles VISCOSO CENTRIFUGO, PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS:  KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles BIELETA DE BARRA ESTABILIZADORA; PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS:  KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles PASTILLAS DE FRENO; PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS:  KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles SOPORTE DE CARDÁN; PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS:  KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "251720", "prod": "25172001", "t": "Sistemas de suspensión para automóviles KIT DE DISTRIBUCIÓN; PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS: KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "251740", "prod": "25174004", "t": "Refrigerante de motor BOMBA DE AGUA; PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS: KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "261016", "prod": "26101616", "t": "Motor neumático MOTOR DE PARTIDA 12V; PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS: KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "401615", "prod": "40161504", "t": "Filtros de aceite KIT DE FILTRO DE AIRE, COMBUSTIBLE, POLEN Y ACEITE; PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS: KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "251915", "prod": "25191513", "t": "Kit de mantenimiento de vehículo de soporte en tierra ALTERNADOR (ORIGINAL) 12V; PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS: KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "251717", "prod": "25171708", "t": "Freno de disco BALATAS DE FRENO; PARA USO: CAMIÓN MIGHTY HD-65; N° MOTOR: D4D6297090; N° CHASIS: KMFGA17PP70051756; AÑO: 2007    PATENTE: ZW1996."}
+{"cat": "251717", "prod": "25171714", "t": "Tambor de freno TAMBOR DE FRENO (2 DELANTEROS Y 2 TRASEROS); PARA USO: CAMIÓN MIGHTY HD-65; N° MOTOR: D4D6297090; N° CHASIS: KMFGA17PP70051756; AÑO: 2007    PATENTE: ZW1996."}
+{"cat": "251742", "prod": "25174213", "t": "Conjuntos de cilindro de dirección KIT CILINDRO DE FRENO (01 KIT DELANTERO IZQ., 01 KIT DELANTERO DERECHO, 01 KIT TRASERO IZQ., 01 KIT TRASERO DERECHO); PARA USO: CAMIÓN MIGHTY HD-65; N° MOTOR: D4D6297090; N° CHASIS: KMFGA17PP70051756; AÑO: 2007 PATENTE: ZW1996."}
+{"cat": "261120", "prod": "26112004", "t": "Kits de reparación del embrague KIT DE EMBRAGUE; PARA USO: CAMIÓN MIGHTY HD-65; N° MOTOR: D4D6297090; N° CHASIS: KMFGA17PP70051756; AÑO: 2007    PATENTE: ZW1996."}
+{"cat": "401615", "prod": "40161513", "t": "Filtros de combustible FILTRO COMBUSTIBLE (RACOR) 3195552701; PARA  USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577    N° MOTOR: D4GAGJ202677."}
+{"cat": "401615", "prod": "40161513", "t": "Filtros de combustible FILTRO COMBUSTIBLE 3196548700; PARA  USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577    N° MOTOR: D4GAGJ202677."}
+{"cat": "401615", "prod": "40161504", "t": "Filtros de aceite FILTRO DE ACEITE 2632552003; PARA  USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577    N° MOTOR: D4GAGJ202677."}
+{"cat": "251720", "prod": "25172001", "t": "Sistemas de suspensión para automóviles PASTILLA DE FRENO; PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "251720", "prod": "25172004", "t": "Amortiguadores para automóviles AMORTIGUADORES (02 DELANTEROS 02 TRASEROS); PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "271317", "prod": "27131707", "t": "Kits de reparación de cilindro neumático o sus componentes CILINDROS DE FRENO ( 08 IZQUIERDO 08 DERECHOS); PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "251717", "prod": "25171708", "t": "Freno de disco DISCOS DE FRENO; PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "261018", "prod": "26101809", "t": "Freno de motor FRENO DE MOTOR; PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "251726", "prod": "25172604", "t": "Espejos de vehículo JUEGOS DE PLUMILLAS 24M\"; PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "261117", "prod": "26111716", "t": "Batería de oxido de mercurio BATERIA 90 AMP 12 VOLT; PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "261118", "prod": "26111802", "t": "Correas de distribución de engranaje KIT CORREAS DE ACCESORIOS; PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "261017", "prod": "26101757", "t": "Accesorios de las bujías BUJIAS INCANDECENTES; PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "251717", "prod": "25171714", "t": "Tambor de freno TAMBOR DE FRENO (4 TRASEROS); PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "261120", "prod": "26112004", "t": "Kits de reparación del embrague KIT EMBRAGUE (DISCO, PRENSA, RODAMIENTO) PARA USO EN: HYUNDAI UNIVERSE LUXURY FD; AÑO 2014; N°CHASIS: KMJKG18NPDC910539 (ORIGINAL)"}
+{"cat": "251742", "prod": "25174213", "t": "Conjuntos de cilindro de dirección TERMINAL DE DIRECCIÓN CON HILO DERECHO E IZQUERDO; PARA USO EN: HYUNDAI UNIVERSE LUXURY FD; AÑO 2014; N°CHASIS: KMJKG18NPDC910539 (ORIGINAL)"}
+{"cat": "261117", "prod": "26111707", "t": "Baterías de plomo-ácido BATERÍA 200 AMP 12 VOLT; PARA USO EN: HYUNDAI UNIVERSE LUXURY FD; AÑO 2014; N°CHASIS: KMJKG18NPDC910539 (ORIGINAL)"}
+{"cat": "251720", "prod": "25172004", "t": "Amortiguadores para automóviles AMORTIGUADORES (4 DELANTEROS Y 8 TRASEROS); PARA USO EN: HYUNDAI UNIVERSE LUXURY FD; AÑO 2014; N°CHASIS: KMJKG18NPDC910539 (ORIGINAL)."}
+{"cat": "251720", "prod": "25172002", "t": "Sistemas de suspensión para camiones PULMON DE AIRE PARA SUSPENSIÓN NEUMATICA (MEMBRANAS DE GOMAS); PARA USO EN: HYUNDAI UNIVERSE LUXURY FD; AÑO 2014; N°CHASIS: KMJKG18NPDC910539 (ORIGINAL)."}
+{"cat": "401615", "prod": "40161505", "t": "Filtros de aire FILTRO DE AIRE; PARA USO EN: HYUNDAI UNIVERSE LUXURY FD; AÑO 2014; N°CHASIS: KMJKG18NPDC910539 (ORIGINAL)."}
+{"cat": "251717", "prod": "25171707", "t": "Freno de tambor TAMBORES DE FRENO (4 DELANTEROS Y 4 TRASEROS); PARA USO EN: HYUNDAI UNIVERSE LUXURY FD; AÑO 2014; N°CHASIS: KMJKG18NPDC910539 (ORIGINAL)."}
+{"cat": "401016", "prod": "40101602", "t": "Circuladores de aire CLIMATIZADOR (AIRE ACONDICIONADO 24 VOLT); PARA USO EN: HYUNDAI UNIVERSE LUXURY FD; AÑO 2014; N°CHASIS: KMJKG18NPDC910539 (ORIGINAL). "}
+{"cat": "251729", "prod": "25172901", "t": "Iluminación exterior para automóviles FOCOS OPTICOS DELANTEROS (2 LADO IZQUIERDO Y 2 LADO DERECHO); PARA USO EN: HYUNDAI UNIVERSE LUXURY FD; AÑO 2014; N°CHASIS: KMJKG18NPDC910539 (ORIGINAL). "}
+{"cat": "251915", "prod": "25191513", "t": "Kit de mantenimiento de vehículo de soporte en tierra MASA DELANTERA H1 SIN ABS; PARA USO: MINIBUS HYUNDAI NEW H-1 (MB-154, FC-063); N° MOTOR: D4BHA041902; N° CHASIS: KMLWA37HABU285648; AÑO: 2011."}
+{"cat": "271317", "prod": "27131704", "t": "Vástagos de pistón de cilindro neumático PISTON PUERTA PANTOGRAFICA 500 MM ROMA 370, GRAN MIRO, M2, ROMA 350 GII, S4 MASCARELLO; PARA USO: BUS MERCEDEZ BENZ; MODELO: 0500RS; N° MOTOR: 457908U1000636; N° CHASIS: 9BM634011GB002601, PATENTE: JHFT-97"}
+{"cat": "261120", "prod": "26112004", "t": "Kits de reparación del embrague KIT EMBRAGUE QUE INCLUYA PRENSA DE EMBRAGUE G240, DISCO DE EMBRAGUE (1 RESORTE) Y COLLARIN EMBRAGUE GO-210; PARA USO: BUS MERCEDEZ BENZ; MODELO: 0500RS; N° MOTOR: 457908U1000636; N° CHASIS: 9BM634011GB002601, PATENTE: JHFT-97"}
+{"cat": "261120", "prod": "26112004", "t": "Kits de reparación del embrague CILINDRO DE MANDO CAJA DE CAMBIO; PARA USO: BUS MERCEDEZ BENZ; MODELO: 0500RS; N° MOTOR: 457908U1000636; N° CHASIS: 9BM634011GB002601, PATENTE: JHFT-97"}
+{"cat": "401615", "prod": "40161505", "t": "Filtros de aire KIT DE FILTRO DE AIRE (01 PRIMARIO Y 01 SECUNDARIO); PARA USO: BUS MERCEDEZ BENZ; MODELO: 0500RS; N° MOTOR: 457908U1000636; N° CHASIS: 9BM634011GB002601, PATENTE: JHFT-97"}
+{"cat": "401615", "prod": "40161513", "t": "Filtros de combustible FILTRO DE COMBUSTIBLE (01 PRIMARIO Y 01 DECANTADOR DE AGUA); PARA USO: BUS MERCEDEZ BENZ; MODELO: 0500RS; N° MOTOR: 457908U1000636; N° CHASIS: 9BM634011GB002601, PATENTE: JHFT-97"}
+{"cat": "401615", "prod": "40161505", "t": "Filtros de aire FILTRO DE AIRE; PARA USO: HYUNDAI COUNTY 29DLX AÑO 2018; N° CHASIS: KMJHG17HPHC072577 N° MOTOR: D4GAGJ202677."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones Contratación de seguros para flota vehicular del departamento de salud municipal de Tirúa, año 2027, según bases adjuntas."}
+{"cat": "601210", "prod": "60121001", "t": "Pinturas Renovación de pintura en sus salas y pasillo;  y recambio de gradas antideslizante."}
+{"cat": "391118", "prod": "39111804", "t": "Casquillos de lámparas ADQUISICION DE EQUIPOS DE ILUMINACION PARA MANTENCION Y MEJORAMIENTO DE ILUMINACION POLIDEPORTIVO DE CURANIPE, SEGUN BASES TECNICAS Y ADMINISTRATIVAS."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones SEGUROS PARA VEHICULOS MUNICIPALES AÑO 2027, SEGUN BASES TECNICAS ADJUNTAS."}
+{"cat": "801116", "prod": "80111603", "t": "Personal temporal de producción SERVICIO DE PRODUCCION GENERAL VALLENAR RECIBE EL NUEVO AÑO 2027"}
+{"cat": "831217", "prod": "83121703", "t": "Servicios relacionados con Internet ADQUISICION, INSTALACION, CONFIGURACION Y PUESTA EN MARCHA EQUIPAMIENTO DE RED NUEVO EDIFICIO CONSISTORIAL, DE ACUERDO A ESPECIFICACIONES TECNICAS ADJUNTAS."}
+{"cat": "251317", "prod": "25131705", "t": "Aviones objetivo o de reconocimiento ADQUISICIÓN DE EQUIPAMIENTO, ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO"}
+{"cat": "391120", "prod": "39112001", "t": "Torre ligera Servicio de torre de observación para ser instalada en  Cerro Traruñez, fecha referencial hasta el 30 de abril de 2027."}
+{"cat": "391120", "prod": "39112001", "t": "Torre ligera Servicio de torre de observación para ser instalada en Cerro los Quillayes, fecha referencial hasta el 30 de abril de 2027."}
+{"cat": "501115", "prod": "50111510", "t": "Carne de ave o carne fresca LINEA N°1 ADQUISICION DISTRIBUCION ENTREGAS MENSUALES DE CARNE, HUEVOS UNTABLES Y CONGELADOS, SEGUN EETT ADJUNTAS."}
+{"cat": "501929", "prod": "50192901", "t": "Pasta o tallarines naturales frescos LINEA N°2 ADQUISICION PARCIALIZADA DE ABARROTES, SEGUN EETT ADJUNTAS."}
+{"cat": "241015", "prod": "24101501", "t": "Carretillas LÍNEA 1: PINZAS PARA SOLERAS DE HORMIGÓN. SEGÚN DETALLE EN BASES ADJUNTAS"}
+{"cat": "271115", "prod": "27111515", "t": "Taladro de mano o empuje LÍNEA 2: HERRAMIENTAS ELÉCTRICAS. SEGÚN DETALLE EN BASES ADJUNTAS"}
+{"cat": "231015", "prod": "23101509", "t": "Lijadoras LÍNEA 3: HERRAMIENTA ELÉCTRICA LIJADORA BANDA. SEGÚN DETALLE EN BASES ADJUNTAS."}
+{"cat": "301116", "prod": "30111601", "t": "Cemento LÍNEA 4: MATERIALES DE CONSTRUCCIÓN, MADERAS NATIVAS Y ÁRIDOS. SEGÚN DETALLE EN BASES ADJUNTAS"}
+{"cat": "921215", "prod": "92121504", "t": "Guardias de seguridad SERVICIO DE SEGURIDAD PRIVADA EXPO LONCOCHE 2027"}
+{"cat": "201022", "prod": "20102202", "t": "Maquinaria de carga de emulsión ARRIENDO MAQUINARIA BACHEADORA PARA SECCIÓN VIAL"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas BOTÓN SOLAPA POR PERMANENCIA PAC"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas BOTÓN SOLAPA EMPLEADO CIVIL"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN AL GRAN MÉRITO MILITAR 30 AÑOS P.C.P."}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN AL MÉRITO MILITAR 20 AÑOS P.C.P."}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN MILITAR 10 AÑOS P.C.P."}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN COMANDANCIA EN JEFE DE LA FUERZA AÉREA"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN CRUZ DE LA VICTORIA"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN GRAN CRUZ AL MÉRITO AERONÁUTICO"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN CRUZ AL VUELO DISTINGUIDO"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN PRESIDENTE DE LA REPÚBLICA \"GRAN OFICIAL\""}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN RUTA DEL CENTARIO 100 AÑOS"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas CONDECORACIÓN RUTA DEL CENTARIO 50 AÑOS"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas DISTINTIVO BASE ANTÁRTICA DE LA FUERZA AÉREA DE CHILE"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas DISTINTIVO COMPOS SUI ESCUELA DE AVIACIÓN DORADO"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas DISTINTIVO COMPOS SUI ESCUELA DE AVIACIÓN PLATEADO"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas DISTINTIVO ESCUELA DE AVIACIÓN CON DISTINCIÓN"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas DISTINTIVO ESCUELA DE AVIACIÓN SIN DISTINCIÓN"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas DISTINTIVO PERMANENCIA ESCUELA DE ESPECIALIDADES"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas DISTINTIVO ESCUELA DE ESPECIALIDADES CON DISTINCIÓN"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas DISTINTIVO ESCUELA DE ESPECIALIDADES SIN DISTINCIÓN"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas DISTINTIVO PRIMER LUGAR CURSOS INSTITUCIONALES"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas MEDALLA CRUZ DE MALTA A.P.A."}
+{"cat": "491017", "prod": "49101701", "t": "Medallas MEDALLA DIOSA MINERVA"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas MEDALLA FUERZA AÉREA DE CHILE"}
+{"cat": "491017", "prod": "49101701", "t": "Medallas MEDALLA MINERVA A.G.A."}
+{"cat": "491017", "prod": "49101701", "t": "Medallas MEDALLA MINERVA A.P.A."}
+{"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones SUMATORIA PRIMA DE \"PRIMA TOTAL ANUAL IVA INCLUIDO (VALOR EN UF)"}
+{"cat": "301617", "prod": "30161702", "t": "Tarimas ARRIENDO ESCENARIO PRINCIPAL EXPO LONCOCHE 2027"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos PRODUCCION DE EVENTO VIVA EL VERANO 2027"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación La presente licitación tiene por objetivo adquirir los servicios de mantenimiento preventivo de los equipos definidos como relevantes en el Programa de Mantenimiento Preventivo de Equipamiento Industrial del Hospital Santa Isabel de Lebu."}
+{"cat": "251740", "prod": "25174001", "t": "Ventilador Ventilador Bpap"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación Mantención Correctiva equipo industrial de Central de Alimentación"}
+{"cat": "101113", "prod": "10111302", "t": "Alimento para mascotas La Universidad de Talca requiere la provisión de alimentos para animales y aves (silvestres, exóticos y domésticos), aproximadamente 50 especies de la Unidad Jardín Botánico y Arboretum."}
+{"cat": "101113", "prod": "10111302", "t": "Alimento para mascotas La Universidad de Talca requiere la provisión de alimentos para animales y aves (silvestres, exóticos y domésticos), aproximadamente 50 especies de la Unidad Jardín Botánico y Arboretum."}
+{"cat": "101113", "prod": "10111302", "t": "Alimento para mascotas La Universidad de Talca requiere la provisión de alimentos para animales y aves (silvestres, exóticos y domésticos), aproximadamente 50 especies de la Unidad Jardín Botánico y Arboretum."}
+{"cat": "101113", "prod": "10111302", "t": "Alimento para mascotas La Universidad de Talca requiere la provisión de alimentos para animales y aves (silvestres, exóticos y domésticos), aproximadamente 50 especies de la Unidad Jardín Botánico y Arboretum."}
+{"cat": "101113", "prod": "10111302", "t": "Alimento para mascotas La Universidad de Talca requiere la provisión de alimentos para animales y aves (silvestres, exóticos y domésticos), aproximadamente 50 especies de la Unidad Jardín Botánico y Arboretum."}
+{"cat": "101113", "prod": "10111302", "t": "Alimento para mascotas La Universidad de Talca requiere la provisión de alimentos para animales y aves (silvestres, exóticos y domésticos), aproximadamente 50 especies de la Unidad Jardín Botánico y Arboretum."}
+{"cat": "101113", "prod": "10111302", "t": "Alimento para mascotas La Universidad de Talca requiere la provisión de alimentos para animales y aves (silvestres, exóticos y domésticos), aproximadamente 50 especies de la Unidad Jardín Botánico y Arboretum."}
+{"cat": "101113", "prod": "10111302", "t": "Alimento para mascotas La Universidad de Talca requiere la provisión de alimentos para animales y aves (silvestres, exóticos y domésticos), aproximadamente 50 especies de la Unidad Jardín Botánico y Arboretum."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos GLUCOSA HEXOLKINASA FS 8X60/8X15 ML"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos MICROALBUMINURIA KOVALENT 2X25/1X10 ML  MAS STD 1ML"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos GAMMA GT FS 4X20/ 2X10 ML"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos LDH 21 FS 4X20/2X10ML"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos CREATININA FS 8X60/8X15ML"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos HDL - C DIRECT FS 4X20/SX10ML"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos BILIRRUBINA DIRECTA FS 4X20/2X10ML"}
+{"cat": "511419", "prod": "51141916", "t": "Lorazepam LORAZEPAM DE 2 MG COMPRIMIDOS."}
+{"cat": "511919", "prod": "51191906", "t": "Solución de rehidratación oral SALES DE 90 POLVO PARA SOLUCION ORAL"}
+{"cat": "511618", "prod": "51161812", "t": "Combinación clorfeniramina-acetaminofeno PARACETAMOL SUPOSITORIO 125MG"}
+{"cat": "511618", "prod": "51161812", "t": "Combinación clorfeniramina-acetaminofeno PARACETAMOL  GOTAS"}
+{"cat": "511420", "prod": "51142009", "t": "Metamizol sódico METAMIZOL SUPOSITORIO"}
+{"cat": "511919", "prod": "51191905", "t": "Suplementos vitamínicos SUPLEMENTO PROTEICO"}
+{"cat": "511915", "prod": "51191517", "t": "Isosorbida ISOSORBIDE"}
+{"cat": "422936", "prod": "42293603", "t": "Sondas quirúrgicas SONDA YANKAHUER N°12 FR"}
+{"cat": "422936", "prod": "42293603", "t": "Sondas quirúrgicas SONDA YANKAHUER N°15 FR"}
+{"cat": "422936", "prod": "42293603", "t": "Sondas quirúrgicas SONDA YANKAHUER N°16 FR"}
+{"cat": "422936", "prod": "42293603", "t": "Sondas quirúrgicas SONDA YANKAHUER N°18 FR"}
+{"cat": "422936", "prod": "42293603", "t": "Sondas quirúrgicas SONDA YANKAHUER N°20 FR"}
+{"cat": "422936", "prod": "42293603", "t": "Sondas quirúrgicas SONDA YANKAHUER N°22 FR"}
+{"cat": "422716", "prod": "42271607", "t": "Tubos o accesorios de la función pulmonar TUBO ENDOTRAQUEAL CON BALON N°3"}
+{"cat": "422716", "prod": "42271607", "t": "Tubos o accesorios de la función pulmonar TUBO ENDOTRAQUEAL CON BALON N°3,5"}
+{"cat": "422716", "prod": "42271607", "t": "Tubos o accesorios de la función pulmonar TUBO ENDOTRAQUEAL CON BALON N°4,0"}
+{"cat": "422716", "prod": "42271607", "t": "Tubos o accesorios de la función pulmonar TUBO ENDOTRAQUEAL CON BALON N°4,5"}
+{"cat": "422716", "prod": "42271607", "t": "Tubos o accesorios de la función pulmonar TUBO ENDOTRAQUEAL CON BALON N°5,0"}
+{"cat": "422716", "prod": "42271607", "t": "Tubos o accesorios de la función pulmonar TUBO ENDOTRAQUEAL CON BALON N°5,5"}
+{"cat": "511027", "prod": "51102702", "t": "Agua destilada para irrigación AGUA BIDESTILADA DE  500 ML"}
+{"cat": "421316", "prod": "42131606", "t": "Mascarillas de aislamiento o quirófano para el personal sanitario MASCARILLA LARINGEA N°1"}
+{"cat": "421316", "prod": "42131606", "t": "Mascarillas de aislamiento o quirófano para el personal sanitario MASCARILLA LARINGEA N°1,5"}
+{"cat": "421316", "prod": "42131606", "t": "Mascarillas de aislamiento o quirófano para el personal sanitario MASCARILLA LARINGEA N°2"}
+{"cat": "421316", "prod": "42131606", "t": "Mascarillas de aislamiento o quirófano para el personal sanitario MASCARILLA LARINGEA N°2,5"}
+{"cat": "421316", "prod": "42131606", "t": "Mascarillas de aislamiento o quirófano para el personal sanitario MASCARILLA LARINGEA N°3"}
+{"cat": "421316", "prod": "42131606", "t": "Mascarillas de aislamiento o quirófano para el personal sanitario MASCARILLA LARINGEA N°4"}
+{"cat": "421316", "prod": "42131606", "t": "Mascarillas de aislamiento o quirófano para el personal sanitario MASCARILLA LARINGEA N°5"}
+{"cat": "421316", "prod": "42131606", "t": "Mascarillas de aislamiento o quirófano para el personal sanitario MASCARILLA LARINGEA N°6"}
+{"cat": "422723", "prod": "42272305", "t": "Conectores de reanimación CONECTOR EN T"}
+{"cat": "423122", "prod": "42312201", "t": "Sutura SUTURA NYLON MONOFIL 3,0 AG CUTIC 3/8 CIRCULO"}
+{"cat": "423122", "prod": "42312201", "t": "Sutura SUTURA NYLON MONOFIL 4,0 AG CUTIC 3/8 CIRCULO"}
+{"cat": "421817", "prod": "42181708", "t": "Electrodos de parche de electrocardiografía (ECG) ELECTRODO ADULTO BOLSA 50 UNIDAD."}
+{"cat": "261017", "prod": "26101755", "t": "Guía de válvula GUIA TUBO ENDOTRAQUAL N°6"}
+{"cat": "261017", "prod": "26101755", "t": "Guía de válvula GUIA TUBO ENDOTRAQUAL N°12"}
+{"cat": "261017", "prod": "26101755", "t": "Guía de válvula GUN ELASTICO BOUGIE 5"}
+{"cat": "411226", "prod": "41122601", "t": "Portaobjetos PORTAOBJETOS"}
+{"cat": "422916", "prod": "42291609", "t": "Pinzas quirúrgicas PINZAS MAGGIL PEDIATRICO"}
+{"cat": "422916", "prod": "42291609", "t": "Pinzas quirúrgicas PINZAS MAGGIL ADULTO"}
+{"cat": "502023", "prod": "50202301", "t": "Agua SERVICIO DE SUMINISTRO, INSTALACIÓN Y MANTENIMIENTO DE EQUIPOS DISPENSADORES PURIFICADORES DE AGUA PARA DEPENDENCIAS DEL INSTITUTO DE SEGURIDAD LABORAL EN LA REGIÓN DE LA ARAUCANÍA"}
+{"cat": "111118", "prod": "11111802", "t": "Arcilla refractaria REFRACTARIOS"}
+{"cat": "511027", "prod": "51102702", "t": "Agua destilada para irrigación AGUA DESMINERALIZADA"}
+{"cat": "422716", "prod": "42271602", "t": "Espirómetros, accesorios o suministros TERMOMETRÍA DE INMERSIÓN"}
+{"cat": "421527", "prod": "42152703", "t": "Pernos o puntales dentales o suministros relacionados 1\tDEN-1899\tMicrotornillo 2 x 12 mm Aleación de titanio, biocompatible, resistente a la corrosión, compatible con CBCT y RNM y de fácil remoción.\tUNIDAD\t40"}
+{"cat": "421527", "prod": "42152703", "t": "Pernos o puntales dentales o suministros relacionados 2\tDEN-1890\tMicrotornillo 2 x 14 mm Aleación de titanio, biocompatible, resistente a la corrosión, compatible con CBCT y RNM y de fácil remoción.\tUNIDAD\t20"}
+{"cat": "421527", "prod": "42152703", "t": "Pernos o puntales dentales o suministros relacionados 3\tDEN-1891\tMicrotornillo 2 x 10 mm Aleación de titanio, biocompatible, resistente a la corrosión, compatible con CBCT y RNM y de fácil\tUNIDAD\t20"}
+{"cat": "421527", "prod": "42152703", "t": "Pernos o puntales dentales o suministros relacionados 4\tDEN-1892\tMicrotornillo 1,4 x 8 mm Aleación de titanio, biocompatible, resistente a la corrosión, compatible con CBCT y RNM y de fácil remoción.\tUNIDAD\t40"}
+{"cat": "421516", "prod": "42151624", "t": "Piezas de mano dentales o accesorios 5\tDEN-1893\tLlave hexagonal larga; Inserto de llave hexagonal larga para mango de microtornillos, Compatible con los microtornillos ofertados y con el mango de inserción correspondiente.\tUNIDAD\t2"}
+{"cat": "421516", "prod": "42151624", "t": "Piezas de mano dentales o accesorios 6\tDEN-1894\tMango manual recto para inserción de microtornillos, Largo aproximado de 110 mm, compatible con los insertos y microtornillos ofertados.\tUNIDAD\t2"}
+{"cat": "421516", "prod": "42151624", "t": "Piezas de mano dentales o accesorios 7\tDEN-1895\tMango lingual Driver Mango manual curvo para inserción de microtornillos, Compatible con los insertos y microtornillos ofertados, con sistema de giro de 360° que facilite su manipulación clínica.\tUNIDAD\t1"}
+{"cat": "421516", "prod": "42151624", "t": "Piezas de mano dentales o accesorios 8\tDEN-1896\tLlave hexagonal corta 20 mm Compatible con los insertos y microtornillos ofertados, con sistema de giro de 360° que facilite su manipulación clínica.\tUNIDAD\t2"}
+{"cat": "421516", "prod": "42151664", "t": "Discos cortadores o separadores dentales 9\tDEN-1897\tDisco diamantado sup 19 mm contacez Disco abrasivo de acero inoxidable recubierto con partículas de diamante, diseñado para realizar reducción interproximal controlada del esmalte dental durante el tratamiento ortodóncico.\tUNIDAD\t1"}
+{"cat": "421518", "prod": "42151802", "t": "Perforadoras odontológicas, puntas o accesorios 10\tDEN-1898\tPunta quirurgica para ultrasonido en Endodoncia: Inserto metálico utilizado en microcirugia endodoóntica, acero inoxidable, rosca tipo Satelec\tUNIDAD\t1"}
+{"cat": "421524", "prod": "42152452", "t": "Kits de aislamiento de pastas odontológicas o accesorios 11\tDEN-1899\tGoma Dique libre de látex 6x6 cms, Formato, caja 6 por 6, elastomero sintético libre de látex\tCAJA\t2"}
+{"cat": "421524", "prod": "42152424", "t": "Cementos dentales a base de agua 12\tDEN-1900\tCemento reparador biocerámico consistencia Putty o Masilla: Tubo, listo para usar, consistencia masilla, radiopaco\tUNIDAD\t6"}
+{"cat": "421516", "prod": "42151634", "t": "Piquetas de la punta de raíz dental 13\tDEN-1901\tCono de guttapercha Taper .40 25 milimet ros de longitud Tipo ULTIMATE Maillefer o equivalente, caja no seriada\tCAJA\t12"}
+{"cat": "421516", "prod": "42151634", "t": "Piquetas de la punta de raíz dental 14\tDEN-1902\tCono de guttapercha Taper .40 30 milimetros de longitud Tipo ULTIMATE Maillefer o equivalente, caja no seriada\tCAJA\t12"}
+{"cat": "421516", "prod": "42151634", "t": "Piquetas de la punta de raíz dental 15\tDEN-1903\tCono de guttapercha Taper .40 40 milimetros de longitud tipo Ultimate Maillefer o Equivalente, caja no seriada\tCAJA\t12"}
+{"cat": "421524", "prod": "42152424", "t": "Cementos dentales a base de agua 16\tDEN-1904\tCemento reparador biocerámico consistencia Flow: Tubo, listo para usar consistencia flow, radiopaco\tUNIDAD\t6"}
+{"cat": "421527", "prod": "42152702", "t": "Soluciones hemostáticas dentales 17\tDEN-1905\tPropilenglicol Líquido viscoso , frasco\tFRASCO\t5"}
+{"cat": "421527", "prod": "42152702", "t": "Soluciones hemostáticas dentales 18\tDEN-1906\tClorhexidina solución 2% para Endodoncia, Botella de 250 ml Solución acuosa\tFRASCO\t2"}
+{"cat": "421516", "prod": "42151666", "t": "Sujeciones bucales odontológicas 19\tDEN-1907\tClamps dentados 12A Acero inoxidable, dentados, con aleta\tUNIDAD\t4"}
+{"cat": "421516", "prod": "42151666", "t": "Sujeciones bucales odontológicas 20\tDEN-1908\tClamps dentados 13 A Acero inoxidable, dentados, con aleta\tUNIDAD\t4"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles contruccion de osario cementerio"}
+{"cat": "491617", "prod": "49161706", "t": "Vallas SERVICIO DE ARRIENDO DE VALLAS PAPALES, PEATONALES, FREE STANDING Y ACMA PARA EVENTOS MUNICIPALES “EXPO PAINE RURAL” Y “48° FESTIVAL DE LA SANDÍA"}
+{"cat": "151015", "prod": "15101506", "t": "Gasolina DE ACUERDO A BASES ADMINISTRATIVAS ADJUNTAS. "}
+{"cat": "531018", "prod": "53101802", "t": "Abrigos y chaquetas para hombre ADQUISICIÓN DE CHAQUETAS CON POLAR PARA LOS FUNCIONARIOS DEL\r\nDEPARTAMENTO DE SALUD DE PAILLACO, segun bases adjuntas."}
+{"cat": "781019", "prod": "78101901", "t": "Transporte aéreo-marítimo CONTRATACIÓN DE SERVICIO DE BODEGAJE Y TRANSPORTE NACIONAL DE BIENES DEL PERSONAL DE CARABINEROS DE CHILE. (SANTIAGO)"}
+{"cat": "781019", "prod": "78101901", "t": "Transporte aéreo-marítimo CONTRATACIÓN DE TRANSPORTE INTERNACIONAL DE BIENES DEL PERSONAL DE CARABINEROS DE CHILE PARA EL TRAMO TRAIGUÉN, REGIÓN DE LA ARAUCANÍA (CHILE) - BOGOTÁ (COLOMBIA)."}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia Servicio de Guardia de Seguridad Cesfam Dr. Alejandro Gutiérrez, Dirección Bilbao Esquina Mackenna S/N Horario: lunes a viernes de 07:00 a 24:00 horas, horario continuado, sábados y domingos y festivos desde las 11:00 a 24:00 horas horario continuado"}
+{"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia Servicio de Guardia de Seguridad para el Centro Comunal de Salud, Dirección: Calle José Miguel Carrera N° 20 Esquina Baquedano, Coyhaique. Horario: lunes a viernes de 07:15 a 19:15 horas. Horario continuado"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicios de aseo edificio municipal Avenida Arturo Prat Nº66 Turno Diurno."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicios de aseo edificio municipal Avenida Arturo Prat Nº66 Turno Tarde-noche Modulo A"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicios de aseo edificio municipal Avenida Arturo Prat Nº66 Turno Tarde-noche Modulo B"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicios de aseo recinto parque Los Tacos Avenida Monseñor Lecaros N°388."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicios de Aseo piscina Municipal Pasaje Los Ciruelos N°177 y Sala de procesos y oficina administrativa Calle El Sauce N°150-Poblacion El Aromo-Coltauco."}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal Servicios de cuidado en parque Los Tacos Avda. Monseñor Lecaros Nº388."}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal Servicios de mantención recinto Los Tacos avenida Monseñor Lecaros Nº388, edificio Municipal Avenida Arturo Prat Nº66 y edificio DIDECO avenida bernardo O’Higgins Nº426."}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal Servicios de mantención y aseo recinto estadio municipal, gimnasio municipal, salas polideportivas y oficina de deportes avenida Arturo Prat Nº218."}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal Servicios de mantención piscina municipal pasaje Los Ciruelos Nª177-Poblacion Los Aromos."}
+{"cat": "811015", "prod": "81101505", "t": "Ingeniería estructural ESTUDIO MECANICA DE SUELOS Y PROYECTO DE DISEÑO Y CALCULO ESTRUCTURAL PROYECTO DE INFRAESTRUCTURA DEPORTIVA EN LA LOCALIDAD DE TEGUALDA , COMUNA DE FRESIA, SEGUN BASES ADM., TTR Y ANEXOS ADJUNTO DECRETO ALCALDICIO N° 2400"}
+{"cat": "271118", "prod": "27111801", "t": "Cintas métricas HERRAMIENTAS MENORES PARA DIRECCION DE OBRAS"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos Producción de eventos - Actividad Municipal Encuentro Campesino 2026 - DIDEL, de acuerdo a especificaciones técnicas adjuntas."}
+{"cat": "422818", "prod": "42281804", "t": "Controles de esterilización MANTENCIÓN AUTOCLAVE 85 LITROS\r\nTUTTNAHUER 3870EA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "422818", "prod": "42281804", "t": "Controles de esterilización MANTENCIÓN AUTOCLAVE 23 LITROS TUTTNAHUER 2540EA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "422818", "prod": "42281804", "t": "Controles de esterilización MANTENCIÓN AUTOCLAVE RITTER M9 ULTRACLAVE DE 13.4 LITROS\r\n(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "422818", "prod": "42281804", "t": "Controles de esterilización MANTENCIÓN AUTOCLAVE MARCA FLIGHT, MODELO AGA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "422818", "prod": "42281804", "t": "Controles de esterilización MANTENCIÓN SELLADORA STERY KING ENTRHAL EM20K (N° SERIE 213064912)(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado REFRIGERADOR DE MEDICAMENTOS MARCA MELLING SERIE 180731207,  MODELO YC395L\r\n(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado REFRIGERADOR  DE MEDICAMENTOS MARCA MELLING, MODELO YC 55L\r\n(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado REFRIGERADOR ANTECH MPR-426 (VER BASES TECNICAS Y ADMINISTRATIVAS)\r\n"}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado REFRIGERADOR CLÍNICO DE SOBREMESA DE 76L(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado REFRIGERADOR DE MEDICAMENTOS MARCA MELLING MODELO YC-525L(VER BASES TECNICAS Y ADMINISTRATIVAS)\r\n"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MANTENCIÓN ELECTROCARDIOGRAMA MINDRAY BENEHEART R3\r\n(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MANTENCIÓN ELECTROCARDIOGRAMA MODELO ECG3006 MARCA CONTEC (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MANTENCIÓN ELECTROCARDIOGRAMA SINOHERO SE1200 LITE\r\n(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR DESFIBRILADOR DEA MODELO BENEHEART CMA D3 MARCA MINDRAY N SERIE AF101001288(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR DESFIBRILADOR DEA MODELO BENEHEART D3 MARCA MINDRAY\r\n(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR DESFIBRILADOR DEA MODELO BENEHEART D3 MARCA MINDRAY\r\nPOSTA RURAL LOS LOROS(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR DESFIBRILADOR DEA MODELO BENEHEART C2 MARCA MINDRAY SERVICIO ATENCION PRIMARIA DE URGENCIA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR DESFIBRILADOR DEA MODELO ISIS MARCA\r\nINSTRAMED POSTA RURAL LOS LOROS (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR DESFIBRILADOR DEA MODELO ISIS MARCA INSTRAMED POSTA RURAL LOS LOROS (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR MULTIPARAMETRO MODELO INTELLIVUE MX 100, MARCA PHILLIPS\r\nSERVICIO DE ATENCIÓN PRIMARIA DE URGENCIAS(VER BASES TECNICAS Y ADMINISTRATIVAS)\r\n"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR MULTIPARAMETRO MODELO INTELLIVUE MX 100, MARCA PHILLIPS\r\nSERVICIO DE ATENCIÓN PRIMARIA DE URGENCIAS (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITORMULTIPARAMETRO MODELO INTELLIVUE MX 100, MARCA PHILLIPS  CESFAM TIERRA AMARILLA(VER BASES TECNICAS Y ADMINISTRATIVAS)\t"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITORMULTIPARAMETRO MODELO INTELLIVUE MX 100, MARCA PHILLIPS CESFAM TIERRA AMARILLA(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITORMULTIPARAMETRO MODELO INTELLIVUE MX 100, MARCA PHILLIPS POSTA RURAL LOS LOROS(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR MULTIPARAMETRO MODELO PRIZM5 MARCA CHARMCARE\r\nAMBULANCIA POSTA RURAL LOS LOROS (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales SILLÓN DENTAL  BOX 5 (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales SILLÓN DENTAL CLÍNICA\r\nMÓVIL (VER BASES TECNICAS Y ADMINISTRATIVAS)\r\n"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales SILLÓN DENTAL CLÍNICA\r\nMÓVIL JUNAEB, MODELO A6A, MARCA FLIGHT  (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales  HOLTERS DE PRESIÓN MODELO CONTEC MARCA ABPM50 CESFAM TIERRA AMARILLA (VER BASES TECNICAS Y ADMINISTRATIVAS)(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas HOLTERS DE PRESIÓN MODELO CONTEC MARCA ABPM50\r\nCESFAM TIERRA AMARILLA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas HOLTERS DE PRESIÓN MODELO CONTEC MARCA ABPM50 CESFAM TIERRA AMARILLA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas HOLTERS DE PRESIÓN MODELO CONTEC MARCA ABPM50 CESFAM TIERRA AMARILLA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas HOLTERS DE PRESIÓN MODELO CONTEC MARCA ABPM50 CESFAM TIERRA AMARILLA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas HOLTERS DE PRESIÓN MODELO CONTEC MARCA ABPM50 CESFAM TIERRA AMARILLA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas  MANTENCIÓN DE ECOGRAFO SAMSUNG HS70 ACESFAM TIERRA AMARILLA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MANTENCIÓN DE ECOGRAFO SONOSCAPES2 PORTATIL POSTA RURAL\r\nLOS LOROS \r\n(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales SILLÓN DENTAL, MARCA ZURIK, ZURIK DENTAL UNIT, N° DE SERIE F2511E98 (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales SILLÓN DENTAL MODELO ST-D520, MARCA SUNTEM, BOX 16(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas SILLÓN DENTAL MARCA SAEVO, MODELO S300, CLINICA MÓVIL DE CESFAM(VER BASES TECNICAS Y ADMINISTRATIVAS)\r\n"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales SILLÓN DENTAL BOX 15(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201903", "t": "Unidades dentales SILLÓN DENTALMODELO ST-D520, MARCA SUNTEM BOX 17 (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR DESFIBRILADOR DEA MODELO BENEHEART C2 MARCA MINDRAY SERVICIO DE ATENCION PRIMARIA DE URGENCIAS(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "241315", "prod": "24131501", "t": "Refrigerador y congelador combinado MANTENCIÓN REFRIGERADOR DE MEDICAMENTOS MARCA HAIER MODELO HYC-390 "}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR MULTIPARAMETRO MODELO BENEVISION N1, MARCA MINDRAY, SERVICIO DE UATENCIÓN PRIMARIA DE URGENCIA(REVISAR BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MONITOR MULTIPARAMETRO MODELO MEC-1200, MARCA MINDRAY, SERIE CC-3C128091(VER BASES TECNICAS Y ADMINISTRATIVAS)(VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "422815", "prod": "42281508", "t": "Esterilizadores o autoclaves de vapor MANTENCIÓN DE AUTOCLAVE MARCA NINGBO RUNYES MEDICAL\r\nINSTRUMENT, MODELO SEA 23 LITROS"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas  MANTENCIÓN ELECTROCARDIOGRAMA (REVISAR BASES TECNICAS Y ADMINISTRATIVAS"}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas MONITOR DESFRIBILADOR DEA MODELO AED-G3 N SERIE 7506920, POSTA RURAL LOS LOROS (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas MONITOR  DEA MODELO AED-7000 MARCA M&B                 N SERIE AED2204172N, SOME CESFAM (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "421721", "prod": "42172101", "t": "Desfibriladores externos automatizados (AED) o paletas rígidas MONITOR DESFIBRILADOR DEA MODELO BENEHEART C2 MARCA MINDRAY N SERIE AE716017784, POSTA RURAL LOS LOROS  (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "421525", "prod": "42152505", "t": "Silla de examen dental SILLÓN DENTAL PORTATIL MODELO DV893 N° DE SERIE DUOB4051360 (REVISAR ESPECIFICACIONES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "421817", "prod": "42181713", "t": "Sistemas de monitorización Holter o de electrocardiografía (ECG) continua a largo plazo HOLTERS DE PRESIÓN MODELO CONTEC MARCA ABPM50 CESFAM TIERRA AMARILLA (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "302019", "prod": "30201901", "t": "Unidades médicas MANTENCIÓN DE ECOGRAFO PORTATIL POSTA RURAL LOS LOROS (VER BASES TECNICAS Y ADMINISTRATIVAS)"}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal CONTRATACION DE SERVICIOS DE “OPERACIÓN Y MANTENCION DE CALDERAS, CALEFACCION Y OTROS SERVICIOS EN ESPACIOS DEL SECTOR MUNICIPAL EN VILLA CERRO CASTILLO” PARA LA ILUSTRE MUNICIPALIDAD DE TORRES DEL PAINE PARA EL ANO 2027"}
+{"cat": "432324", "prod": "43232408", "t": "Software de desarrollo de plataforma Web Contratación Renovación licenciamiento y soporte para plataforma de capacitación y concientización en seguridad de la información “smartfense” o equivalente por 24 meses, según las condiciones establecidas en bases de licitación."}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de mantenimiento e higiene ambiental para el año 2027 en las dependencias de la DIVAE"}
+{"cat": "821016", "prod": "82101601", "t": "Publicidad en radio CONVENIO DE SUMINISTRO, SERVICIO DE ESPACIO RADIAL, AÑO 2027"}
+{"cat": "831015", "prod": "83101504", "t": "Distribución de agua Servicio de distribución de agua potable en vehículos aljibes para Ruta 1 comuna de Paihuano (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación)."}
+{"cat": "831015", "prod": "83101504", "t": "Distribución de agua Servicio de distribución de agua potable en vehículos aljibes para Ruta 4 comuna de Coquimbo (ver detalle de localidades en Punto I de la Resolución Exenta que aprueba el llamado y Anexo 13 adjunta en la presente licitación)."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Tubos al vacío tapa Celeste 1,8 ml Con Citrato de Sodio 3.2%, cotizar x unidad y vencimiento mínimo 10 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Tubos Tapa Amarilla Volumen 3,5 ml con Activador de la Coagulación y Gel Separador, adjuntar ficha tecnica del producto. Con Vencimiento minimo 12 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Tubos Tapa Lila Volumen 4 ml (Con EDTA -K2) Uso Laboratorio, cotizar x unidad, adjuntar ficha tecnica del producto, Con Vencimiento minimo 12 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Tubos Tapa Gris Pediátrico Volumen 500 uL 0 1 ml Uso Laboratorio, cotizar x unidad,con Vencimiento minimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Tubos Tapa Lila Pediátrico Volumen 500 uL 0 1 ml Uso Laboratorio, cotizar x unidad, con Vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Puntas Amarillas de 200 ul Con Corona, Uso Laboratorio, bolsa x 1000 unidades, vencimiento 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Etiquetas de Código de Barra (Rollo de 2000 etiquetas de 50 x 30mm) Compatible con Impresora Zebra GK 420t."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Aceite de Inmersión Para Microscopio Frasco 100 ml, Vencimiento 12 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Rollo Cera 105 mm x 75 mm OUT Para Impresora Código de Barra., cotizar por rollo, vencimiento 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Puntas para pipetas azules automaticas 1 ml(bolsa 1000 unidades), cotizar por bolsa."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Kit recolección de muestras para biología molecular (características adjunto)."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Agar Columbia Placas x 10,cod. 285-085, Cotizar x Cajas, y Vencimiento mínimo 10 uso Laboratorio."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Agar Mac. Conkey Placas x 10, cod.285-200, Cotizar x Cajas, y Vencimiento mínimo 10 uso Laboratorio."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Agar XLD Placas x 10, cod. 285-440, Cotizar x Cajas, y Vencimiento mínimo 10 meses uso Laboratorio."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Agar Cromo UTI Placas, cod. 285-110, cotizar por caja, vencimiento minimo 10 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Agar TCBS Placas x 10, cod. 285-385, Cotizar x Cajas, y Vencimiento mínimo 10 meses uso Laboratorio."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Agar Mac. Conkey-Sorbitol, cod. 285-211, Placas x 10, Cotizar x Cajas, y Vencimiento mínimo 10 meses uso Laboratorio."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Rota-adenovirus método inmunocromatografico (kit para 25 determinaciones en casette), cotizar por caja., vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Cubreobjetos(cajas de 5 cajas x 200 pcs de 18 x 18mm), cotizar por unidad."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Frascos de Boca Ancha Estéril Tapa Rosca 60 ml, Cotizar x Unidad."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Tubos plásticos cónicos con tapa rosca de 10 ml graduados, cotizar por unidad."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Hemocultivo Adulto Para Equipo RTD-X30 Cod. 105-006858-00, Cotizar x Cajas x 25 Frascos y vencimiento mínimo 12 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Agar Granada o Agar Strepto B Placas x 10, cod.285-125, Cotizar x Cajas, y Vencimiento mínimo 10 meses uso Laboratorio."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo MicroScan Alpha Naphthol VP2,1.5 grs, cod.B1010-42A, para equipo MICROSCAN AUTOSCAN, vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo MicroScan Cloruro Ferrico al 10% TDA, 30 ml(BECKMAN COULTER), cod.B1010-48A, para equipo MICROSCAN AUTOSCAN."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo MicroScan Hidróxido de potasio al 40% VP1, cod.B1010-43A, 30ml(BECKMAN COULTER), para equipo MICROSCAN AUTOSCAN, cotizar por frasco."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo MicroScan Acido sulfanilico al 0.8% NIT1, 30ml, cod.B1010-44A,(BECKMAN COULTER), para equipo MICROSCAN AUTOSCAN, cotizar por frasco."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo MicroScan Dimetilalfanaftilamina NIT2, 30ml, cod. B1010-45A, para equipo MICROSCAN AUTOSCAN, cotizar por frasco."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Panel POS Combo 41, cod.B1016-172, para Equipo Microscan , Cotizar Cajas x 20 Unidades. Uso Laboratorio., vencimiento 10 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Panel NEG Combo 94,Para Equipo Microscan , cod. C63727, Cotizar Cajas x 20 Unidades. Uso Laboratorio, Beckman Coulter."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo MicroScan Sistema Prompt de inoculación, caja x 60 unidades, cod.B1026-10D, para equipo MICROSCAN AUTOSCAN, cotizar por caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo MicroScan Renok set inoculador x 240 unidades, B1013-4, para equipo MICROSCAN AUTOSCAN, cotizar por caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo C-Reactive Protein R1: 1x40 ml + R2: 1x10 ml., cod. CRP0103, cotizar por caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Trigliceridos II , cod.TG0103, cotizar por caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Proteínas Totales cod.TP0103, Para Equipo BS-600, cotizar por cajas y Vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Lipasa Metodo Colorimetrico Mindray cod.LIP0103, (Incluye R.1. X X40ML, R.2. X X 10 ML, Calibrador 1x3ml y Control 1x5 ml., cotizar por caja y Vencimiento mínimo 12 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo CK- Total 250 ml,cod. CK0103, vencimiento 12/18 meses , cotizar por cajas."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Glucosa, cod.GLU0103, Uso Laboratorio, cotizar por Caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivos Acido Úrico, cod. UA0103,Para Equipo BS-600, cotizar por caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivos Urea, cod. URE0103, Para Equipo BS-600, cotizar por caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Fosforo Uso Laboratorio, cotizar por Caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Control Para Orina Nivel 1 Randox, para Equipo BS-600, Cotizar x Cajas x 12 Frascos x 10 ml)."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Control Para Orina Nivel 2 Randox, para Equipo BS-600, Cotizar x Cajas x 12 Frascos x 10 ml)."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo I-Smart 300 Blood Gas Cartridge 200 Test/3 Week, para Equipo i-sense smart 300, Cotizar x kit."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Jeringas Desechable Gases 3 cc Heparinizadas, cotizar x unidad y vencimiento mínimo 18-24 meses.\t"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Capturador de Coagulos , Para Equipo de Gases Sanguineos, Cotizar x Cajas y Vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Urine Reagent Strips Tiras de orina para equipo H-800 Cod. H-10-800, cotizar por frasco x 100 tiras."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo para FT4(2 x 100 test/kit), para equipo de hormonas CL-1000i, cotizar por cajas."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo para TSH (2 x 100 test/kit), para equipo de hormonas CL-1000i, cotizar por cajas."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo para HCG Calibrator(con valores para ß-HCG II)cod.105004290, para equipo de hormonas CL-1000i, cotizar por cajas y vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo PSA Total Calibrator, 105-004288-00, cotizar por caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Troponin I Calibrator, cod. 105-005910-00, para equipo de hormonas CL-1000i, cotizar por cajas. Y vencimiento mínimo 12 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Wash buffer de 10 L cod.105-004552-00, para equipo de hormonas CL-1000i, cotizar por cajas"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo ISE module Cleanser solution (kit solución de limpieza de modulo ISE, contiene 1 diluyente de limpieza y 6 botellas con 0,3 grs de pepsina liofilizada), cotizar por kit."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Pipetas Pasteur de plastico(Volumen de 1 a 3 ml), no esteriles , Uso Laboratorio, cotizar bolsa 500 unidades. Adjuntar ficha tecnica del producto."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Agar Chocolate Placas x 10 cod. 285-050, Cotizar x Cajas, y Vencimiento mínimo 10 meses uso Laboratorio."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo de Hemorragia Oculta Metodo Inmunocromatografico Kit 25 Determinaciones, cotizar x Cajas"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Asas Desechables estriles, adjuntar ficha tecnica del producto, cotizar por unidad."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Solución de Hidroxido de Potasio 10%, Uso Laboratorio, Cotizar x Frasco y Vencimiento mínimo 12 meses, adjuntar ficha tecnica."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo O.K.N.V.I.resist-5(Prueba rápida de diagnostico in vitro para deteccion decarbapenemasas OXA-48,KPC,NDM,VIM e IMP en cultivos bacterianos)caja para 20 determinaciones, cotizar por caja"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Tinción de Gram(incluye solución cristal violeta 100ml, solución lugol 100ml, solución safranina 100 ml, y decolorante 100ml) Cotizar x Frasco y Vencimiento mínimo 12/15 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Contenedores con cuchara 15 ml, adjuntar ficha tecnica del producto, cotizar por unidad."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Tubos plasticos de Khan, adjuntar ficha tecnica del producto, cotizar por unidad, vencimiento 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Solución de Cloruro de Calcio Caja de 10 Frascos x 15 ml, para equipo CA-500, cotizar por cajas y vencimiento mínimo 12 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo CA Clean I, cod.10445689,Para Equipo CA 500, Cotizar x Cajas Uso Laboratorio., vencimiento 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Cubetas de Reacción para Equipo Coagulacion CA-600 cod.10445687 , Cotizar Cajas x 3000 Cubetas."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Control Hematologico Mindray BC-6D, que Incluya Control Bajo 2x4. 5 ml,Control Normal 2x4. 5 ml, Control Alto 2x4. 5 ml, cod.240-287, Para Equipo BC - 6800, cotizar x Cajas.y vencimiento posterior al 01/02/2027."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo M-68 DS Diluent x 20 Lts. uso Laboratorio cod.105-012283-00, cotizar x Cajas."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo M-68 DS Diluent x 20 Lts. uso Laboratorio cod.105-012283-00, cotizar x Cajas."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo M-68 LB Lyse 4 Lts.Para Equipo BC-6800 105-002028-00, cotizar x caja."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo M-68 FD DYE 48 ml Para Equipo BC-6800, cod.105-001993-00, cotizar x Cajas uso Laboratorio"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo M-68 LH Lyse x 4 Lts. Para Equipo BC - 6800 105-012291-00, Cotizar x Cajas x 4 Lts."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Latex controls 30 tests (controles para equipo de VHS roller 20PN), cotizar por caja. Adjuntar ficha tecnica del producto."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Equipo administracion de sangre(caja x 50 unidades), cotizar por caja, adjuntar ficha tecnica del producto, vencimiento 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Cardiac Marker Multi Control (L) 3*2 ml para equipo de hormonas CL-1000i, cotizar por cajas y vencimiento mínimo 12 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Cardiac Marker Multi Control (H) 3*2 ml, 105-005942-00, para equipo de hormonas CL-1000i, cotizar por cajas y vencimiento mínimo 12 meses"}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Tumor Marker Multi Control (L) 3*5 ml para equipo de hormonas CL-1000i, cod.105-007381-00, cotizar por cajas y vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Tumor Marker Multi Control (H) 3*5 ml para equipo de hormonas CL-1000i, cod.105-007382-00, cotizar por cajas y vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Reproductive Multi Control (L) 3*5 ml,105-008890-00, para equipo de hormonas CL-1000i, cotizar por cajas y vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Reproductive Multi Control (H) 3*5 ml, 105-008891-00 para equipo de hormonas CL-1000i, cotizar por cajas y vencimiento mínimo 12 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Fosfatasa Alcalina cod.ALP0103 ,para equipo BS-600, cotizar por Cajas y vencimiento mínimo 8 meses."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo Calcio, cod.CA0103, Cotizar x Cajas uso Laboratorio."}
+{"cat": "411160", "prod": "41116004", "t": "Reactivos de analizadores químicos Reactivo i-smart 300 blood Gas Quality Control, cod.6204, para Equipo BS-400, cotizar por frasco y Vencimiento mínimo 12 meses."}
+{"cat": "781801", "prod": "78180104", "t": "Reparación de tren delantero o trasero Sumatoria de los Subtotales netos de los servicios de cada vehículo, para suscribir un Convenio de Suministro de prestación de servicios de mantención y reparación de los vehículos institucionales del Departamento de Educación de Portezuelo."}
+{"cat": "821016", "prod": "82101601", "t": "Publicidad en radio CONTRATACION ESPACIOS RADIALES SEGUN ESPECIFICACIONES TECNICAS DISPUESTAS EN EL ARTICULO 35 DE LAS BASES ADMINISTRATIVAS Y TECNICAS"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos SERVICIO DE ARRIENDO DE AMPLIFICACION, ILUMINACION , PANTALLA Y GENERADOR, PARA FERIAS COSTUMBRISTAS DE QUILACO, SEGUN CARACTERISTICAS EN ANEXO 8A Y PRESUPUESTO DISPONIBLE INFORMADOS EN ESTAS BASES."}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos SERVICIO DE ARRIENDO DE AMPLIFICACION, ILUMINACION , PANTALLA Y GENERADOR, PARA ACTIVIDADES DE VERANO EN QUILACO SEGUN CARACTERISTICAS EN ANEXO 8A Y PRESUPUESTO DISPONIBLE INFORMADOS EN ESTAS BASES."}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos SERVICIO DE ARRIENDO DE AMPLIFICACION, ILUMINACION , PANTALLA GIGANTE, VALLAS PAPALES, ESCENARIO PARA FESTIVAL DE LA VOZ QUILACO 2027, SEGUN CARACTERISTICAS EN ANEXO 8 B Y PRESUPUESTO DISPONIBLE INFORMADOS EN ESTAS BASES."}
+{"cat": "761219", "prod": "76121901", "t": "Eliminación de residuos médicos SE REQUIERE CONVENIO DE SUMINISTRO DEL MANEJO DE RESIDUOS DE ESTABLECIMIENTOS DE ATENCION DE SALUD"}
+{"cat": "432121", "prod": "43212105", "t": "Impresoras de láser SERVICIO DE ARRIENDO DE IMPRESORAS MULTIFUNCIONALES Y OTROS PARA EL AÑO 2027"}
+{"cat": "851218", "prod": "85121804", "t": "Laboratorios patológicos Línea 1: Equipo Analizador Sanguíneo Point of Care (POC) para Gases en Sangre, Electrolitos y\r\nMetabolitos."}
+{"cat": "851218", "prod": "85121804", "t": "Laboratorios patológicos Línea 2: Equipo Analizador Sanguíneo Point of Care (POC) Multiparámetro Portátil."}
+{"cat": "481017", "prod": "48101710", "t": "Fuentes de agua potable Contrato de Sumisnitro de Agua Potable para camiones aljibes municipales y DPR"}
+{"cat": "421830", "prod": "42183018", "t": "Tonómetros oftalmológicos o accesorios 843- 0135 Matención correctiva tonómetro"}
+{"cat": "411117", "prod": "41111737", "t": "Videoscopios 843- 0135 Mantención Correctiva Videobroncoscopio"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación 808-0213 Mantención Preventiva Arco C Siemens"}
+{"cat": "731716", "prod": "73171602", "t": "Servicios de fabricación de equipos médicos o dentales 808-0256 MANTENCIÓN PREVENTIVA TAC DENTAL - FUS 734/2026"}
+{"cat": "411118", "prod": "41111808", "t": "Equipo de examen por rayos X MANTENCIÓN PREVENTIVA ARCO C PHILIPS - FUS 740/2026"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación SERVICIO DE CERTIFICACIÓN E INFORME DE GABINETES DE BIOSEGURIDAD ESCO - FUS 735/2026"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación 808-0259 SERVICIO DE CERTIFICACIÓN E INFORME DE GABINETES DE BIOSEGURIDAD HAIER - FUS 736/2026"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación 808-0251 MANTENCIÓN PREVENTIVA DE POLÍGRAFO - FUS 638/2026"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación 808-0193 SERVICIO DE MANTENIMIENTO PREVENTIVO PUNTUAL A 02 CONJUNTOS DE EQUIPOS ECMO - 738/2026"}
+{"cat": "731521", "prod": "73152101", "t": "Servicio de mantenimiento de equipo de fabricación 808-0234 MANTENCIÓN PREVENTIVA MONITOR DE OXIGENACIÓN DEL EQUIPO ECMO - FUS 739/2026"}
+{"cat": "701117", "prod": "70111703", "t": "Servicios de sembradío o mantenimiento de jardines Mantención áreas verdes y huerto medicinal Hospital San Agustín de Collipulli"}
+{"cat": "421421", "prod": "42142107", "t": "Sistemas de terapia de ciro compresión terapéutica 1\tTMT-0070\tMASAS PARA TERAPIA DE MANO, RESISTENCIA EXTRA EXTRA BLANDA,MASA TERAPEUTICA THERAPUTTY MÍNIMO 4 ONZAS. ENVASE PLÁSTICO RÍGIDO CON TAPA.  Se solicita incluir ficha técnica de la oferta como requisito obligatorio. \tUNIDAD \t 30 \r\n"}
+{"cat": "422516", "prod": "42251618", "t": "Aparatos para ejercicios de rehabilitación o terapia de muñeca 2\tTMT-0071\tMASAS PARA TERAPIA DE MANO, RESISTENCIA EXTRA BLANDA MASA TERAPEUTICA THERAPUTTY, MÍNIMO 4 ONZAS. ENVASE PLÁSTICO RÍGIDO CON TAPA.. Se solicita incluir ficha técnica con imagen  de la oferta como requisito obligatorio.  \tUNIDAD \t 30 \r\n"}
+{"cat": "422516", "prod": "42251618", "t": "Aparatos para ejercicios de rehabilitación o terapia de muñeca 3\tTMT-0072\tMASAS PARA TERAPIA DE MANO, RESISTENCIA BLANDA, MASA TERAPEUTICA THERAPUTTY MÍNIMO 4 ONZAS. ENVASE PLÁSTICO RÍGIDO CON TAPA. . Se solicita incluir ficha técnica con imagen  de la oferta como requisito obligatorio. . \tUNIDAD \r\n"}
+{"cat": "422516", "prod": "42251618", "t": "Aparatos para ejercicios de rehabilitación o terapia de muñeca 4\tTMT-0073\tMASAS PARA TERAPIA DE MANO, RESISTENCIA MEDIA, MASA TERAPEUTICA THERAPUTTY MÍNIMO 4 ONZAS. ENVASE PLÁSTICO RÍGIDO CON TAPA. Se solicita incluir ficha técnica con imagen  de la oferta como requisito obligatorio. \tUNIDAD \t 30 \r\n"}
+{"cat": "422516", "prod": "42251618", "t": "Aparatos para ejercicios de rehabilitación o terapia de muñeca 5\tTMT-0074\tMASAS PARA TERAPIA DE MANO, RESISTENCIA ALTA/ELEVADA, MASA TERAPEUTICA THERAPUTTY 4OZ MÍNIMO 4 ONZAS. ENVASE PLÁSTICO RÍGIDO CON TAPA.. Se solicita incluir ficha técnica con imagen  de la oferta como requisito obligatorio. \tUNIDAD \t 30 \r\n"}
+{"cat": "421421", "prod": "42142111", "t": "Almohadas o compresas de hielo terapéuticas 6\tTMT-0082\tCOMPRESA DORSO LUMBAR 25 X 30 CM. COMPRESA PARA TERMOTERAPIA DE MATERIAL CONDUCTOR, FORRADO EN TEJIDO DE ALGODÓN 100%, CON CARACTERÍSTICAS ANTIMICROBIANAS, LAVABLE.\tUNIDAD \t 30 \r\n"}
+{"cat": "421421", "prod": "42142108", "t": "Almohadillas o compresas de calentar o de refrescar 7\tTMT-0083\tCOMPRESA CERVICAL. COMPRESA PARA TERMOTERAPIA DE MATERIAL CONDUCTOR, FORRADO EN TEJIDO DE ALGODÓN 100%, CON CARACTERÍSTICAS ANTIMICROBIANAS, LAVABLE.\tUNIDAD \t 30 \r\n"}
+{"cat": "423115", "prod": "42311505", "t": "Vendas o vendajes para uso general 8\tTMT-0091\tVENDA ELASTICADA 15X450 CON GANCHO SUJECION\tUNIDAD \t 852 \r\n"}
+{"cat": "422415", "prod": "42241509", "t": "Componentes de órtesis termoplásticos 9\tTMT-0092\tLEFA ALEMANA DENSIDAD 1,5 CMS\tUNIDAD \t 30 \r\n"}
+{"cat": "422516", "prod": "42251618", "t": "Aparatos para ejercicios de rehabilitación o terapia de muñeca 10\tTMT-0100\tKIT DE EJERCITADORES DE MANO Y DEDOS DE EXTRA LIGERA, LIGERA , MEDIA , PESADA Y EXTRA RESISTENCIA. DISPOSITIVOS CON SISTEMA DE BOTONES Y RESORTES PARA EJERCITAR DEDOS DE MODO INDIVIDUAL O TODA LA MANO. RESISTENTE A TERAPIA EN FRIO Y CALOR, LAV"}
+{"cat": "422516", "prod": "42251612", "t": "Pesas, accesorios o sets para rehabilitación o terapia 11\tTMT-0101\tARO ENTRENADOR DE DEDOS Y MANO. ARO DE FLEXIÓN Y EXTENSION. NIVEL DE RESISTENCIA MEDIA A ALTA.Se solicita incluir ficha técnica con imagen  de la oferta como requisito obligatorio.  \tUNIDAD \t 30 \r\n"}
+{"cat": "422516", "prod": "42251612", "t": "Pesas, accesorios o sets para rehabilitación o terapia 12\tTMT-0102\tARO ENTRENADOR DE DEDOS Y MANO. ARO DE FLEXIÓN Y EXTENSION. NIVEL DE RESISTENCIA BAJA A MEDIA .Color rojo o verde Se solicita incluir ficha técnica con imagen  de la oferta como requisito obligatorio.  \tUNIDAD \t 30 \r\n"}
+{"cat": "422516", "prod": "42251612", "t": "Pesas, accesorios o sets para rehabilitación o terapia 13\tTMT-0103\tSet (x6) Masas Terapéuticas [6 Resistencias] Therapy-putty\tUNIDAD \t 12 \r\n"}
+{"cat": "421816", "prod": "42181606", "t": "Mangas de inflación de presión sanguínea o mangas neumáticas o adaptadores 14\tTMT-0112\tMANGA COMPRESIóN DE TEJIDO PLANO CLASE 1 (20 -30 MMHG), TALLA II. MANGA DE COMPRESIóN DE TRICOTACO CON COSTURAS PLANAS, CIERRE ANATóMICO, TRANSPIRABLE, ELáSTICO EN DIRECCIONES, PRESIóN DE 20 -30 MMHG.\tUNIDAD \t 60 \r\n"}
+{"cat": "421816", "prod": "42181606", "t": "Mangas de inflación de presión sanguínea o mangas neumáticas o adaptadores 15\tTMT-0114\tMANGA COMPRESIóN DE TEJIDO PLANO CLASE 1 (20 -30 MMHG), TALLA IV. MANGA DE COMPRESIóN DE TRICOTACO CON COSTURAS PLANAS, CIERRE ANATóMICO, TRANSPIRABLE, ELáSTICO EN DIRECCIONES, PRESIóN DE 20 -30 MMHG.\tUNIDAD \t 30 \r\n"}
+{"cat": "422415", "prod": "42241509", "t": "Componentes de órtesis termoplásticos 16\tTMT-0134\tPLANCHA GOMA EVA SOFT 6MM Se solicita incluir ficha técnica con imagen  de la oferta como requisito obligatorio.  \tUNIDAD \t 12 \r\n"}
+{"cat": "432115", "prod": "43211508", "t": "Computadores personales ARTICULOS COMPUTACIONALES, SEGUN LO DESCRITO Y REQUERIDO EN ARCHIVO ADJUNTO"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos Servicio de Producción y Desarrollo del Encuentro Deportivo según bases adjuntas"}
+{"cat": "141118", "prod": "14111801", "t": "Tickets o rollos de tickets SERVICIO DE VENTA DE TICKETS O ENTRDAS ONLINE PARA LA EXPO PAINE RURAL Y EL 48° FESTIVAL DE LA SANDIA 2027."}
+{"cat": "841315", "prod": "84131501", "t": "Seguros de edificios o de su contenido Contratación Pólizas de Seguro Bienes Muebles e Inmuebles I. Municipalidad de Hualaihué Año 2027"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales Servicios de Arquitecto: Desarrollo Económico y Equipamiento"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales Servicio de  Arquitecto: \r\nEspacio Público e Inclusión"}
+{"cat": "801117", "prod": "80111715", "t": "Profesionales Servicio de Ingeniero Civil en Obras Civiles"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos SERVICIO Y PRODUCCION DE EVENTO “HITO INAUGURAL BARRIO PUMALAL”, PROGRAMA QUIERO MI BARRIO, COMUNA DE PITRUFQUÉN"}
+{"cat": "561115", "prod": "56111502", "t": "Muebles no modulares de oficina ejecutiva APRUEBA LLAMADO A LICITACION PÚBLICA, BASES ADMINISTRATIVAS Y BASES TÉCNICAS PARA “ADQUISICIÓN DE MOBILIARIOS PARA LA ILUSTRE MUNICIPALIDAD DE CALDERA, AÑO 2026” - LINEA 1"}
+{"cat": "561115", "prod": "56111502", "t": "Muebles no modulares de oficina ejecutiva APRUEBA LLAMADO A LICITACION PÚBLICA, BASES ADMINISTRATIVAS Y BASES TÉCNICAS PARA “ADQUISICIÓN DE MOBILIARIOS PARA LA ILUSTRE MUNICIPALIDAD DE CALDERA, AÑO 2026” - LINEA 2"}
+{"cat": "561115", "prod": "56111502", "t": "Muebles no modulares de oficina ejecutiva APRUEBA LLAMADO A LICITACION PÚBLICA, BASES ADMINISTRATIVAS Y BASES TÉCNICAS PARA “ADQUISICIÓN DE MOBILIARIOS PARA LA ILUSTRE MUNICIPALIDAD DE CALDERA, AÑO 2026” - LINEA 3"}
+{"cat": "561115", "prod": "56111502", "t": "Muebles no modulares de oficina ejecutiva APRUEBA LLAMADO A LICITACION PÚBLICA, BASES ADMINISTRATIVAS Y BASES TÉCNICAS PARA “ADQUISICIÓN DE MOBILIARIOS PARA LA ILUSTRE MUNICIPALIDAD DE CALDERA, AÑO 2026” - LINEA 4"}
+{"cat": "561115", "prod": "56111502", "t": "Muebles no modulares de oficina ejecutiva APRUEBA LLAMADO A LICITACION PÚBLICA, BASES ADMINISTRATIVAS Y BASES TÉCNICAS PARA “ADQUISICIÓN DE MOBILIARIOS PARA LA ILUSTRE MUNICIPALIDAD DE CALDERA, AÑO 2026” - LINEA 5"}
+{"cat": "841315", "prod": "84131501", "t": "Seguros de edificios o de su contenido Servicio de seguros generales que permita mantener una adecuada protección de los bienes municipales frente a eventuales siniestros, daños, pérdidas y otros riesgos cubiertos por las respectivas pólizas."}
+{"cat": "151015", "prod": "15101505", "t": "Diesel ADQUISICIÓN DE DIESEL PARA CALDERA Y MAQUINARIAS MUNICIPALES COMUNA DE CHOLCHOL AÑO 2027"}
+{"cat": "101617", "prod": "10161707", "t": "Arreglo de flores cortadas Convenio Suministro Arreglos florares flores jardineras pedestales ramos y centros de mesa Municipalidad de Cholchol Año 2027"}
+{"cat": "151015", "prod": "15101505", "t": "Diesel Las presentes Bases reglamentan la licitación pública para la contratación del Servicio de Suministro de Combustible para vehículos y maquinarias de la Ilustre Municipalidad de Guaitecas, bajo la modalidad de carga directa en estación de servicio.\r\nEl sum"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios El Servicio Médico Legal necesita contratar los servicios de Aseo SML Avda Perú, ubicado en Avda. Perú Nº932, comuna de Recoleta, Región Metropolitana, por un periodo de 6 meses"}
+{"cat": "251317", "prod": "25131705", "t": "Aviones objetivo o de reconocimiento Contratar el servicio integral de arriendo de horas de vuelo de una o más aeronaves (hasta seis simultaneas) remotamente pilotada (RPA o DRON) con su operador en la Región Metropolitana, con la finalidad de obtener información para comunicarla y transmiti"}
+{"cat": "851116", "prod": "85111602", "t": "Servicios de prevención o control de cáncer o leucemia Servicio integral de criopreservación espermática por paciente, destinado a pacientes con diagnóstico de cáncer testicular que cumplan los criterios de derivación GES / Urología, que deberá incluir:\r\n•\tCRIOPRESERVACIÓN SEMINAL\r\n•\tESPERMIOGRAMA\r\n•\tMANTENCI"}
+{"cat": "251115", "prod": "25111503", "t": "Buques de carga o de contenedores 2 Contenedor marítimo metálico de 40 pies, según anexo N°1"}
+{"cat": "801117", "prod": "80111707", "t": "Personal técnico La Unidad de Bienestar del Servicio de Salud Talcahuano requiere Contratar Servicios de Técnico en Educación de 44 HRS para Club Escolar del Hospital Tomé dependiente de la Unidad de Bienestar del Servicio de Salud Talcahuano. \r\n \r\nEl servicio solicitado "}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias SUMATORIA TOTAL NETA (TABLA A: RECETARIO (contemplar 92 ítems) + TABLA B: OFICINARIO (contemplar 8 ítems))"}
+{"cat": "601047", "prod": "60104701", "t": "Dispositivos de energía solar El Instituto de Investigaciones Agropecuarias tiene como objetivo el suministro, instalación, configuración y puesta en servicio de 18 kit de sistemas fotovoltaicos autónomos para suministrar energía en el sistema de aireación de módulos hidropónicos en l"}
+{"cat": "391217", "prod": "39121703", "t": "Enlaces de cables SUMINISTRO DE EQUIPOS Y MATERIALES PARA SISTEMA CCTV, ALARMAS Y CORRIENTES DEBILES SEGÚN FORMULARIO N°2 “OFERTA ECONÓMICA”."}
+{"cat": "601019", "prod": "60101906", "t": "Afiches del alfabeto Carta de derechos y deberes de los pacientes, afiches de atención preferente, afiches de derechos en la atención de salud mental y afiches de cuidados paliativos."}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal LINEA N° 1 SERVICIO AYUDANTE DE MAESTRO"}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal LINEA N° 2 SERVICIO AYUDANTE DE MAESTRO"}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal LINEA N° 3 SERVICIO AYUDANTE DE MAESTRO"}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal LINEA N° 4 SERVICIO AYUDANTE DE MAESTRO"}
+{"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal LINEA N° 5 SERVICIO AYUDANTE DE MAESTRO"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos CONTRATACIÓN DEL SERVICIO DE PRODUCCIÓN TÉCNICA Y ARTÍSTICA PARA LA ACTIVIDAD FIESTA DE AÑO NUEVO 2027"}
+{"cat": "432018", "prod": "43201814", "t": "Equipo de duplicación de datos o soportes electrónicos ADQUISICIÓN DE EQUIPO GRABADOR DE CD"}
+{"cat": "492215", "prod": "49221511", "t": "Bolsas de equipo deportivo Listado de implementos deportivos se encuentra en Bases Técnicas"}
+{"cat": "821215", "prod": "82121503", "t": "Impresión digital Articulos graficos"}
+{"cat": "901016", "prod": "90101603", "t": "Servicios de catering Servicio de coffe"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos Actividades de Verano 2027"}
+{"cat": "302210", "prod": "30221004", "t": "Edificios de tiendas Servicio de arriendo infraestructura para ejecución de funcionamiento OLN desde los meses de enero a diciembre 2027 según NUMERAL 5 B.A.G Bases administrativas Generales"}
+{"cat": "512412", "prod": "51241201", "t": "Ácido salicílico ACIDO ACETILSALICILICO 500 mg comprimidos"}
+{"cat": "121622", "prod": "12162201", "t": "Ácido ascórbico ACIDO ASCORBICO 100 mg comprimidos"}
+{"cat": "511419", "prod": "51141919", "t": "Alprazolam ALPRAZOLAM 0,5 mg Comprimidos"}
+{"cat": "511415", "prod": "51141502", "t": "Clonazepam CLONAZEPAM 0,5 mg Comprimidos"}
+{"cat": "511415", "prod": "51141502", "t": "Clonazepam CLONAZEPAM 2 mg Comprimidos"}
+{"cat": "512412", "prod": "51241208", "t": "Cremas o ungüentos hidrofílicos CREMA AZUFRADA 6% ungüento dérmico 40 gr"}
+{"cat": "511419", "prod": "51141920", "t": "Diazepam DIAZEPAM 10 mg Comprimidos"}
+{"cat": "511416", "prod": "51141621", "t": "Clorhidrato de imipramina IMIPRAMINA 25 mg comprimidos"}
+{"cat": "511216", "prod": "51121602", "t": "Dinitrato de Isosorbida ISOSORBIDE DINITRATO 10 mg comprimidos"}
+{"cat": "511419", "prod": "51141916", "t": "Lorazepam LORAZEPAM 2 mg Comprimidos"}
+{"cat": "511426", "prod": "51142618", "t": "Clorhidrato de metilfenidato METILFENIDATO 10 mg Comprimidos"}
+{"cat": "511426", "prod": "51142618", "t": "Clorhidrato de metilfenidato METILFENIDATO 20 mg Comprimidos de Liberación Prolongada"}
+{"cat": "511018", "prod": "51101812", "t": "Miconazol MICONAZOL 100 mg/TINIDAZOL 150 mg óvulos vaginales"}
+{"cat": "511426", "prod": "51142618", "t": "Clorhidrato de metilfenidato MODAFINILO 100 mg comprimidos"}
+{"cat": "511416", "prod": "51141618", "t": "Clorhidrato de fluoxetina VENLAFAXINA 150 mg Cápsulas con Comprimidos de Liberación Prolongada"}

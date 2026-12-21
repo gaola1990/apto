@@ -61584,8 +61584,6 @@
 {"cat": "511215", "prod": "51121519", "t": "Clorhidrato de procainamida PROCAINAMIDA 100 MG/ML AMP. 10 ML"}
 {"cat": "421824", "prod": "42182405", "t": "Unidades del control de la función auditoria VNG Y VHIT SEGÚN ESPECIFICACIONES TÉCNICAS (ANEXO 6)"}
 {"cat": "411045", "prod": "41104511", "t": "Estufas o incubadoras de hibridación ESTUFA DE ANAEROBIO SEGÚN ESPECIFICACIONES TÉCNICAS (ANEXO 6)"}
-{"cat": "781016", "prod": "78101601", "t": "Servicios de transporte por furgones, vagones Servicios de Traslado para Pacientes con Enfermedad Renal"}
-{"cat": "241115", "prod": "24111503", "t": "Bolsas de plástico \"Proveeduría Bolsas y Mangas\" según especificaciones técnicas. Ver y completar anexo 3:Oferta Económica $34.794.870.-"}
 {"cat": "901118", "prod": "90111801", "t": "Habitación sencilla Servicio de Alojamiento, habitación single con baño privado, desayuno y cena incluido"}
 {"cat": "432115", "prod": "43211503", "t": "Notebook, laptop o computador portátil excepto Tablet PC notebook gama media - según bases tecnicas y administrativas"}
 {"cat": "432115", "prod": "43211503", "t": "Notebook, laptop o computador portátil excepto Tablet PC notebook alta capacidad - según bases tecnicas y administrativas"}
@@ -61593,10 +61591,14 @@
 {"cat": "502023", "prod": "50202311", "t": "Bebidas Lineas 2, Bebidas, según Términos de referencia adjuntos. Disponible $1.600.000.-"}
 {"cat": "921015", "prod": "92101501", "t": "Servicios de vigilancia SERVICIOS DE VIGILANCIA ENERO Y FEBRERO AÑO 2026"}
 {"cat": "811121", "prod": "81112105", "t": "Web Hosting La Ilustre Municipalidad de Hualañé requiere contratar un Servicio de Servidor Virtual\r\nEnterprise (VPS semidedicado) para hospedar los sitios web y servicios de la\r\nMunicipalidad de Hualañé, incluyendo migración completa desde el proveedor actual,\r\nopera"}
+{"cat": "811416", "prod": "81141604", "t": "Servicios de transporte RUTA BASE, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS."}
+{"cat": "811416", "prod": "81141604", "t": "Servicios de transporte RUTA TARDE, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS."}
+{"cat": "811416", "prod": "81141604", "t": "Servicios de transporte KILÓMETRO ADICIONAL, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS."}
 {"cat": "801416", "prod": "80141607", "t": "Producción de eventos SEGÚN REQUERIMIENTOS SEÑALADOS EN BASES ADMINISTRATIVAS ADJUNTAS"}
 {"cat": "521615", "prod": "52161518", "t": "Receptores GPS SS DE RASTREO SATELITAL GPS PARA LA FLOTA VEHICULAR DE LA DIMAO; SALUD y SEGURIDAD CIUDADANA, CON MONITOREO Y LOCALIZACIÓN EN TIEMPO REAL, POR UN PERÍODO DE 12 M. (MAS DETALLES EN EL ANEXO N° 1 Y BASES ADMINISTRATIVAS)"}
 {"cat": "432315", "prod": "43231507", "t": "Programas de gestión de proyectos LICENCIA AUTOCAD, (REVISAR ANEXO)"}
 {"cat": "301815", "prod": "30181504", "t": "Lavamanos ADQUISICION DE MATERIALES DE CONTRUCCION CAMARINES ESTADIO"}
+{"cat": "851219", "prod": "85121902", "t": "Farmacias 511-2235 DARATUMUMAB 1800 MG/15 ML"}
 {"cat": "911119", "prod": "91111901", "t": "Jardines infantiles o salas cunas SERVICIO DE SALAS CUNA ANTOFAGASTA"}
 {"cat": "911119", "prod": "91111901", "t": "Jardines infantiles o salas cunas SERVICIO DE SALAS CUNA CALAMA"}
 {"cat": "911119", "prod": "91111901", "t": "Jardines infantiles o salas cunas SERVICIO DE SALAS CUNA TOCOPILLA"}
@@ -61608,11 +61610,16 @@
 {"cat": "731716", "prod": "73171602", "t": "Servicios de fabricación de equipos médicos o dentales SERVICIO MANTENCION PREVENTIVA MAS REPARATIVA DE ACUERDO A MONTO \"TOTAL OFERTA\" INDICADO EN ITEMIZADO ADJUNTO"}
 {"cat": "502211", "prod": "50221102", "t": "Harina de trigo CANASTA DE ALIMENTOS FAMILIAR SEGUN LO INDICADO EN FICHA TECNICA Y BASES ADMINISTRATIVAS ADJUNTAS"}
 {"cat": "781019", "prod": "78101901", "t": "Transporte aéreo-marítimo CONTRATACIÓN DE TRANSPORTE INTERNACIONAL DE BIENES DEL PERSONAL DE CARABINEROS DE CHILE PARA EL TRAMO SANTIAGO (CHILE) - NUEVA YORK (EE.UU.)."}
+{"cat": "811121", "prod": "81112105", "t": "Web Hosting  Servicio Portal de pago internet por un periodo de 24 meses."}
+{"cat": "811121", "prod": "81112105", "t": "Web Hosting Portal de pagos internet, implementación, inducción remota"}
 {"cat": "781019", "prod": "78101901", "t": "Transporte aéreo-marítimo CONTRATACIÓN DE TRANSPORTE INTERNACIONAL DE BIENES DEL PERSONAL DE CARABINEROS DE CHILE PARA EL TRAMO VALPARAÍSO (CHILE) - BUENOS AIRES (ARGENTINA)."}
 {"cat": "251725", "prod": "25172504", "t": "Neumáticos para camionetas o automóviles \"SERVICIO DE REPARACION DE NEUMATICOS PARA\r\nVEHICULOS LIVIANOS, PESADOS Y MAQUINARIA\r\nINDUSTRIAL Y OTROS"}
+{"cat": "251726", "prod": "25172602", "t": "Parachoques para automóviles Tapa del estanque de combustible original\nnro. Parte Fuel tank cap-AT185695\npara Motoniveladora 770 D John Deere"}
+{"cat": "251726", "prod": "25172602", "t": "Parachoques para automóviles Bomba de embrague original\nCilindro de embrague original\npaquete de resortes completo delantero,juegos de bujes para paquetes de resortes delanteros (son 8 lado candado y para para adelante)Para Camión Mitsubishi año 201"}
 {"cat": "531018", "prod": "53101804", "t": "Abrigos y chaquetas para mujer Chaqueta térmica equivalente a la marca Doite, Modelo Light Izar Mujer” liviana de alto rendimiento logo municipal bordado color burdeos oscuro, tonalidad roja vino, tejido con tecnología de grafeno, relleno dupont sonora aura, aislamiento térmico liviano"}
 {"cat": "531016", "prod": "53101604", "t": "Camisas o blusas de mujer poleras pique manga corta, filtro UV, tecnología dry fresh, material 100% poliéster, logo municipal bordado gramaje sugerido 150 a 180 g/m2 tela transpirable, liviana y de secado rápido con cuello tipo polo,  tejido tapeta frontal con 2 o 3 botones manga "}
 {"cat": "531029", "prod": "53102902", "t": "Prendas de deporte y buzos de hombre poleras pique manga corta, filtro UV, tecnología dry fresh, material 100% poliéster,logo municipal bordado gramaje sugerido 150 a 180 g/m2 tela transpirable, liviana y de secado rápido con cuello tipo polo,  tejido tapeta frontal con 2 o 3 botones manga c"}
+{"cat": "251726", "prod": "25172602", "t": "Parachoques para automóviles RESPUESTOS CAMION MERCEDES BENZ SEGUN DETALLE"}
 {"cat": "801416", "prod": "80141607", "t": "Producción de eventos SERVICIO DE PRODUCCIÓN CINE BAJO LAS ESTRELLAS 2027,conforme a lo indicado en las bases técnicas y administrativas."}
 {"cat": "421316", "prod": "42131608", "t": "Uniformes para el personal sanitario TOP CLINICO"}
 {"cat": "421316", "prod": "42131608", "t": "Uniformes para el personal sanitario PANTALON CLINICO"}
@@ -61629,74 +61636,15 @@
 {"cat": "421316", "prod": "42131608", "t": "Uniformes para el personal sanitario PANTALON CARGO VARONES"}
 {"cat": "461615", "prod": "46161504", "t": "Señales de tránsito Adquisición Máquina para Demarcación Vial"}
 {"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones OTORGAMIENTO DE PERMISOS DE OCUPACIÓN DE\r\nESPACIOS PÚBLICO Y/O MUNICIPALES PARA VENTA DE PÓLIZAS DE SEGUROS OBLIGATORIOS DE ACCIDENTES PERSONALES (SOAP), AÑO 2027, COMUNA DE SAN RAMÓN"}
-{"cat": "141115", "prod": "14111533", "t": "Cuadernillos o formularios para exámenes CONVENIO IMPRENTA"}
 {"cat": "801117", "prod": "80111701", "t": "Servicios de contratación de personal Costo de servicio de apoyo personal, ingresar % mensual de recargo por servicio contratado y completar anexo N°9."}
 {"cat": "721016", "prod": "72101601", "t": "Instalación o reparación de techos Ejecución del Servicio de mejoramiento del cierre perimetral en Escuela Profesor Manuel Guerrero del SLEP BARRANCAS"}
 {"cat": "423116", "prod": "42311601", "t": "Esponjas de gelatina absorbible GELITA HEMOSTATICA 20X70X7.5.; \r\nEsponja hemostatica de gelatina absorbible neutra altamente purificada, origen porcino, tamaÃ±o: 200x70x0,5 mm, Hemostasia de 2-4 minutos, absorcion completa 4 semanas, pH Neutro, 100% biodegradable, compatible con product"}
 {"cat": "421317", "prod": "42131701", "t": "Cobertores para cirugía CAMPO QUIRURGICO DE INCISION 60X45 CM 3.5 MTS;\r\nLÃ¡mina de polietileno de alta densidad (HDPE) con adhesivo acrÃ¬lico grado mÃ©dico, respirable, esteril medidas 60*45. (similar steri drape 1050).\r\n"}
 {"cat": "422725", "prod": "42272501", "t": "Aparatos de anestesia con gas CIRCUITO ANESTESIA PEDIATRICO;\r\nDEBE CONTENER TUBO CORRUGADO EXPANDIBLE HASTA 230CM, DIÃ METRO 15MM CONEXIÃ“N Y, LÃ NEA DE CAPNOGRAFÃ A DE 3 MTS, BOLSA DE INSUFLACIÃ“N DE 1 LITRO, MASCARA DE ANESTESIA NÂ°3, FILTRO VIRAL/BACTERI\r\n"}
 {"cat": "422724", "prod": "42272404", "t": "Unidad de drenaje de la cavidad pleural o accesorios DRENAJE TORACICO CON TRAMPA DE AGUA DESECHABLE 2300 CC;\r\nDRENAJE TORAXICO SIMPLE DESECHABLE CAPACIDAD MAXIMA 2300 CC, AQUA SEAL SIMILAR A REF 571299\r\n"}
-{"cat": "422917", "prod": "42291706", "t": "Fresas quirúrgicas o sus accesorios PUNTA SHAVER PARA ARTROSCOPIA 4.0 MM X 125 MM REF 0375-544-000 características técnicas comunes; \r\n• Diámetro: 4.0 mm (tamaño estándar para la mayoría de las articulaciones principales).\r\n• Longitud / Canal de trabajo: Alrededor de 120 mm a 125 mm,\r\n• Tip"}
 {"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal SERVICIOS DE MANTENCIÓN DE RECINTOS DEPORTIVOS MUNICIPALES, SEGÚN BASES ADMINISTRATIVAS Y TÉCNICAS ADJUNTAS."}
 {"cat": "151015", "prod": "15101507", "t": "Bencina SUMINISTRO DE COMBUSTIBLE PARA VEHICULOS Y EQUIPOS ELECTROGENOS"}
 {"cat": "801116", "prod": "80111613", "t": "Mano de obra temporal Soluciones constructivas programa habitabilidad, según especificaciones técnicas adjuntas."}
+{"cat": "831217", "prod": "83121703", "t": "Servicios relacionados con Internet SE REQUIERE LA CONTRATACIÓN DE UN SERVICIO DE INTERNET SATELITAL PARA LAS SALAS MULTIUSOS Y OFICINAS DE LA COMUNA DE GENERAL LAGOS."}
 {"cat": "501819", "prod": "50181901", "t": "Pan fresco CONVENIO DE SUMINISTRO PANIFICACION PARA CENTRAL DE ALIMENTACION DEL HOSPITAL SAN AGUSTÍN DE FLORIDA, SEGUN BASES ADMINISTRATIVAS Y TECNICAS ADJUNTAS"}
-{"cat": "512016", "prod": "51201617", "t": "Vacuna antirrábica ADQUISICION DE VACUNAS, ANTIPARASITARIOS Y FARMACOS DIRECCION DE MEDIO AMBIENTE, ASEO Y ORNATO SEGUN BASES TECNICAS ADJUNTAS"}
-{"cat": "301216", "prod": "30121601", "t": "Asfalto SUMINISTRO TRANSPORTE COLOCACIÓN Y COMPACTACIÓN DE 500 M² CON UN ESPESOR DE 5 CM TERMINADO DE MEZCLA ASFÁLTICA EN CALIENTE”"}
-{"cat": "801416", "prod": "80141607", "t": "Producción de eventos LÍNEA 1: Producción artística, animación, trofeos y premios . PRESUPUESTO $ 14.710.000. FIESTA CRIOLLA Y\r\nCAMPEONATO DE CUECA\r\nFRAGARIA DE CHANCO 2027"}
-{"cat": "801416", "prod": "80141607", "t": "Producción de eventos LÍNEA 2: Producción técnica: amplificación, iluminación, pantalla LED y streaming. PRESUPUESTO $ 3.500.000. FIESTA CRIOLLA Y\r\nCAMPEONATO DE CUECA\r\nFRAGARIA DE CHANCO 2027."}
-{"cat": "801416", "prod": "80141607", "t": "Producción de eventos LÍNEA 3: Infraestructura: arriendo e instalación de carpa. PRESUPUESTO $ 1.500.000. FIESTA CRIOLLA Y\r\nCAMPEONATO DE CUECA\r\nFRAGARIA DE CHANCO 2027."}
-{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Servicio integral de mantención preventiva de 8 puertas automáticas"}
-{"cat": "911117", "prod": "91111703", "t": "Vestuario ADQUISICIÓN DE VESTUARIO ESCOLAR PARA ESTABLECIMIENTOS EDUCACIONALES MUNICIPALES DE LA CALERA"}
-{"cat": "781801", "prod": "78180103", "t": "Servicios de cambio de fluidos de aceite o de la transmisión SUMINISTRO DE SERVICIOS DE MANTENCIÓN PREVENTIVA Y REPARACIONES DE VEHÍCULOS FISCALES DE LA JUNTA NACIONAL DE JARDINES INFANTILES, REGIÓN DE LA ARAUCANÍA"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Bicentenario Pedro Aguirre Cerda - Contabilidad"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Bicentenario Pedro Aguirre Cerda - Servicios de Turismo"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Industrial Chileno-Alemán - Construcciones Metálicas"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Industrial Chileno-Alemán - Electricidad"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Industrial Chileno-Alemán - Mecánica Automotriz"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Industrial Chileno-Alemán - Mecánica Industrial"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Punta de Rieles - Administración (mención RRHH)"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Punta de Rieles - Agropecuaria (mención Pecuaria)"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Colegio Rosita Novaro de Novaro - Administración (mención RRHH)"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Carlos Ibáñez del Campo - Administración (mención RRHH)"}
-{"cat": "801117", "prod": "80111715", "t": "Profesionales Liceo Carlos Ibáñez del Campo - Agropecuaria (mención Pecuaria)"}
-{"cat": "721021", "prod": "72102104", "t": "Control estructural de plagas CONTRATACIÓN DE SERVICIO DE CONTROL DE PLAGAS PARA EL HHHA Y OTRAS DEPENDENCIAS ANEXAS."}
-{"cat": "801416", "prod": "80141607", "t": "Producción de eventos PRODUCCIÓN DE “EVENTOS ACTIVANDO PROVIDENCIA Y FERIA DE SERVICIOS”, SEGUN BASES."}
-{"cat": "921215", "prod": "92121504", "t": "Guardias de seguridad Valor mensual por servicio completo, de acuerdo a lo indicado en bases"}
-{"cat": "821118", "prod": "82111801", "t": "Edición La Universidad de Talca requiere la contratación de servicios editoriales para el desarrollo de los libros \"Estudios sobre lex mercatoria y comercio internacional. Libro homenaje a José Carlos Fernández Rozas. Modificaciones y desafíos en el Derecho "}
-{"cat": "821118", "prod": "82111801", "t": "Edición La Universidad de Talca requiere la contratación de servicios editoriales para el desarrollo de los libros \"Estudios sobre lex mercatoria y comercio internacional. Libro homenaje a José Carlos Fernández Rozas. Modificaciones y desafíos en el Derecho "}
-{"cat": "821118", "prod": "82111801", "t": "Edición La Universidad de Talca requiere la contratación de servicios editoriales para el desarrollo de los libros \"Estudios sobre lex mercatoria y comercio internacional. Libro homenaje a José Carlos Fernández Rozas. Modificaciones y desafíos en el Derecho "}
-{"cat": "141115", "prod": "14111507", "t": "Papel para fotocopiadora o impresora 047-0094 PAPEL 9 CARATULAS IMPRESORA "}
-{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería 047-0140 SACO DE PAPEL C-2"}
-{"cat": "441216", "prod": "44121604", "t": "Timbres y sellos 047-0167 TIMBRE AUTOMATICO"}
-{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería 047-0212 PAPEL 9 OFICIO CELESTE"}
-{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería 047-0622 PAPEL 9 OFICIO NARANJO"}
-{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería 047-0661 PAPEL 9 OFICIO COLOR TURQUESA"}
-{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería 047-0662 PAPEL 9 OFICIO COLOR AMARILLO"}
-{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería 047-0663 PAPEL 9 OFICIO COLOR VERDE PISTACHO"}
-{"cat": "141115", "prod": "14111509", "t": "Artículos de papelería 047-0665 PAPEL 9 OFICIO COLOR ROJO FRESA"}
-{"cat": "441220", "prod": "44122027", "t": "Clasificadores de fuelle o carpetas de archivos extensibles 047-0666 LAMINA PLASTICA ADHESIVA PROTECTORA TRANSPARENTE P/INVENTARIO"}
-{"cat": "141115", "prod": "14111537", "t": "Papel de etiquetas 048-0005 ETIQUETA C DE BARRA 7X9 ZEBRA"}
-{"cat": "141115", "prod": "14111537", "t": "Papel de etiquetas 048-0021 ETIQUETA AUTOADHESIVA P/IMPRESORA ZEBRA Z410 DE 30X50 MM"}
-{"cat": "261117", "prod": "26111711", "t": "Baterías de litio 054-1000 BATERIA 12 V 23A"}
-{"cat": "421822", "prod": "42182207", "t": "Controles continuos o de tendencias de la temperatura del paciente 054-1344 SENSOR TEMPERATURA GASTO CARDIACO SOLAR"}
-{"cat": "302019", "prod": "30201904", "t": "Unidades quirúrgicas 054-1514 CONOS REPROCESABLES DE LÁMPARAS QUIRÚRGICAS (MARCA BERTHOLD O COMPATIBLES)"}
-{"cat": "261117", "prod": "26111706", "t": "Pilas electrónicas 054-1523 PILA L736 PARA TERMOMETRO DIGITAL (MARCA VINNIC O EQUIVALENTE)"}
-{"cat": "422716", "prod": "42271616", "t": "Filtros de monitor de las funciones pulmonares 054-1525 FILTRO EXHALATORIOS DESECHABLE PARA VENTILADOR PURITAN BENETT PB 980\r\n"}
-{"cat": "261117", "prod": "26111706", "t": "Pilas electrónicas 058-0854 PILA DESECHABLE POWER ONE N°675"}
-{"cat": "261117", "prod": "26111706", "t": "Pilas electrónicas 062-2509 PILA ALCALINA LR44"}
-{"cat": "511027", "prod": "51102702", "t": "Agua destilada para irrigación 066-0060 ROLLOS DE IMPRESORA AUTOCLAVE"}
-{"cat": "801116", "prod": "80111606", "t": "Personal médico temporal Contratación de servicios médicos para realizar intervenciones quirúrgicas de retina y atención de trauma ocular. Según lo indicado en las bases administrativas."}
-{"cat": "421425", "prod": "42142530", "t": "Agujas de tratamiento diagnóstico AGUJA GRIPPER 20G X 25 MM, CON CONECTOR LUER EN Y \r\n"}
-{"cat": "421425", "prod": "42142530", "t": "Agujas de tratamiento diagnóstico AGUJAS GRIPPER 20 X 19 MM, CON CONECTOR LUER EN Y \r\n"}
-{"cat": "421425", "prod": "42142530", "t": "Agujas de tratamiento diagnóstico AGUJAS GRIPPER 22 X 19 MM, SIN CONECTOR LUER EN Y \r\n"}
-{"cat": "422719", "prod": "42271907", "t": "Productos o accesorios de aspirador respiratorio EJERCITADOR RESPIRATORIO DESECHABLE  (TIPO TRIFLO)\r\n"}
-{"cat": "422931", "prod": "42293134", "t": "Retractores del cuello del útero MANIPULADOR E INYECTOR UTERINO UMI 4.5 CON JERINGA, CON CUFF Y GUIA, LIBRE DE LATEX, ENVASE INDIVIDUAL ESTERIL\r\n"}
-{"cat": "422951", "prod": "42295104", "t": "Equipo electro quirúrgico o electro cauterio o accesorios o productos relacionados PLACA PACIENTE DESECHABLE CON CABLE INCORPORADO DE 3MTS.  PARA EQUIPO LEEP\r\n"}
-{"cat": "421820", "prod": "42182008", "t": "Mangos de scopios o cargadores de asas del examen médico ELECTRODOS DE BOLA 5MM X 13CM PARA ELECTROCOAGULACION  ENVASE INDIVIDUAL ESTERIL RESISTENTE CON SELLO QUE ASEGURE INVIOLABILIDAD DEL CONTENIDO\r\n"}
-{"cat": "422215", "prod": "42221504", "t": "Catéteres intravenosos periféricos para uso general CATETER VENOSO PERIFERICO DE VIALON INTEGRADO 22G X 1\", CON ALETAS DE FIJACION SILICONADA, CON ALARGADOR Y CLAMP INCLUIDO CONECCION BIFURCADA EN Y, CON 2 CONECTORES LIBRES DE AGUJA\r\n"}
-{"cat": "422949", "prod": "42294925", "t": "Punzones o agujas endoscópicos AGUJA PARA ESCLEROSIS N°21-22 , DE 4MM DE LARGO, DIAMETRO 2,3MM LARGO TOTAL 180-230CM, PARA CANAL DE TRABAJO DE 2.8MM, libre de latex\r\n"}
-{"cat": "422949", "prod": "42294925", "t": "Punzones o agujas endoscópicos AGUJA PARA ESCLEROSIS N°21-22 Y 23-25, DE 4MM, DIAMETRO 2,3MM LARGO TOTAL 230CM, PARA CANAL DE TRABAJO DE 2.8MM\r\n"}
-{"cat": "421425", "prod": "42142504", "t": "Agujas de biopsia AGUJA ASPIRACIÓN MÉDULA OSEA MIELOGRAMA, DESECHABLE 15GX 48MM AJUSTABLE, DE ACERO INOXIDABLE, CON MANGO ERGONÓMICO, TROCAR DE EXTENSIÓN REGULABLE, Y UN CONECTOR LUER PARA ASPIRACIÓN, EMPAQUE UNITARIO ESTÉRIL. \r\n"}
-{"cat": "421425", "prod": "42142504", "t": "Agujas de biopsia AGUJA BIOPSIA MÉDULA JAMSHIDE 11G X 4\", CON ADAPTADOR PARA ADAPTAR CON JERINGA LUER LOCK, \r\n"}
-{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios Servicio de Aseo y Mantención Oficinas\r\nRegionales FOSIS Magallanes."}
+{"cat": "411045", "prod": "41104507", "t": "Hornos microondas de laboratorio La adquisición consiste en adquisición de 1 (un) Microondas de Síntesis Química, destinado a potenciar el desarrollo de la investigación científica y tecnológica de la unidad académica."}

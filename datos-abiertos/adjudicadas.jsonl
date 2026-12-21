@@ -9580,3 +9580,5 @@
 {"codigo": "3587-27-LE26", "fecha": "2026-12-18", "oferentes": 10, "tipo": "LE", "clases": ["421721"], "organismo": "I MUNICIPALIDAD DE CARAHUE", "region": "Región de la Araucanía"}
 {"codigo": "2705-75-LE26", "fecha": "2026-12-18", "oferentes": 1, "tipo": "LE", "clases": ["411154"], "organismo": "UNIVERSIDAD DEL BIO BIO", "region": "Región del Ñuble"}
 {"codigo": "1155683-33-LE26", "fecha": "2026-12-17", "oferentes": 3, "tipo": "LE", "clases": ["721017"], "organismo": "CORP NACIONAL FORESTAL", "region": "Región del Ñuble"}
+{"codigo": "1273-7-O126", "fecha": "2026-12-11", "oferentes": 4, "tipo": "O1", "clases": ["102000"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de Magallanes y de la Antártica"}
+{"codigo": "1273-3-O126", "fecha": "2026-12-16", "oferentes": 1, "tipo": "O1", "clases": ["102000"], "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF", "region": "Región de Magallanes y de la Antártica"}

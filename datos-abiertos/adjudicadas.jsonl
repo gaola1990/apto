@@ -10295,3 +10295,8 @@
 {"codigo": "4401-69-LE26", "fecha": "2026-12-21", "oferentes": 7, "tipo": "LE", "clases": ["811121"], "organismo": "I MUNICIPALIDAD DE SAN CLEMENTE", "region": "Región del Maule"}
 {"codigo": "1469-414-L126", "fecha": "2026-12-22", "oferentes": 7, "tipo": "L1", "clases": ["432115"], "organismo": "UNIVERSIDAD DE TALCA", "region": "Región del Maule"}
 {"codigo": "1057489-359-LE26", "fecha": "2026-12-21", "oferentes": 4, "tipo": "LE", "clases": ["441032"], "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL DEL SALVADOR", "region": "Región Metropolitana de Santiago"}
+{"codigo": "3730-123-L126", "fecha": "2026-12-22", "oferentes": 5, "tipo": "L1", "clases": ["601211", "601215"], "organismo": "I MUNICIPALIDAD DE CHIMBARONGO", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "1976-27-LE26", "fecha": "2026-12-21", "oferentes": 6, "tipo": "LE", "clases": ["761115"], "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO", "region": "Región del Biobío"}
+{"codigo": "3320-39-LE26", "fecha": "2026-12-16", "oferentes": 3, "tipo": "LE", "clases": ["461916"], "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "2332-154-L126", "fecha": "2026-12-18", "oferentes": 2, "tipo": "L1", "clases": ["721016"], "organismo": "I MUNICIPALIDAD DE PUERTO MONTT", "region": "Región de los Lagos"}
+{"codigo": "902-14-LE26", "fecha": "2026-12-21", "oferentes": 4, "tipo": "LE", "clases": ["761115"], "organismo": "SERVICIO AGRICOLA Y GANADERO", "region": "Región del Maule"}

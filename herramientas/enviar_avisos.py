@@ -2,7 +2,7 @@
 Solo envía si ENVIAR=1 (si no, muestra cuántos enviaría: modo prueba). Secretos (GitHub → Settings → Secrets → Actions):
   SUPABASE_URL, SUPABASE_SERVICE_KEY, GMAIL_USUARIO, GMAIL_CLAVE_APP. El cliente no configura nada.
 Límites: hasta 400 correos por corrida (Gmail permite ~500 al día) y una pausa entre correos."""
-import os, sys, json, time, smtplib, tempfile, datetime, urllib.request
+import os, sys, json, time, smtplib, ssl, tempfile, datetime, urllib.request
 from email.message import EmailMessage
 from email.utils import formataddr
 
@@ -29,8 +29,10 @@ def main():
     if not (USUARIO and CLAVE and URL and KEY):
         sys.exit("Faltan secretos: GMAIL_USUARIO, GMAIL_CLAVE_APP, SUPABASE_URL o SUPABASE_SERVICE_KEY")
     enviados = 0
-    with smtplib.SMTP("smtp.gmail.com", 587, timeout=60) as s:
-        s.starttls(); s.login(USUARIO, CLAVE)
+    # Solo los largos (nunca el contenido), para detectar un secreto mal pegado.
+    print(f"Largo del usuario: {len(USUARIO)} · largo de la clave: {len(CLAVE)} (debe ser 16)")
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60, context=ssl.create_default_context()) as s:
+        s.login(USUARIO, CLAVE)
         for x in lista[:400]:
             m = EmailMessage()
             m["From"] = formataddr(("Apto", USUARIO)); m["To"] = x["email"]; m["Subject"] = x["asunto"]

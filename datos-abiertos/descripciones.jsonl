@@ -62547,6 +62547,13 @@
 {"cat": "721028", "prod": "72102801", "t": "Renovación de edificios, casas, señales y monumentos Ejecución de Soluciones Constructivas Programa Habitabilidad 2025-2026 Placilla"}
 {"cat": "301023", "prod": "30102304", "t": "Perfiles de acero SUMINISTRO DE MATERIALES DE CONSTRUCCIÓN PARA EL MANTENIMIENTO Y REPARACIÓN DE INMUEBLES, MUNICIPALIDAD DE CORONEL"}
 {"cat": "471317", "prod": "47131704", "t": "Jabón de uso público o expendedoras de loción SUMINISTRO DE UTILES DE ASEO Y MANTENIMIENTO DE INMUEBLES, MUNICIPALIDAD DE CORONEL"}
+{"cat": "831217", "prod": "83121702", "t": "Servicios relacionados con la radio Transmisión radial – Radio Local 1 (con señal online activa)"}
+{"cat": "831217", "prod": "83121702", "t": "Servicios relacionados con la radio Transmisión radial – Radio Local 2 (con señal online activa)"}
+{"cat": "831217", "prod": "83121702", "t": "Servicios relacionados con la radio Transmisión radial – Radio Local 3 (con señal online activa)"}
+{"cat": "831217", "prod": "83121702", "t": "Servicios relacionados con la radio Medio de Comunicación Multiplataforma (radio, canal de TV, portal web y redes sociales integradas)"}
+{"cat": "432323", "prod": "43232312", "t": "Software de servidor de portal Portal web local"}
+{"cat": "831217", "prod": "83121701", "t": "Servicios relacionados con la televisión Canal de televisión por cable"}
+{"cat": "821015", "prod": "82101503", "t": "Publicidad en revistas Diario de Circulación Provincial"}
 {"cat": "451117", "prod": "45111704", "t": "Consolas de mezcla de sonidos Servicio de Producción Técnica de Audio, iluminación, escenario, pantalla Led, logística y otros para SHOWS PUNTA LAVAPIE, LAS PUENTES, LLICO, BAJO RAQUI Y TUBUL"}
 {"cat": "781015", "prod": "78101502", "t": "Transporte aéreo internacional de carga SERVICIO PUERTA A PUERTA DE EMBALAJE Y FLETE INTERNACIONAL (Transporte Aéreo), 6 M3 (seis metros cúbicos), desde Región Metropolitana, CHILE, hasta Lima, PERÚ. Sr. R. MUÑOZ A."}
 {"cat": "781017", "prod": "78101702", "t": "Servicios de transporte internacional por buques SERVICIO PUERTA A PUERTA DE EMBALAJE Y FLETE INTERNACIONAL (Transporte Marítimo), 1,5 M3 (uno coma cinco metros cúbicos), desde Región Metropolitana, CHILE, hasta Pekin, CHINA. Sr. A. HELLMAN N."}
@@ -62572,6 +62579,7 @@
 {"cat": "911119", "prod": "91111901", "t": "Jardines infantiles o salas cunas MATRICULA DE SALA CUNA JORNADA COMPLETA PARA LA CIUDAD DE VALLENAR (SECTOR CENTRO)"}
 {"cat": "911119", "prod": "91111901", "t": "Jardines infantiles o salas cunas SERVICIO DE SALA CUNA JORNADA COMPLETA CON ALIMENTACION PARA HIJOS DE FUNCIONARIAS(OS) CIUDAD DE VALLENAR SECTOR CENTRO"}
 {"cat": "301617", "prod": "30161702", "t": "Tarimas Para realizar el Festival de Verano Ñuñoa 2027 con un alto estándar técnico, la Corporación Cultural de Ñuñoa requiere contratar un servicio suministro, montaje y desmontaje de escenario, camarín y graderías, junto con los recursos humanos necesarios"}
+{"cat": "311627", "prod": "31162704", "t": "Puntas de rodillo Adquisición de materiales, insumos y herramientas de ferretería"}
 {"cat": "502023", "prod": "50202301", "t": "Agua “SERVICIO DE LIMPIEZA DE ESTANQUES Y SUMINISTRO DE AGUA POTABLE PARA CONSUMO HUMANO PARA PLAZAS DE PESAJE CURALÍ Y NICODAHUE DE LA DIRECCIÓN REGIONAL DE VIALIDAD, REGION DEL BIOBÍO \", estimando realizar de 1 a 3  cargas mensuales en un periodo de 12 meses"}
 {"cat": "401421", "prod": "40142121", "t": "Carretes de manguera ADQUISICIÓN DE HERRAMIENTAS PARA DIFERENTES DEPARTAMENTOS DE LA DIMAO\r\n\r\nSegún especificaciones tecnicas sum N° 1737 línea N°1"}
 {"cat": "241015", "prod": "24101501", "t": "Carretillas CARRETILLA COMPENSADA 90 LITROS MAS 2 KIT DE NEUMATICO Y CAMARA.\r\n\r\n•\tTolva Metálica Galvanizada\r\n•\tCapacidad: 90 Litros\r\n•\tDimensiones de la Tolva: 88 x 59 x 30 cm\r\n•\tEspesor de la Tolva: 1 mm\r\n•\tMedidas Neumático: 350 x 80 mm\r\n•\tDiámetro del Eje: 20 mm\r"}
@@ -62579,6 +62587,106 @@
 {"cat": "271120", "prod": "27112014", "t": "Segadora de césped SOPLADOR DE MANO STIHL 0.9 HP 27.2 cc\r\n•\tMotor de 2 Tiempos\r\n•\tCilindrada aproximada: 27,2cc\r\n•\tPotencia aproximada del motor: 0,9 Hp\r\n•\tPeso: 3,6 Kg\r\n•\tCaudal de aire aproximada: 700 m³/h\r\n•\tVelocidad del aire aproximada: 71 m/s\r\n•\tCapacitación sobre ind"}
 {"cat": "271120", "prod": "27112014", "t": "Segadora de césped SOPLADOR DE MANO STIHL 0.9 HP 27.2 cc\r\n•\tMotor de 2 Tiempos\r\n•\tCilindrada aproximada: 27,2cc\r\n•\tPotencia aproximada del motor: 0,9 Hp\r\n•\tPeso: 3,6 Kg\r\n•\tCaudal de aire aproximada: 700 m³/h\r\n•\tVelocidad del aire aproximada: 71 m/s\r\n•\tCapacitación sobre ind"}
 {"cat": "841315", "prod": "84131503", "t": "Seguro de automóviles o camiones SEGUROS GENERALES PARA VEHÍCULOS DEL DEPARTAMENTO DE SALUD DE LA UNICIPALIDAD DE LA PINTANA, DE ACUERDO A LAS ESPECIFICACIONES DE LAS BASES TECNICAS-"}
+{"cat": "801116", "prod": "80111614", "t": "Servicios temporales de ingeniería “PROYECTO DE CALCULO ESTRUCTURAL CUBIERTAS MULTICANCHAS, PISTAS DE PATINAJE Y CENTRO RECREATIVO DE LONCURA, QUINTERO” según bases de licitación."}
 {"cat": "601313", "prod": "60131303", "t": "Guitarras Linea N° 1 instrumentos musicales liceo Entre Rios "}
 {"cat": "432117", "prod": "43211706", "t": "Teclados Linea N° 2  instrumentos musicales para Liceo San Clemente"}
 {"cat": "432315", "prod": "43231513", "t": "Paquetes de software para oficinas CONTRATACIÓN DE LICENCIAS MICROSOFT 365 BUSINESS BASIC EN MODALIDAD ANUAL. PRESUPUESTO $10.000.000 IMPUESTO INCLUIDO."}
+{"cat": "801315", "prod": "80131502", "t": "Arriendo de instalaciones comerciales o industriales Según especifica punto 2 de los productos de las bases"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos 08.01.004 – Estudio Histopatológico con técnicas de Inmunohistoquímica con Informe Diagnostico"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos 08.01.005 – Estudio Histopatológico con técnicas especiales (Histoquímica) con Informe Diagnostico"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos 08.01.012 Técnica Inmunohistoquímica para marcadores tumorales ej. ALK; PDL1, ROS1, entre otros, (cada uno) con Informe Diagnostico"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos Informe Diagnóstico (por pacientes)"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos 08.01.004 – Estudio Histopatológico con técnicas de Inmunohistoquímica"}
+{"cat": "851222", "prod": "85122201", "t": "Exámenes médicos 08.01.005 – Estudio Histopatológico con técnicas especiales (Histoquímica)"}
+{"cat": "721015", "prod": "72101506", "t": "Servicios de mantenimiento de ascensores SERVICIO MANTENCIÓN PREVENTIVA Y CORRECTIVA DEL ASCENSOR"}
+{"cat": "721015", "prod": "72101506", "t": "Servicios de mantenimiento de ascensores SERVICIO CERTIFICACIÓN ANUAL DEL ASCENSOR"}
+{"cat": "511815", "prod": "51181520", "t": "Clorhidrato de pioglitazona Dapagliflozina 10 mg \r\n•Concentración: 10 mg\r\n•Forma farmacéutica: Comprimido recubierto\r\n•Vía de administración: Oral\r\n•Clasificación farmacológica: Antidiabético oral\r\n•Grupo terapéutico: Inhibidor del cotransportador sodio-glucosa tipo 2 (SGLT2)\r\n•Pres"}
+{"cat": "511916", "prod": "51191601", "t": "Dextrosa GLUCOSA LIBRE DE LATEX Y PVC 5 %/250ML SOLUCION INYECTABLE"}
+{"cat": "511916", "prod": "51191601", "t": "Dextrosa GLUCOSA LIBRE DE LATEX Y PVC 5 %/500ML SOLUCION INYECTABLE"}
+{"cat": "511916", "prod": "51191602", "t": "Electrolitos de cloruro de sodio SODIO CLORURO 0,9 %/1000ML LIBRE DE LATEX Y PVC SOLUCION INYECTABLE"}
+{"cat": "511916", "prod": "51191602", "t": "Electrolitos de cloruro de sodio SODIO CLORURO 0,9 %/500ML LIBRE DE LATEX Y PVC SOLUCIÓN INYECTABLE"}
+{"cat": "511916", "prod": "51191602", "t": "Electrolitos de cloruro de sodio SODIO CLORURO 0,9 %/250ML LIBRE PVC Y LÁTEX"}
+{"cat": "801116", "prod": "80111606", "t": "Personal médico temporal MEDICO 1, DIURNO POR 133 HORAS ($2.846.067)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 2, DIURNO POR 133 HORAS ($2.846.067)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 3, DIURNO POR 133 HORAS ($2.846.067)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 4, DIURNO POR 133 HORAS ($2.846.067)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 5, DIURNO POR 133 HORAS ($2.846.067)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 6, DIURNO POR 133 HORAS ($2.846.067)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 1, NOCTURNO POR 32 HORAS ($835.488)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 2, NOCTURNO POR 32 HORAS ($835.488)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 3, NOCTURNO POR 32 HORAS ($835.488)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 4, NOCTURNO POR 32 HORAS ($835.488)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 5, NOCTURNO POR 32 HORAS ($835.488)"}
+{"cat": "801117", "prod": "80111709", "t": "Personal médico MEDICO 6, NOCTURNO POR 32 HORAS ($835.488)"}
+{"cat": "901315", "prod": "90131504", "t": "Conciertos Servicios profesionales de banda (mínimo 3 integrantes) para Concierto de Jazz del 30 de enero de 2027, presentación en vivo de mínimo 75 minutos, según bases adjuntas."}
+{"cat": "432324", "prod": "43232403", "t": "Software de integración de aplicaciones de empresa SERVICIO DE 6.000 FIRMAS ELECTRÓNICAS AVANZADAS, INTEGRACIÓN Y ENVÍO MASIVO"}
+{"cat": "721315", "prod": "72131502", "t": "Construcción de casas SOLUCIONES CONSTRUCTIVAS PARA 8 FAMILIAS DEL PROGRAMA HABITABILIDAD,\r\nVERSION 2025”."}
+{"cat": "701416", "prod": "70141605", "t": "Servicios integrados de gestión de plagas CONVENIO DE CONTROL PREVENTIVO DE PLAGAS, PARA NUEVO HOSPITAL COMUNITARIO DE QUEILEN, AÑOS 2027-2028"}
+{"cat": "721021", "prod": "72102103", "t": "Servicios de exterminación o fumigación SUMINISTRO DE DESINSECTACION, SANITIZACION, DESRATIZACION Y CONTROL DE PLAGAS...SEGUN BASES TECNICAS Y VISITA A TERRENO OBLIGATORIA..."}
+{"cat": "821015", "prod": "82101506", "t": "Publicidad en transportes públicos y vía pública servicio integral de retiro, desarme modular, corte a ras de suelo, carga, transporte y descarga de estructuras publicitarias instaladas de forma irregular en Bienes Nacionales de Uso Público, Concesión Marítima y/o Franja Fiscal en la comuna de Coquimbo"}
+{"cat": "801315", "prod": "80131501", "t": "Arriendo de viviendas ARRIENDO DE INMUEBLE PARA JUZGADO DE POLICIA LOCAL"}
+{"cat": "801315", "prod": "80131501", "t": "Arriendo de viviendas ARRIENDO DE INMUEBLE PARA CUSTODIA Y ALMACENAMIENTO DE DOCUMENTACIÓN MUNICIPAL DE ALTA DEMANDA"}
+{"cat": "261017", "prod": "26101757", "t": "Accesorios de las bujías SUMINISTRO DE MATERIALES PARA LA MANTENCIÓN Y REPARACIÓN DE MAQUINARIAS, EQUIPOS Y HERRAMIENTAS ELECTRICAS, DEL DEPARTAMENTO DE EJECUCIÓN DE OBRAS"}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 1: Buses Provincia de Los Andes, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 2: Buses Provincia de San Felipe, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 3: Buses Provincia de Petorca, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 4: Buses Provincia de Quillota, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 5: Buses Provincia de Valparaíso, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 6: Buses Provincia de San Antonio, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 7: Buses Provincia de Marga Marga, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 8: Buses combinación de destinos, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 9: Taxibuses Provincia de Los Andes, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 10: Taxibuses Provincia de San Felipe, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 11: Taxibuses Provincia de Petorca, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 12: Taxibuses Provincia de Quillota, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 13: Taxibuses Provincia de Valparaíso, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 14: Taxibuses Provincia de San Antonio, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 15: Taxibuses Provincia de Marga Marga, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 16: Taxibuses combinación destinos, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 17: Minibuses Provincia de Los Andes, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 18: Minibuses Provincia de San Felipe, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 19: Minibuses Provincia de Petorca, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 20: Minibuses Provincia de Quillota, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 21: Minibuses Provincia de Valparaíso, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 22: Minibuses Provincia de San Antonio, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 23: Minibuses Provincia de Marga Marga, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "781118", "prod": "78111803", "t": "Servicios de autobuses contratados LINEA 24: Munibuses combinación de destinos, de acuerdo a localidades señaladas en especificaciones técnicas."}
+{"cat": "721016", "prod": "72101607", "t": "Instalación o reparación de paredes SERVICIO DE REPARACIÓN Y MANTENCIÓN COSTANERA ENTRE LAGOS"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Estas bases tienen por objeto reglamentar el llamado a licitación pública de la Ilustre Municipalidad de Alhué para la ejecución del proyecto «RECAMBIO INFRAESTRUCTURA ELÉCTRICA, JARDÍN INFANTIL BRUJITOS DE PICHI, COMUNA DE ALHUÉ», consistente en el recam"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles Estas bases tienen por objeto reglamentar el llamado a licitación pública de la Ilustre Municipalidad de Alhué para la ejecución del proyecto «CONSTRUCCIÓN DE 3 SALAS DE CLASES ESCUELA G-123 SAN ALFONSO, COMUNA DE ALHUÉ», destinado a ampliar la infraestru"}
+{"cat": "761115", "prod": "76111501", "t": "Servicios de limpieza de edificios SERVICIO DE ASEO Y LIMPIEZA DE LAS\r\nDEPENDENCIAS DE LA ACADEMIA DE GUERRA NAVAL"}
+{"cat": "601212", "prod": "60121206", "t": "Pintura de maquillaje POMO DE MIMETISMO 3 COLORES, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS. "}
+{"cat": "441119", "prod": "44111910", "t": "Colgadores GANCHOS PARA ROPA, SEGÚN BASE ADMINISTRATIVAS, TÉCNICAS Y ANEXOS "}
+{"cat": "531316", "prod": "53131604", "t": "Peines o cepillos para el pelo PEINETA DE BOLSILLO, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS. "}
+{"cat": "521521", "prod": "52152102", "t": "Vasos para beber domésticos VASO DENTAL PLÁSTICO, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS "}
+{"cat": "461819", "prod": "46181901", "t": "Protectores de oídos PROTECTOR DE OIDOS, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS. "}
+{"cat": "471318", "prod": "47131814", "t": "Limpiadores o pulidores de metal LIMPIAMETAL, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS.\t"}
+{"cat": "471315", "prod": "47131502", "t": "Paños de limpieza PAÑO FRANELA, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS."}
+{"cat": "521522", "prod": "52152203", "t": "Escobilla con dispensador de jabón CEPILLO LIMPIEZA UÑAS, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS."}
+{"cat": "471315", "prod": "47131502", "t": "Paños de limpieza PAÑO DE ASEO NARANJO, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS."}
+{"cat": "492215", "prod": "49221503", "t": "Equipo de protección deportiva, excepto cascos PROTECTOR BUCAL, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS."}
+{"cat": "491416", "prod": "49141606", "t": "Gafas o aletas para natación ANTEOJOS DE NATACIÓN, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS."}
+{"cat": "531416", "prod": "53141602", "t": "Neceser de costura ÚTILES DE COSTURA, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS."}
+{"cat": "521215", "prod": "52121507", "t": "Colchón de plumas COLCHON 1 PLAZA, SEGÚN BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS."}
+{"cat": "781115", "prod": "78111502", "t": "Viajes en aviones comerciales, pasajes aéreos CONTRATACION DE AGENCIA PARA LA ADQUISICION DE PASAJES AEREOS NACIONALES"}
+{"cat": "731715", "prod": "73171511", "t": "Servicios de fabricación de equipos electrónicos LINEA N°1 EQUIPOS ELECTRONICOS, SEGUN PUNTO N°2.1.1 DE LAS BASES ADMINISTRATIVAS Y TECNICAS. "}
+{"cat": "561117", "prod": "56111701", "t": "Muebles o escritorio no modular LINEA N°2 EQUIPAMIENTOS, SEGUN PUNTO N°2.1.2 DE LAS BASES ADMINISTRATIVAS Y TECNICAS"}
+{"cat": "531023", "prod": "53102306", "t": "Pañales para adultos ADQUISICION DE PAÑALES PARA POSTRADOS, AYUDA SOCIAL DIDECO SEGUN BASES ADJUNTAS."}
+{"cat": "502023", "prod": "50202301", "t": "Agua ADQUISICION DE AGUA POTABLE ZONAS REZAGADAS (24 MESES) COMUNA DE MAULE. SEGUN BASES ADJUNTAS.-"}
+{"cat": "721027", "prod": "72102702", "t": "Revestimiento, instalación o mantenimiento de suelos Remítase a las Bases de esta licitación. "}
+{"cat": "721027", "prod": "72102701", "t": "Entarimado, instalación o acabado de suelos Remítase a las Bases de esta licitación."}
+{"cat": "491215", "prod": "49121502", "t": "Colchones de espuma Colchones de 1 plaza, conforme a especificaciones técnicas requeridas en las Bases Administrativas y Anexos complementarios"}
+{"cat": "301617", "prod": "30161702", "t": "Tarimas APRUEBA LLAMADO A LICITACION PÚBLICA, BASES ADMINISTRATIVAS Y BASES TÉCNICAS PARA “ADQUISICION ESCENARIO MODULAR (EQUIPOS DE ANDAMIOS)”."}
+{"cat": "261116", "prod": "26111601", "t": "Generadores diesel Adquisición de Generador de 45 KVA para la Municipalidad de Zapallar"}
+{"cat": "801416", "prod": "80141607", "t": "Producción de eventos Contratación de Servicio de Producción para Carnaval de Verano 2027, San Vicente de T.T."}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 01 : MADERA"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 02: CEMENTO-LADRILLOS-CERAMICAS"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 03: FIERROS"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 04: TECHUMBRE- FIELTROS "}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 05: PINTURAS Y OTROS"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 06: BROCAS -CLAVOS - MALLAS"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 07: HORMIGON Y ARIDOS"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 08: MATERIAL ELECTRICO "}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 09: MATERIAL GASFITERIA"}
+{"cat": "721317", "prod": "72131702", "t": "Construcción de obras civiles CATEGORIA 10: HERRAMIENTAS Y SEGURIDAD"}
+{"cat": "432321", "prod": "43232108", "t": "Software de agenda y calendario ADQUISICIÓN DE SOFTWARE DE GESTIÓN DE HORAS PARA EL CESFAM DE LA CRUZ, AÑO 2027, SEGUN BASES TECNICAS ADJUNTA."}

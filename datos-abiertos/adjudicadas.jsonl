@@ -10962,3 +10962,6 @@
 {"codigo": "564162-185-L126", "fecha": "2023-06-06", "oferentes": 7, "tipo": "L1", "clases": ["411046", "411161", "411215", "411217"], "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE", "region": "Región Metropolitana de Santiago"}
 {"codigo": "966539-32-LP26", "fecha": "2026-12-17", "oferentes": 2, "tipo": "LP", "clases": ["721317"], "organismo": "I MUNICIPALIDAD DE MARCHIGUE", "region": "Región del Libertador General Bernardo O´Higgins"}
 {"codigo": "3316-18-LE26", "fecha": "2026-12-22", "oferentes": 6, "tipo": "LE", "clases": ["781118"], "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS", "region": "Región Metropolitana de Santiago"}
+{"codigo": "5293-28-R126", "fecha": "2026-12-24", "oferentes": 4, "tipo": "LP", "clases": ["721317"], "organismo": "I MUNICIPALIDAD DE LICANTEN", "region": "Región del Maule"}
+{"codigo": "3871-29-LE26", "fecha": "2026-12-22", "oferentes": 8, "tipo": "LE", "clases": ["421316"], "organismo": "I MUNICIPALIDAD DE PEMUCO", "region": "Región del Ñuble"}
+{"codigo": "1663-168-LE26", "fecha": "2026-12-17", "oferentes": 2, "tipo": "LE", "clases": ["561117"], "organismo": "SERVICIO DE SALUD CHILOE", "region": "Región de los Lagos"}

@@ -11293,3 +11293,17 @@
 {"codigo": "1393093-137-LE26", "fecha": "2026-12-22", "oferentes": 4, "tipo": "LE", "clases": ["551015"], "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE CHILOÉ", "region": "Región de los Lagos"}
 {"codigo": "2098-158-R126", "fecha": "2026-12-23", "oferentes": 13, "tipo": "LE", "clases": ["411160"], "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C", "region": "Región del Biobío"}
 {"codigo": "1180968-10-LP26", "fecha": "2026-12-24", "oferentes": 2, "tipo": "LP", "clases": ["411118"], "organismo": "SERVICIO DE SALUD TARAPACÁ", "region": "Región de Tarapacá"}
+{"codigo": "1232837-25-LP26", "fecha": "2026-12-28", "oferentes": 2, "tipo": "LP", "clases": ["801416"], "organismo": "CORPORACION MUNICIPAL DE FOMENTO   PRODUCTIVO DE ARICA", "region": "Región de Arica y Parinacota"}
+{"codigo": "2709-61-LP26", "fecha": "2026-12-14", "oferentes": 3, "tipo": "LP", "clases": ["721317"], "organismo": "MUNICIPALIDAD DE OVALLE", "region": "Región de Coquimbo"}
+{"codigo": "2974-109-L126", "fecha": "2026-12-28", "oferentes": 4, "tipo": "L1", "clases": ["721022"], "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1510-27-LE26", "fecha": "2026-12-24", "oferentes": 4, "tipo": "LE", "clases": ["461716"], "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE MALLECO", "region": "Región de la Araucanía"}
+{"codigo": "948356-171-LE26", "fecha": "2026-12-24", "oferentes": 9, "tipo": "LE", "clases": ["511416", "511417", "511419", "511420", "511421", "511422", "512115"], "organismo": "FONDO HOSPITAL DE LA DIRECCION DE PREVISION DE CARABINEROS DE CHILE", "region": "Región Metropolitana de Santiago"}
+{"codigo": "1398-114-LE26", "fecha": "2026-12-24", "oferentes": 6, "tipo": "LE", "clases": ["731521"], "organismo": "SERVICIO DE SALUD LIBERTADOR BDO OHIGGINS", "region": "Región del Libertador General Bernardo O´Higgins"}
+{"codigo": "2594-40-LP26", "fecha": "2026-12-24", "oferentes": 1, "tipo": "LP", "clases": ["801416"], "organismo": "I MUNICIPALIDAD DE CONCON", "region": "Región de Valparaíso"}
+{"codigo": "1350296-100-LE26", "fecha": "2026-12-23", "oferentes": 5, "tipo": "LE", "clases": ["851219"], "organismo": "HOSPITAL DE ALTO HOSPICIO", "region": "Región de Tarapacá"}
+{"codigo": "2174-12-LP26", "fecha": "2026-12-28", "oferentes": 3, "tipo": "LP", "clases": ["781118"], "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL", "region": "Región de Tarapacá"}
+{"codigo": "4112-27-LE26", "fecha": "2026-12-24", "oferentes": 3, "tipo": "LE", "clases": ["432315", "432335", "821415"], "organismo": "I MUNICIPALIDAD DE CURACAUTIN", "region": "Región de la Araucanía"}
+{"codigo": "1510-26-LE26", "fecha": "2026-12-24", "oferentes": 3, "tipo": "LE", "clases": ["461716"], "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE MALLECO", "region": "Región de la Araucanía"}
+{"codigo": "1233613-85-R126", "fecha": "2026-12-21", "oferentes": 11, "tipo": "LE", "clases": ["801115"], "organismo": "Servicio Local de Educación Pública Magallanes", "region": "Región de Magallanes y de la Antártica"}
+{"codigo": "2111-298-LP26", "fecha": "2026-12-24", "oferentes": 1, "tipo": "LP", "clases": ["811017"], "organismo": "HOSPITAL DE URGENCIA ASISTENCIA PUBLICA DR ALEJANDRO DEL RIO", "region": "Región Metropolitana de Santiago"}
+{"codigo": "732434-21-LR26", "fecha": "2026-12-18", "oferentes": 1, "tipo": "LR", "clases": ["411160"], "organismo": "SERVICIO DE SALUD CONCEPCION", "region": "Región del Biobío"}

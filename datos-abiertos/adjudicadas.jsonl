@@ -12572,3 +12572,7 @@
 {"codigo": "1164956-28-O126", "fecha": "2026-12-30", "oferentes": 6, "tipo": "O1", "clases": ["104000"], "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION AREA METROPOLITANA", "region": "Región Metropolitana de Santiago"}
 {"codigo": "4375-139-LP26", "fecha": "2026-12-30", "oferentes": 3, "tipo": "LP", "clases": ["721317"], "organismo": "HOSPITAL GUILLERMO GRANT BENAVENTE DE CO", "region": "Región del Biobío"}
 {"codigo": "3268-38-LE26", "fecha": "2026-12-30", "oferentes": 12, "tipo": "LE", "clases": ["432217", "471115", "521416", "521520"], "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO", "region": "Región de Magallanes y de la Antártica"}
+{"codigo": "4494-108-LE26", "fecha": "2026-12-31", "oferentes": 3, "tipo": "LE", "clases": ["721317"], "organismo": "I MUNICIPALIDAD DE PENCO", "region": "Región del Biobío"}
+{"codigo": "980313-58-LE26", "fecha": "2026-12-31", "oferentes": 2, "tipo": "LE", "clases": ["801315"], "organismo": "I MUNICIPALIDAD DE ANTUCO", "region": "Región del Biobío"}
+{"codigo": "4494-98-LP26", "fecha": "2026-12-31", "oferentes": 2, "tipo": "LP", "clases": ["801016"], "organismo": "I MUNICIPALIDAD DE PENCO", "region": "Región del Biobío"}
+{"codigo": "1057402-195-LP26", "fecha": "2026-12-30", "oferentes": 7, "tipo": "LP", "clases": ["111416", "111516", "131017", "131113", "311619", "311622", "422415", "422416", "423115", "423120", "441221"], "organismo": "HOSPITAL CLINICO DE MAGALLANES DR. LAUTARO NAVARRO AVARIA", "region": "Región de Magallanes y de la Antártica"}

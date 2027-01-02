@@ -12576,3 +12576,4 @@
 {"codigo": "980313-58-LE26", "fecha": "2026-12-31", "oferentes": 2, "tipo": "LE", "clases": ["801315"], "organismo": "I MUNICIPALIDAD DE ANTUCO", "region": "Región del Biobío"}
 {"codigo": "4494-98-LP26", "fecha": "2026-12-31", "oferentes": 2, "tipo": "LP", "clases": ["801016"], "organismo": "I MUNICIPALIDAD DE PENCO", "region": "Región del Biobío"}
 {"codigo": "1057402-195-LP26", "fecha": "2026-12-30", "oferentes": 7, "tipo": "LP", "clases": ["111416", "111516", "131017", "131113", "311619", "311622", "422415", "422416", "423115", "423120", "441221"], "organismo": "HOSPITAL CLINICO DE MAGALLANES DR. LAUTARO NAVARRO AVARIA", "region": "Región de Magallanes y de la Antártica"}
+{"codigo": "2402-106-LP26", "fecha": "2026-12-30", "oferentes": 5, "tipo": "LP", "clases": ["841315"], "organismo": "I MUNICIPALIDAD DE RANCAGUA", "region": "Región del Libertador General Bernardo O´Higgins"}
